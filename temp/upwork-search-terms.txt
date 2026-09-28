@@ -1,0 +1,205 @@
+TERMOS DE BUSCA NO UPWORK — MARCEL
+==================================
+Aspas funcionam. Sem elas o Upwork quebra em palavras soltas e traz ruído.
+OR, AND e NOT também funcionam.
+
+USE OS FILTROS ANTES DOS TERMOS
+================================
+A barra lateral do Upwork resolve melhor o problema do que a busca.
+
+FILTRO 1 — "Number of proposals"  ← o mais importante
+-----------------------------------------------------
+Marque "Fewer than 5" e "5 to 10".
+
+Por quê: agências com bot enviam em minutos e você nunca vai ganhar essa
+corrida. Mas o Upwork te DIZ quantas propostas a vaga já tem. Filtrar por
+isso te coloca cedo na fila sem precisar monitorar em tempo real.
+
+O contador fica ao lado de cada faixa, então dá pra ver de imediato quanto
+da busca já está saturado antes de abrir qualquer vaga.
+
+⚠️ CRUZE COM A DATA DO POST. Poucas propostas em vaga recente = você chegou
+cedo. Poucas propostas em vaga de 2 dias = ninguém quis, e provavelmente
+tem um motivo (orçamento ruim, cliente sem histórico, escopo confuso).
+
+FILTRO 2 — "Experience level"
+------------------------------
+Marque Intermediate E Expert, não só um.
+
+  Expert:       orçamento maior, menos concorrência, mas o cliente espera
+                histórico na plataforma. Enquanto Marcel tiver zero review,
+                ele compete contra quem tem 50.
+  Intermediate: "a mix of experience and value". Mais acessível agora, mas
+                é onde mora o cliente que quer bom e barato.
+
+Enquanto não tiver os primeiros reviews, Intermediate é o terreno realista
+e Expert é onde vale tentar quando o nicho for técnico o bastante para o
+histórico pesar menos que o conhecimento.
+
+FILTRO 3 — "Job type"
+----------------------
+Hourly para trabalho de sistema, que quase sempre escapa do escopo inicial.
+Fixed-price só quando o entregável for fechado de verdade.
+Use o campo Min para cortar faixa abaixo do seu rate direto no filtro.
+
+FILTRO 4 — "Client info"
+-------------------------
+Marque "Payment verified". Não gaste connects com cliente não verificado.
+
+
+O CRITÉRIO, ANTES DOS TERMOS
+============================
+A pergunta certa não é "a vaga fala de token?". É:
+
+    a vaga precisa de alguém que PENSA EM SISTEMA,
+    ou de alguém que PRODUZ PEÇA em volume?
+
+Sistema = seu terreno inteiro. Produção em volume = terreno de bot e de
+gente mais barata com portfólio mais adequado.
+
+Teste rápido: leia a PRIMEIRA responsabilidade listada, não a lista de
+skills. A primeira frase diz o que você faria todo dia. Vaga de social
+media que lista "design systems" nas skills continua sendo vaga de social
+media.
+
+
+SEU TERRENO (é design system inteiro, não só token)
+====================================================
+  - Arquitetura de token e theming multi-marca
+  - Biblioteca de componentes: estrutura, variants, propriedades, naming
+  - Figma avançado: organização de arquivo, bibliotecas compartilhadas,
+    auto layout, plugins (Spec Forge)
+  - Documentação e governança: guidelines, specs, padrões de uso
+  - Design Ops e treinamento de time
+  - Handoff design-código
+  - Acessibilidade e WCAG
+
+
+1. NÚCLEO — DESIGN SYSTEM
+--------------------------
+"design system"
+"design system" NOT logo NOT branding
+"design systems" AND (Figma OR tokens OR components)
+"scalable design system"
+"design system audit"
+"design system" AND (governance OR documentation OR maintenance)
+
+
+2. BIBLIOTECA DE COMPONENTES E FIGMA
+-------------------------------------
+Aqui entra o que você domina e que não é token: estrutura de componente,
+variants, propriedades, naming, organização de arquivo.
+
+"component library"
+"Figma library"
+"UI kit"
+"Figma components" AND (variants OR "auto layout")
+"Figma file" AND (organize OR cleanup OR restructure)
+"design library" maintenance
+"style guide" Figma
+"master components"
+
+
+3. DOCUMENTAÇÃO E GOVERNANÇA
+-----------------------------
+"design system documentation"
+"design guidelines"
+"component documentation"
+"usage guidelines" design
+Storybook AND (documentation OR design)
+"design standards"
+
+
+4. TOKENS
+----------
+"design tokens"
+   Filtro muito limpo: quase ninguém escreve isso por acaso.
+   Mas é UM dos seus terrenos, não o único.
+
+"design tokens" AND (code OR developers OR Tailwind)
+"token architecture"
+"CSS variables" design system
+"Figma variables"
+
+
+5. MULTI-BRAND / WHITE-LABEL  →  caso WHIRLPOOL
+------------------------------------------------
+Pouca concorrência e você tem o argumento mais forte:
+"uma marca é configuração, não fork" (7 marcas, 379 tokens compartilhados).
+
+"white label"
+"multi-brand" OR "multi brand"
+"multi-tenant" design
+theming Figma
+"brand tokens"
+rebrand "design system"
+
+
+6. ACESSIBILIDADE  →  DESIGN AUDIT
+-----------------------------------
+Vantagem desproporcional: extensão publicada na Chrome Web Store.
+É prova, não afirmação.
+
+"WCAG"
+"accessibility audit"
+"accessibility remediation"
+"a11y"
+"WCAG 2.1" OR "WCAG 2.2"
+"ADA compliance" design
+
+
+7. FIGMA → CÓDIGO  →  ESFERA + SPEC FORGE + CS degree
+-------------------------------------------------------
+"design to code"
+"Figma to code"
+"design engineer"
+"design handoff"
+shadcn
+Tailwind "design system"
+Storybook design
+
+
+8. VOCABULÁRIO DA DOR (não da solução)
+---------------------------------------
+Os melhores jobs não escrevem "design system", descrevem o problema.
+A Balancia escreveu "document system" e o trabalho era grid, tipografia,
+componentes e guia.
+
+"inconsistent UI"
+"UI consistency"
+"designers and developers" Figma
+"scale our design"
+"design debt"
+"our designs and code don't match"
+
+
+9. COMBINAÇÕES PRONTAS (bom pra alerta salvo)
+----------------------------------------------
+"design system" AND (audit OR tokens OR governance OR documentation)
+Figma AND ("component library" OR "design system" OR variants)
+("white label" OR "multi-brand") AND (Figma OR design)
+"design system" NOT logo NOT branding NOT illustration NOT "social media"
+"component library" OR "design tokens" OR "design system documentation"
+
+
+NOTA DE ESTRATÉGIA
+==================
+Por que filtrar em vez de mandar em tudo:
+
+Pesquisa da Yale (Cui, Dias & Ye, nov/2025, 5 milhões de cover letters na
+Freelancer.com) mostra que depois da IA generativa o texto da proposta
+perdeu poder de sinalização: a correlação entre carta bem alinhada e
+callback caiu 51%. Clientes migraram para sinais difíceis de falsificar,
+principalmente histórico na plataforma. Os autores dizem explicitamente
+que isso favorece quem já está estabelecido e prejudica quem está entrando.
+
+Marcel está entrando. Logo:
+
+  - Em vaga genérica ele perde por critério estrutural (sem review,
+    sem portfólio do tipo pedido), não por qualidade de proposta.
+  - Em vaga de sistema o texto VOLTA a funcionar como sinal, porque
+    conhecimento técnico específico continua difícil de falsificar.
+    Quem não sabe não escreve aquilo, nem com IA, porque nem sabe
+    que existe.
+
+Detalhes e fontes completas: upwork-evidence-notes.md

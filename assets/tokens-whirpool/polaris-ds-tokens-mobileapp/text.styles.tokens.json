@@ -1,0 +1,1075 @@
+{
+  ".Texts": {
+    "Display": {
+      "$type": "typography",
+      "$description": "High-impact text for special moments like hero sections, onboarding screens, success modals, and celebration messages. Use sparingly - maximum 1 per screen. Not for regular page titles.",
+      "$value": {
+        "fontFamily": "{display.font-family}",
+        "fontSize": "{display.font-size}",
+        "fontWeight": "{display.font-weight}",
+        "letterSpacing": "0%",
+        "lineHeight": "{display.line-height}",
+        "textTransform": "none",
+        "textDecoration": "none"
+      }
+    },
+    "Page Title": {
+      "$type": "typography",
+      "$description": "Main title of every screen or page. Examples: \"Dashboard\", \"Profile\", \"Settings\". Always the top level heading that tells users where they are in the app.",
+      "$value": {
+        "fontFamily": "{heading.page-title.font-family}",
+        "fontSize": "{heading.page-title.font-size}",
+        "fontWeight": "{heading.page-title.font-weight}",
+        "letterSpacing": "0%",
+        "lineHeight": "{heading.page-title.line-height}",
+        "textTransform": "none",
+        "textDecoration": "none"
+      }
+    },
+    "Section Title": {
+      "$type": "typography",
+      "$description": "Titles that group related content within a page. Examples: \"Recent Orders\", \"Personal Information\", \"Payment Methods\". Use to organize content into clear sections.",
+      "$value": {
+        "fontFamily": "{heading.section-title.font-family}",
+        "fontSize": "{heading.section-title.font-size}",
+        "fontWeight": "{heading.section-title.font-weight}",
+        "letterSpacing": "0%",
+        "lineHeight": "{heading.subsection-title.line-height}",
+        "textTransform": "none",
+        "textDecoration": "none"
+      }
+    },
+    "Subsection Title": {
+      "$type": "typography",
+      "$description": "Smaller titles within sections to further organize content. Examples: \"Delivery Address\", \"Billing Details\", \"Account Security\". Creates hierarchy within larger sections.",
+      "$value": {
+        "fontFamily": "{heading.subsection-title.font-family}",
+        "fontSize": "{heading.subsection-title.font-size}",
+        "fontWeight": "{heading.subsection-title.font-weight}",
+        "letterSpacing": "0%",
+        "lineHeight": "{heading.subsection-title.line-height}",
+        "textTransform": "none",
+        "textDecoration": "none"
+      }
+    },
+    "Item Title": {
+      "$type": "typography",
+      "$description": "Titles for individual items, cards, or products. Examples: product names in lists, post titles in feeds, card headers. Use when you need a title that's not a page/section organizer.",
+      "$value": {
+        "fontFamily": "{heading.item-title.font-family}",
+        "fontSize": "{heading.item-title.font-size}",
+        "fontWeight": "{heading.item-title.font-weight}",
+        "letterSpacing": "0%",
+        "lineHeight": "{heading.item-title.line-height}",
+        "textTransform": "none",
+        "textDecoration": "none"
+      }
+    },
+    "Body Medium": {
+      "$type": "typography",
+      "$description": "Primary text for reading. Use for main content, important descriptions, article text, and any content users need to read carefully. This is your default body text.",
+      "$value": {
+        "fontFamily": "{body.medium.font-family}",
+        "fontSize": "{body.medium.font-size}",
+        "fontWeight": "{body.medium.font-weight}",
+        "letterSpacing": "0%",
+        "lineHeight": "{body.medium.line-height}",
+        "textTransform": "none",
+        "textDecoration": "none"
+      }
+    },
+    "Body Small": {
+      "$type": "typography",
+      "$description": "Secondary text and supporting information. Use for less important descriptions, helper text, metadata, and content that supports the main message but isn't critical.",
+      "$value": {
+        "fontFamily": "{body.small.font-family}",
+        "fontSize": "{body.small.font-size}",
+        "fontWeight": "{body.small.font-weight}",
+        "letterSpacing": "0%",
+        "lineHeight": "{body.small.line-height}",
+        "textTransform": "none",
+        "textDecoration": "none"
+      }
+    },
+    "Label": {
+      "$type": "typography",
+      "$description": "Custom labels outside of components. Use for manual grouping labels, custom status tags, or category labels when not using pre-built label components.",
+      "$value": {
+        "fontFamily": "{label.font-family}",
+        "fontSize": "{label.font-size}",
+        "fontWeight": "{label.font-weight}",
+        "letterSpacing": "0%",
+        "lineHeight": "{label.line-height}",
+        "textTransform": "none",
+        "textDecoration": "none"
+      }
+    },
+    "Caption": {
+      "$type": "typography",
+      "$description": "Small text for image captions, timestamps, footnotes, and minimal metadata. Examples: \"Last updated: June 16\", \"Photo by John\", legal disclaimers.",
+      "$value": {
+        "fontFamily": "{caption.font-family}",
+        "fontSize": "{caption.font-size}",
+        "fontWeight": "{caption.font-weight}",
+        "letterSpacing": "0%",
+        "lineHeight": "{caption.line-height}",
+        "textTransform": "none",
+        "textDecoration": "none"
+      }
+    }
+  },
+  ".KitchenAid": {
+    "Title": {
+      "H1": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "Avenir LT Std",
+          "fontSize": "{Font.size.3xl}",
+          "fontWeight": 500,
+          "letterSpacing": "0%",
+          "lineHeight": "140%",
+          "textTransform": "none",
+          "textDecoration": "none"
+        }
+      },
+      "H2": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "Avenir LT Std",
+          "fontSize": "{Font.size.xl}",
+          "fontWeight": 500,
+          "letterSpacing": "0%",
+          "lineHeight": "140%",
+          "textTransform": "none",
+          "textDecoration": "none"
+        }
+      },
+      "H3": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "Avenir LT Std",
+          "fontSize": "{Font.size.lg}",
+          "fontWeight": 500,
+          "letterSpacing": "0%",
+          "lineHeight": "140%",
+          "textTransform": "none",
+          "textDecoration": "none"
+        }
+      },
+      "H4": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "Avenir LT Std",
+          "fontSize": "{Font.size.md}",
+          "fontWeight": 500,
+          "letterSpacing": "0%",
+          "lineHeight": "140%",
+          "textTransform": "none",
+          "textDecoration": "none"
+        }
+      },
+      "H5": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "Avenir LT Std",
+          "fontSize": "{Font.size.sm}",
+          "fontWeight": 500,
+          "letterSpacing": "0%",
+          "lineHeight": "140%",
+          "textTransform": "none",
+          "textDecoration": "none"
+        }
+      },
+      "H6": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "Avenir LT Std",
+          "fontSize": "{Font.size.xs}",
+          "fontWeight": 500,
+          "letterSpacing": "0%",
+          "lineHeight": "140%",
+          "textTransform": "none",
+          "textDecoration": "none"
+        }
+      }
+    },
+    "Subtitle": {
+      "Subtitle": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Font.family.kitchenaid.primary}",
+          "fontSize": "{Font.size.md}",
+          "fontWeight": "{Font.weight.kitchenaid.Roman}",
+          "letterSpacing": "0%",
+          "lineHeight": "140%",
+          "textTransform": "none",
+          "textDecoration": "none"
+        }
+      }
+    },
+    "Overline": {
+      "Overline-1": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Font.family.kitchenaid.primary}",
+          "fontSize": "{Font.size.sm}",
+          "fontWeight": "{Font.weight.kitchenaid.Roman}",
+          "letterSpacing": "0%",
+          "lineHeight": "140%",
+          "textTransform": "uppercase",
+          "textDecoration": "none"
+        }
+      },
+      "Overline-2": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Font.family.kitchenaid.primary}",
+          "fontSize": "{Font.size.xs}",
+          "fontWeight": "{Font.weight.kitchenaid.Roman}",
+          "letterSpacing": "0%",
+          "lineHeight": "140%",
+          "textTransform": "uppercase",
+          "textDecoration": "none"
+        }
+      }
+    },
+    "Body": {
+      "Body-1": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Font.family.kitchenaid.primary}",
+          "fontSize": "{Font.size.md}",
+          "fontWeight": "{Font.weight.kitchenaid.Roman}",
+          "letterSpacing": "0%",
+          "lineHeight": "140%",
+          "textTransform": "none",
+          "textDecoration": "none"
+        }
+      },
+      "Body-1-Bold": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "Avenir LT Std",
+          "fontSize": "{Font.size.md}",
+          "fontWeight": 500,
+          "letterSpacing": "0%",
+          "lineHeight": "140%",
+          "textTransform": "none",
+          "textDecoration": "none"
+        }
+      },
+      "Body-2": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Font.family.kitchenaid.primary}",
+          "fontSize": "{Font.size.sm}",
+          "fontWeight": "{Font.weight.kitchenaid.Roman}",
+          "letterSpacing": "0%",
+          "lineHeight": "140%",
+          "textTransform": "none",
+          "textDecoration": "none"
+        }
+      },
+      "Body-2-Bold": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "Avenir LT Std",
+          "fontSize": "{Font.size.sm}",
+          "fontWeight": 500,
+          "letterSpacing": "0%",
+          "lineHeight": "140%",
+          "textTransform": "none",
+          "textDecoration": "none"
+        }
+      }
+    },
+    "Caption": {
+      "Caption": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Font.family.kitchenaid.primary}",
+          "fontSize": "{Font.size.xs}",
+          "fontWeight": "{Font.weight.kitchenaid.Roman}",
+          "letterSpacing": "0%",
+          "lineHeight": "140%",
+          "textTransform": "uppercase",
+          "textDecoration": "none"
+        }
+      }
+    },
+    "Disclaimer": {
+      "Disclaimer": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Font.family.kitchenaid.primary}",
+          "fontSize": "{Font.size.xs}",
+          "fontWeight": "{Font.weight.kitchenaid.Roman}",
+          "letterSpacing": "0%",
+          "lineHeight": "140%",
+          "textTransform": "none",
+          "textDecoration": "none"
+        }
+      }
+    },
+    "Button": {
+      "Button-large": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "Avenir LT Std",
+          "fontSize": "{Font.size.md}",
+          "fontWeight": 500,
+          "letterSpacing": "0%",
+          "lineHeight": "140%",
+          "textTransform": "uppercase",
+          "textDecoration": "none"
+        }
+      },
+      "Button-medium": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "Avenir LT Std",
+          "fontSize": "{Font.size.sm}",
+          "fontWeight": 500,
+          "letterSpacing": "0%",
+          "lineHeight": "140%",
+          "textTransform": "uppercase",
+          "textDecoration": "none"
+        }
+      },
+      "Button-small": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "Avenir LT Std",
+          "fontSize": "{Font.size.xs}",
+          "fontWeight": 500,
+          "letterSpacing": "0%",
+          "lineHeight": "140%",
+          "textTransform": "uppercase",
+          "textDecoration": "none"
+        }
+      }
+    },
+    "Quote": {
+      "Quote": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Font.family.kitchenaid.primary}",
+          "fontSize": "{Font.size.xl}",
+          "fontWeight": "{Font.weight.kitchenaid.Roman}",
+          "letterSpacing": "0%",
+          "lineHeight": "140%",
+          "textTransform": "none",
+          "textDecoration": "none"
+        }
+      },
+      "Quote-overline": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Font.family.kitchenaid.primary}",
+          "fontSize": "{Font.size.lg}",
+          "fontWeight": "{Font.weight.kitchenaid.Roman}",
+          "letterSpacing": "0%",
+          "lineHeight": "140%",
+          "textTransform": "uppercase",
+          "textDecoration": "none"
+        }
+      }
+    }
+  },
+  ".Maytag": {
+    "Title": {
+      "H1": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Font.family.maytag.primary}",
+          "fontSize": "{Font.size.3xl}",
+          "fontWeight": "{Font.weight.maytag.primary.bold}",
+          "letterSpacing": "{Font.letter-spacing.md}",
+          "lineHeight": "140%",
+          "textTransform": "uppercase",
+          "textDecoration": "none"
+        }
+      },
+      "H2": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Font.family.maytag.primary}",
+          "fontSize": "{Font.size.xxl}",
+          "fontWeight": "{Font.weight.maytag.primary.bold}",
+          "letterSpacing": "{Font.letter-spacing.md}",
+          "lineHeight": "140%",
+          "textTransform": "uppercase",
+          "textDecoration": "none"
+        }
+      },
+      "H3": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Font.family.maytag.primary}",
+          "fontSize": "{Font.size.xl}",
+          "fontWeight": "{Font.weight.maytag.primary.bold}",
+          "letterSpacing": "{Font.letter-spacing.md}",
+          "lineHeight": "140%",
+          "textTransform": "uppercase",
+          "textDecoration": "none"
+        }
+      },
+      "H4": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Font.family.maytag.primary}",
+          "fontSize": "{Font.size.lg}",
+          "fontWeight": "{Font.weight.maytag.primary.bold}",
+          "letterSpacing": "{Font.letter-spacing.md}",
+          "lineHeight": "140%",
+          "textTransform": "uppercase",
+          "textDecoration": "none"
+        }
+      },
+      "H5": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "Roboto",
+          "fontSize": "{Font.size.sm}",
+          "fontWeight": "{Font.weight.maytag.secondary.bold}",
+          "letterSpacing": "{Font.letter-spacing.sm}",
+          "lineHeight": "140%",
+          "textTransform": "uppercase",
+          "textDecoration": "none"
+        }
+      },
+      "H6": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "Roboto",
+          "fontSize": "{Font.size.xs}",
+          "fontWeight": "{Font.weight.maytag.secondary.bold}",
+          "letterSpacing": "{Font.letter-spacing.sm}",
+          "lineHeight": "140%",
+          "textTransform": "uppercase",
+          "textDecoration": "none"
+        }
+      }
+    },
+    "Subtitle": {
+      "Subtitle": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "Roboto",
+          "fontSize": "{Font.size.md}",
+          "fontWeight": "{Font.weight.maytag.secondary.regular}",
+          "letterSpacing": "{Font.letter-spacing.sm}",
+          "lineHeight": "140%",
+          "textTransform": "none",
+          "textDecoration": "none"
+        }
+      }
+    },
+    "Overline": {
+      "Overline-1": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "Roboto",
+          "fontSize": "{Font.size.md}",
+          "fontWeight": "{Font.weight.maytag.secondary.bold}",
+          "letterSpacing": "{Font.letter-spacing.sm}",
+          "lineHeight": "140%",
+          "textTransform": "uppercase",
+          "textDecoration": "none"
+        }
+      },
+      "Overline-2": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "Roboto",
+          "fontSize": "{Font.size.sm}",
+          "fontWeight": "{Font.weight.maytag.secondary.bold}",
+          "letterSpacing": "{Font.letter-spacing.sm}",
+          "lineHeight": "140%",
+          "textTransform": "uppercase",
+          "textDecoration": "none"
+        }
+      }
+    },
+    "Body": {
+      "Body-1": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "Roboto",
+          "fontSize": "{Font.size.sm}",
+          "fontWeight": "{Font.weight.maytag.secondary.regular}",
+          "letterSpacing": "{Font.letter-spacing.sm}",
+          "lineHeight": "140%",
+          "textTransform": "none",
+          "textDecoration": "none"
+        }
+      },
+      "Body-1-Bold": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "Roboto",
+          "fontSize": "{Font.size.sm}",
+          "fontWeight": "{Font.weight.maytag.secondary.bold}",
+          "letterSpacing": "{Font.letter-spacing.sm}",
+          "lineHeight": "140%",
+          "textTransform": "none",
+          "textDecoration": "none"
+        }
+      },
+      "Body-2": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "Roboto",
+          "fontSize": "{Font.size.xs}",
+          "fontWeight": "{Font.weight.maytag.secondary.regular}",
+          "letterSpacing": "{Font.letter-spacing.sm}",
+          "lineHeight": "140%",
+          "textTransform": "none",
+          "textDecoration": "none"
+        }
+      },
+      "Body-2-Bold": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "Roboto",
+          "fontSize": "{Font.size.xs}",
+          "fontWeight": "{Font.weight.maytag.secondary.bold}",
+          "letterSpacing": "{Font.letter-spacing.sm}",
+          "lineHeight": "140%",
+          "textTransform": "none",
+          "textDecoration": "none"
+        }
+      }
+    },
+    "Caption": {
+      "Caption": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "Roboto",
+          "fontSize": "{Font.size.xs}",
+          "fontWeight": "{Font.weight.maytag.secondary.regular}",
+          "letterSpacing": "{Font.letter-spacing.sm}",
+          "lineHeight": "140%",
+          "textTransform": "none",
+          "textDecoration": "none"
+        }
+      }
+    },
+    "Disclaimer": {
+      "Disclaimer": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "Roboto",
+          "fontSize": "{Font.size.xs}",
+          "fontWeight": "{Font.weight.maytag.secondary.regular}",
+          "letterSpacing": "{Font.letter-spacing.sm}",
+          "lineHeight": "140%",
+          "textTransform": "none",
+          "textDecoration": "none"
+        }
+      }
+    },
+    "Button": {
+      "Button-Large": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Font.family.maytag.primary}",
+          "fontSize": "{Font.size.md}",
+          "fontWeight": "{Font.weight.maytag.primary.bold}",
+          "letterSpacing": "{Font.letter-spacing.sm}",
+          "lineHeight": "140%",
+          "textTransform": "none",
+          "textDecoration": "none"
+        }
+      },
+      "Button-Medium": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Font.family.maytag.primary}",
+          "fontSize": "{Font.size.sm}",
+          "fontWeight": "{Font.weight.maytag.primary.bold}",
+          "letterSpacing": "{Font.letter-spacing.sm}",
+          "lineHeight": "140%",
+          "textTransform": "none",
+          "textDecoration": "none"
+        }
+      },
+      "Button-Small": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Font.family.maytag.primary}",
+          "fontSize": "{Font.size.xs}",
+          "fontWeight": "{Font.weight.maytag.primary.bold}",
+          "letterSpacing": "0%",
+          "lineHeight": "140%",
+          "textTransform": "none",
+          "textDecoration": "none"
+        }
+      }
+    }
+  },
+  ".Whirlpool": {
+    "Title": {
+      "H1": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Font.family.whirlpool.primary}",
+          "fontSize": "{Font.size.3xl}",
+          "fontWeight": "{Font.weight.whirlpool.Medium}",
+          "letterSpacing": "0%",
+          "lineHeight": "140%",
+          "textTransform": "none",
+          "textDecoration": "none"
+        }
+      },
+      "H2": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Font.family.whirlpool.primary}",
+          "fontSize": "{Font.size.xl}",
+          "fontWeight": "{Font.weight.whirlpool.Medium}",
+          "letterSpacing": "0%",
+          "lineHeight": "140%",
+          "textTransform": "none",
+          "textDecoration": "none"
+        }
+      },
+      "H3": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Font.family.whirlpool.primary}",
+          "fontSize": "{Font.size.lg}",
+          "fontWeight": "{Font.weight.whirlpool.Medium}",
+          "letterSpacing": "0%",
+          "lineHeight": "140%",
+          "textTransform": "none",
+          "textDecoration": "none"
+        }
+      },
+      "H4": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Font.family.whirlpool.primary}",
+          "fontSize": "{Font.size.md}",
+          "fontWeight": "{Font.weight.whirlpool.Medium}",
+          "letterSpacing": "0%",
+          "lineHeight": "140%",
+          "textTransform": "none",
+          "textDecoration": "none"
+        }
+      },
+      "H5": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Font.family.whirlpool.primary}",
+          "fontSize": "{Font.size.sm}",
+          "fontWeight": "{Font.weight.whirlpool.Medium}",
+          "letterSpacing": "0%",
+          "lineHeight": "140%",
+          "textTransform": "none",
+          "textDecoration": "none"
+        }
+      },
+      "H6": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Semantics.Typography.font-family.primary}",
+          "fontSize": "{Font.size.xs}",
+          "fontWeight": "{Semantics.Typography.font-weight.Primary font.medium}",
+          "letterSpacing": "0%",
+          "lineHeight": "140%",
+          "textTransform": "none",
+          "textDecoration": "none"
+        }
+      }
+    },
+    "Overline": {
+      "Overline-1": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Font.family.whirlpool.primary}",
+          "fontSize": "{Font.size.lg}",
+          "fontWeight": "{Font.weight.whirlpool.Regular}",
+          "letterSpacing": "{Font.letter-spacing.sm}",
+          "lineHeight": "140%",
+          "textTransform": "none",
+          "textDecoration": "none"
+        }
+      },
+      "Overline-2": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Font.family.whirlpool.primary}",
+          "fontSize": "{Font.size.md}",
+          "fontWeight": "{Font.weight.whirlpool.Regular}",
+          "letterSpacing": "{Font.letter-spacing.sm}",
+          "lineHeight": "140%",
+          "textTransform": "none",
+          "textDecoration": "none"
+        }
+      }
+    },
+    "Subtitle": {
+      "Subtitle": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Font.family.whirlpool.primary}",
+          "fontSize": "{Font.size.md}",
+          "fontWeight": "{Font.weight.whirlpool.Regular}",
+          "letterSpacing": "0%",
+          "lineHeight": "140%",
+          "textTransform": "none",
+          "textDecoration": "none"
+        }
+      }
+    },
+    "Body": {
+      "Body-1": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Font.family.whirlpool.primary}",
+          "fontSize": "{Font.size.sm}",
+          "fontWeight": "{Font.weight.whirlpool.Regular}",
+          "letterSpacing": "0%",
+          "lineHeight": "140%",
+          "textTransform": "none",
+          "textDecoration": "none"
+        }
+      },
+      "Body-1-Bold": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Font.family.whirlpool.primary}",
+          "fontSize": "{Font.size.sm}",
+          "fontWeight": "{Font.weight.whirlpool.Bold}",
+          "letterSpacing": "0%",
+          "lineHeight": "140%",
+          "textTransform": "none",
+          "textDecoration": "none"
+        }
+      },
+      "Body-2": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Font.family.whirlpool.primary}",
+          "fontSize": "{Font.size.xs}",
+          "fontWeight": "{Font.weight.whirlpool.Regular}",
+          "letterSpacing": "0%",
+          "lineHeight": "140%",
+          "textTransform": "none",
+          "textDecoration": "none"
+        }
+      },
+      "Body-2-Bold": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Font.family.whirlpool.primary}",
+          "fontSize": "{Font.size.xs}",
+          "fontWeight": "{Font.weight.whirlpool.Bold}",
+          "letterSpacing": "0%",
+          "lineHeight": "140%",
+          "textTransform": "none",
+          "textDecoration": "none"
+        }
+      }
+    },
+    "Caption": {
+      "Caption": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Font.family.whirlpool.primary}",
+          "fontSize": "{Font.size.xs}",
+          "fontWeight": "{Font.weight.whirlpool.Regular}",
+          "letterSpacing": "0%",
+          "lineHeight": "140%",
+          "textTransform": "none",
+          "textDecoration": "none"
+        }
+      }
+    },
+    "Disclaimer": {
+      "Disclaimer": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Font.family.whirlpool.primary}",
+          "fontSize": "{Font.size.xs}",
+          "fontWeight": "{Font.weight.whirlpool.Regular}",
+          "letterSpacing": "0%",
+          "lineHeight": "140%",
+          "textTransform": "none",
+          "textDecoration": "none"
+        }
+      }
+    },
+    "Button": {
+      "Button-Large": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Font.family.whirlpool.primary}",
+          "fontSize": "{Font.size.md}",
+          "fontWeight": "{Font.weight.whirlpool.Bold}",
+          "letterSpacing": "0%",
+          "lineHeight": "140%",
+          "textTransform": "none",
+          "textDecoration": "none"
+        }
+      },
+      "Button-Medium": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Font.family.whirlpool.primary}",
+          "fontSize": "{Font.size.sm}",
+          "fontWeight": "{Font.weight.whirlpool.Bold}",
+          "letterSpacing": "0%",
+          "lineHeight": "140%",
+          "textTransform": "none",
+          "textDecoration": "none"
+        }
+      },
+      "Button-Small": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Font.family.whirlpool.primary}",
+          "fontSize": "{Font.size.xs}",
+          "fontWeight": "{Font.weight.whirlpool.Bold}",
+          "letterSpacing": "0%",
+          "lineHeight": "140%",
+          "textTransform": "none",
+          "textDecoration": "none"
+        }
+      }
+    }
+  },
+  ".JennAir": {
+    "Title": {
+      "H1": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Font.family.jennair.primary}",
+          "fontSize": "{Font.size.3xl}",
+          "fontWeight": "{Font.weight.jennair.bold}",
+          "letterSpacing": "0%",
+          "lineHeight": "140%",
+          "textTransform": "uppercase",
+          "textDecoration": "none"
+        }
+      },
+      "H2": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Font.family.jennair.primary}",
+          "fontSize": "{Font.size.xxl}",
+          "fontWeight": "{Font.weight.jennair.bold}",
+          "letterSpacing": "0%",
+          "lineHeight": "140%",
+          "textTransform": "uppercase",
+          "textDecoration": "none"
+        }
+      },
+      "H3": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Font.family.jennair.primary}",
+          "fontSize": "{Font.size.xl}",
+          "fontWeight": "{Font.weight.jennair.bold}",
+          "letterSpacing": "0%",
+          "lineHeight": "140%",
+          "textTransform": "uppercase",
+          "textDecoration": "none"
+        }
+      },
+      "H4": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Font.family.jennair.primary}",
+          "fontSize": "{Font.size.lg}",
+          "fontWeight": "{Font.weight.jennair.bold}",
+          "letterSpacing": "0%",
+          "lineHeight": "140%",
+          "textTransform": "uppercase",
+          "textDecoration": "none"
+        }
+      },
+      "H5": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Font.family.jennair.primary}",
+          "fontSize": "{Font.size.md}",
+          "fontWeight": "{Font.weight.jennair.bold}",
+          "letterSpacing": "0%",
+          "lineHeight": "140%",
+          "textTransform": "uppercase",
+          "textDecoration": "none"
+        }
+      },
+      "H6": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Font.family.jennair.primary}",
+          "fontSize": "{Font.size.sm}",
+          "fontWeight": "{Font.weight.jennair.bold}",
+          "letterSpacing": "0%",
+          "lineHeight": "140%",
+          "textTransform": "uppercase",
+          "textDecoration": "none"
+        }
+      }
+    },
+    "Overline": {
+      "Overline-1": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Font.family.jennair.primary}",
+          "fontSize": "{Font.size.md}",
+          "fontWeight": "{Font.weight.jennair.regular}",
+          "letterSpacing": "0%",
+          "lineHeight": "140%",
+          "textTransform": "uppercase",
+          "textDecoration": "none"
+        }
+      },
+      "Overline-2": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Font.family.jennair.primary}",
+          "fontSize": "{Font.size.sm}",
+          "fontWeight": "{Font.weight.jennair.regular}",
+          "letterSpacing": "0%",
+          "lineHeight": "140%",
+          "textTransform": "uppercase",
+          "textDecoration": "none"
+        }
+      }
+    },
+    "Subtitle": {
+      "Subtitle": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Font.family.jennair.primary}",
+          "fontSize": "{Font.size.sm}",
+          "fontWeight": "{Font.weight.jennair.regular}",
+          "letterSpacing": "0%",
+          "lineHeight": "140%",
+          "textTransform": "none",
+          "textDecoration": "none"
+        }
+      }
+    },
+    "Body": {
+      "Body-1": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Font.family.jennair.primary}",
+          "fontSize": "{Font.size.sm}",
+          "fontWeight": "{Font.weight.jennair.regular}",
+          "letterSpacing": "0%",
+          "lineHeight": "140%",
+          "textTransform": "none",
+          "textDecoration": "none"
+        }
+      },
+      "Body-1-Bold": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Font.family.jennair.primary}",
+          "fontSize": "{Font.size.sm}",
+          "fontWeight": "{Font.weight.jennair.bold}",
+          "letterSpacing": "0%",
+          "lineHeight": "140%",
+          "textTransform": "none",
+          "textDecoration": "none"
+        }
+      },
+      "Body-2": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Font.family.jennair.primary}",
+          "fontSize": "{Font.size.xs}",
+          "fontWeight": "{Font.weight.jennair.regular}",
+          "letterSpacing": "0%",
+          "lineHeight": "140%",
+          "textTransform": "none",
+          "textDecoration": "none"
+        }
+      },
+      "Body-2-Bold": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Font.family.jennair.primary}",
+          "fontSize": "12px",
+          "fontWeight": "{Font.weight.jennair.bold}",
+          "letterSpacing": "0%",
+          "lineHeight": "140%",
+          "textTransform": "none",
+          "textDecoration": "none"
+        }
+      }
+    },
+    "Caption": {
+      "Caption": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Font.family.jennair.primary}",
+          "fontSize": "{Font.size.xs}",
+          "fontWeight": "{Font.weight.jennair.regular}",
+          "letterSpacing": "0%",
+          "lineHeight": "140%",
+          "textTransform": "uppercase",
+          "textDecoration": "none"
+        }
+      }
+    },
+    "Disclaimer": {
+      "Disclaimer": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Font.family.jennair.primary}",
+          "fontSize": "{Font.size.xs}",
+          "fontWeight": "{Font.weight.jennair.regular}",
+          "letterSpacing": "0%",
+          "lineHeight": "140%",
+          "textTransform": "none",
+          "textDecoration": "none"
+        }
+      }
+    },
+    "Button": {
+      "Button-Large": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Font.family.jennair.primary}",
+          "fontSize": "{Font.size.md}",
+          "fontWeight": "{Font.weight.jennair.bold}",
+          "letterSpacing": "0%",
+          "lineHeight": "140%",
+          "textTransform": "uppercase",
+          "textDecoration": "none"
+        }
+      },
+      "Button-Medium": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Font.family.jennair.primary}",
+          "fontSize": "{Font.size.sm}",
+          "fontWeight": "{Font.weight.jennair.bold}",
+          "letterSpacing": "0%",
+          "lineHeight": "140%",
+          "textTransform": "uppercase",
+          "textDecoration": "none"
+        }
+      },
+      "Button-Small": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Font.family.jennair.primary}",
+          "fontSize": "{Font.size.xs}",
+          "fontWeight": "{Font.weight.jennair.bold}",
+          "letterSpacing": "0%",
+          "lineHeight": "140%",
+          "textTransform": "uppercase",
+          "textDecoration": "none"
+        }
+      }
+    }
+  }
+}

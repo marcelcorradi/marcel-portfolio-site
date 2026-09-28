@@ -1,0 +1,52 @@
+{
+  "Mobile": {
+    "$type": "grid",
+    "$description": "Grid for android phone screens with resolutions starting at 360px up to 412px width.",
+    "$value": [
+      {
+        "pattern": "columns",
+        "visible": true,
+        "alignment": "stretch",
+        "color": "#68cdff33",
+        "gutterSize": "{Spacing.4}",
+        "count": 4,
+        "offset": "{Spacing.4}"
+      },
+      {
+        "pattern": "grid",
+        "visible": true,
+        "color": "#ff00000d",
+        "sectionSize": "4px"
+      },
+      {
+        "pattern": "grid",
+        "visible": true,
+        "color": "#ff00001a",
+        "sectionSize": "8px"
+      }
+    ]
+  },
+  "_icon-safe-area": {
+    "$type": "grid",
+    "$value": [
+      {
+        "pattern": "columns",
+        "visible": true,
+        "alignment": "stretch",
+        "color": "#ff00001a",
+        "gutterSize": "20px",
+        "count": 1,
+        "offset": "2px"
+      },
+      {
+        "pattern": "rows",
+        "visible": true,
+        "alignment": "stretch",
+        "color": "#ff00001a",
+        "gutterSize": "20px",
+        "count": 1,
+        "offset": "2px"
+      }
+    ]
+  }
+}

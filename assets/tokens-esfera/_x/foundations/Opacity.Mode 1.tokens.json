@@ -1,0 +1,8 @@
+{
+  "Behavior": {
+    "Disabled": {
+      "$type": "dimension",
+      "$value": "{Opacity.Medium}"
+    }
+  }
+}

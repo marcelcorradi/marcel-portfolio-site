@@ -1,0 +1,8 @@
+{
+  "Layout": {
+    "Default": {
+      "$type": "dimension",
+      "$value": "{Border.Radius.MD}"
+    }
+  }
+}

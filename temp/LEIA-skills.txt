@@ -1,0 +1,60 @@
+SOBRE AS SKILLS SUGERIDAS — leia antes de preencher
+====================================================
+
+⚠️ NÃO CONSEGUI CONFIRMAR O CATÁLOGO OFICIAL DO UPWORK.
+
+Pesquisei e nenhuma fonte publica a lista completa de skills disponíveis. Então
+as skills nos arquivos são SUGESTÕES, não uma lista verificada. Se alguma não
+existir no autocomplete, é só trocar pela mais próxima que aparecer.
+
+UMA COISA QUE CONTRARIA O QUE VOCÊ VIU
+--------------------------------------
+Você disse que "design system" não existe como skill no Upwork. Mas a vaga da
+fintech que você me mandou lista, nas skills dela:
+
+  "Figma, design systems, responsive web design, auto-layout, Figma variables"
+
+Isso é evidência forte de que a skill EXISTE. Possibilidades:
+  - está no plural ("Design Systems"), não no singular
+  - aparece só depois de digitar algumas letras
+  - o campo de skills do PORTFÓLIO é mais restrito que o do PERFIL ou o das VAGAS
+
+Vale testar digitando "design sys" e ver o que aparece.
+
+O QUE VOCÊ JÁ CONFIRMOU QUE EXISTE
+-----------------------------------
+No print do card do Onfly você tinha selecionado:
+  Product Design · Figma · AI Code Generator
+
+Então esses três são reais. "AI Code Generator" é um achado bom e vale usar no
+Onfly (agentes de IA) e no Spec Forge.
+
+ESTRATÉGIA PARA OS 5 SLOTS
+---------------------------
+As skills são indexadas na busca, é assim que cliente te acha. Duas regras:
+
+1. NÃO repita as mesmas 5 em todos os projetos. Cobertura ampla vale mais que
+   reforço. Se os seis projetos usarem tags diferentes, você aparece em mais
+   buscas.
+
+2. Priorize a skill que descreve O QUE O CLIENTE PROCURA, não o que você usou.
+   "Figma" traz muita gente; "Design Token" traz pouca e qualificada.
+
+SE "DESIGN SYSTEMS" NÃO EXISTIR, tente nesta ordem:
+  Design Token · Component Library · UI Design · Product Design ·
+  Web Design · Style Guide · Brand Identity & Guidelines
+
+PARA ACESSIBILIDADE, tente:
+  Accessibility · WCAG · Web Accessibility · Section 508
+
+DISTRIBUIÇÃO SUGERIDA (se todas existirem)
+-------------------------------------------
+Onfly           Design Systems · Figma · Design Token · UX & UI Design · Accessibility
+Whirlpool       Design Systems · Design Token · Figma · UX & UI Design · Brand Identity
+Esfera          Design Systems · Design Token · Figma · UX & UI Design · Product Design
+Design Audit    Accessibility · Design Systems · UX & UI Design · JavaScript · Product Design
+Atomic Colors   Design Systems · Accessibility · UX & UI Design · JavaScript · Web Design
+Spec Forge      Figma · Design Systems · Design Token · JavaScript · UX & UI Design
+
+Se quiser mais cobertura, troque uma repetida por: AI Code Generator (Onfly e
+Spec Forge), Design Ops, ou Prototyping.

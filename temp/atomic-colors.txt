@@ -1,0 +1,30 @@
+PROJECT TITLE
+Atomic Colors: colour scales that check themselves
+(49 caracteres)
+
+YOUR ROLE
+Designer and developer, solo
+
+PROJECT DESCRIPTION
+Building colour scales by hand is slow, and the part people skip is verification. A palette can look right and still collapse for someone with colour blindness, and you find out after it ships.
+
+Atomic Colors generates eleven shades from one hex, layered over white or black, so the exported code matches what you would have got by hand.
+
+The checking is the part I care about. It scores every semantic colour under three types of colour blindness using DeltaE 2000 and judges it on the worst. If two are not distinguishable, it fixes that first.
+
+Exports to CSS, SCSS, JS, JSON and Figma.
+
+(550 caracteres)
+
+SKILLS (5 max)
+Design Systems
+Accessibility
+UX & UI Design
+JavaScript
+Web Design
+
+COVER IMAGE
+atomic-colors-cover.png
+
+LINK
+https://marcelcorradi.com/cases/atomic-colors

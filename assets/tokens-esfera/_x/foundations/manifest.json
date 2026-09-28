@@ -1,0 +1,63 @@
+{
+  "name": "Design Tokens",
+  "collections": {
+    "Colors": {
+      "modes": {
+        "Light Mode": [
+          "Colors.Light Mode.tokens.json"
+        ],
+        "Dark Mode": [
+          "Colors.Dark Mode.tokens.json"
+        ]
+      }
+    },
+    "Spacing": {
+      "modes": {
+        "Desktop (1440)": [
+          "Spacing.Desktop (1440).tokens.json"
+        ],
+        "Mobile (375)": [
+          "Spacing.Mobile (375).tokens.json"
+        ]
+      }
+    },
+    "Border Radius": {
+      "modes": {
+        "Desktop (1440)": [
+          "Border Radius.Desktop (1440).tokens.json"
+        ],
+        "Mobile": [
+          "Border Radius.Mobile.tokens.json"
+        ]
+      }
+    },
+    "Opacity": {
+      "modes": {
+        "Mode 1": [
+          "Opacity.Mode 1.tokens.json"
+        ]
+      }
+    },
+    "Typography": {
+      "modes": {
+        "Desktop": [
+          "Typography.Desktop.tokens.json"
+        ],
+        "Mobile": [
+          "Typography.Mobile.tokens.json"
+        ]
+      }
+    }
+  },
+  "styles": {
+    "text": [
+      "text.styles.tokens.json"
+    ],
+    "effect": [
+      "effect.styles.tokens.json"
+    ],
+    "grid": [
+      "grid.styles.tokens.json"
+    ]
+  }
+}

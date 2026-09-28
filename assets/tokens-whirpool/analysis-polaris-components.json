@@ -1,0 +1,4200 @@
+{
+  "totalComponents": 342,
+  "componentSets": 38,
+  "totalVariants": 291,
+  "variantBreakdown": [
+    {
+      "id": "668:8566",
+      "name": "Button",
+      "variantCount": 99,
+      "variantProperties": [
+        "has Leading Icon#261:5",
+        "has Trailing Icon#261:10",
+        "Label text#506:1",
+        "Leading Icon#965:0",
+        "Trailing Icon#965:25",
+        "Type",
+        "Style",
+        "State",
+        "Height"
+      ]
+    },
+    {
+      "id": "668:5414",
+      "name": "Maytag",
+      "variantCount": 20,
+      "variantProperties": [
+        "Style",
+        "Size"
+      ]
+    },
+    {
+      "id": "668:5460",
+      "name": "JennAir",
+      "variantCount": 20,
+      "variantProperties": [
+        "Style",
+        "Size",
+        "Icon"
+      ]
+    },
+    {
+      "id": "668:5656",
+      "name": "Whirlpool",
+      "variantCount": 20,
+      "variantProperties": [
+        "Style",
+        "Size",
+        "Detail"
+      ]
+    },
+    {
+      "id": "668:5203",
+      "name": "KitchenAid",
+      "variantCount": 15,
+      "variantProperties": [
+        "Style",
+        "Size"
+      ]
+    },
+    {
+      "id": "8220:12066",
+      "name": "_Button 2",
+      "variantCount": 12,
+      "variantProperties": [
+        "Label#8220:0",
+        "has Leading Icon#8220:13",
+        "has Trailing Icon#8220:26",
+        "Leading Icon#8220:39",
+        "Trailing Icon#8220:52",
+        "Type",
+        "State"
+      ]
+    },
+    {
+      "id": "7203:23211",
+      "name": "Progress Bar",
+      "variantCount": 8,
+      "variantProperties": [
+        "State",
+        "is Enabled"
+      ]
+    },
+    {
+      "id": "3140:969",
+      "name": "Bottom sheet",
+      "variantCount": 7,
+      "variantProperties": [
+        "Show Swiper#3140:1",
+        "Second button#3140:2",
+        "Temperature type#3168:0",
+        "Container 1#7389:0",
+        "Container 2#7389:8",
+        "Container 3#7389:16",
+        "Show Container 1#7403:0",
+        "Show Container 2#7403:8",
+        "Show Container 3#7403:16",
+        "Type",
+        "CnC"
+      ]
+    },
+    {
+      "id": "2674:3220",
+      "name": "Appliance Card",
+      "variantCount": 7,
+      "variantProperties": [
+        "Show Subtitle#2674:8",
+        "Status#2674:9",
+        "Show Badge#2674:10",
+        "Show Progress bar#2674:11",
+        "Machine#2674:12",
+        "Information#2674:13",
+        "First Temperature#2674:23",
+        "Second Temperature#2674:29",
+        "Show Second Status#2674:35",
+        "Paused#2674:41",
+        "Offine#2674:47",
+        "State"
+      ]
+    },
+    {
+      "id": "949:3725",
+      "name": "Input",
+      "variantCount": 6,
+      "variantProperties": [
+        "Field text#950:2",
+        "👁️ Field icon#950:10",
+        "Helper area#950:24",
+        "👁️ Helper text#950:36",
+        "Label text#1113:1",
+        "👁️ Label#1113:7",
+        "👁️ Required#1113:13",
+        "Helper text#1116:19",
+        "Field icon#1116:25",
+        "Helper icon#1116:31",
+        "👁️ Helper icon#1116:37",
+        "State"
+      ]
+    }
+  ],
+  "mostUsed": [],
+  "unused": [
+    {
+      "id": "7405:1818",
+      "name": "_PIcker",
+      "instanceCount": 0
+    },
+    {
+      "id": "7405:1819",
+      "name": "_Toggle and Description",
+      "instanceCount": 0
+    },
+    {
+      "id": "7405:1881",
+      "name": "_Picker and Toggle",
+      "instanceCount": 0
+    },
+    {
+      "id": "7846:12406",
+      "name": "_Time Picker",
+      "instanceCount": 0
+    },
+    {
+      "id": "7648:21751",
+      "name": "_Temperature Picker",
+      "instanceCount": 0
+    },
+    {
+      "id": "8524:10632",
+      "name": "_Horizontal Wheel Picker",
+      "instanceCount": 0
+    },
+    {
+      "id": "965:383",
+      "name": "search-24",
+      "instanceCount": 0
+    },
+    {
+      "id": "965:384",
+      "name": "search-40",
+      "instanceCount": 0
+    },
+    {
+      "id": "965:397",
+      "name": "search-20",
+      "instanceCount": 0
+    },
+    {
+      "id": "965:398",
+      "name": "search-48",
+      "instanceCount": 0
+    },
+    {
+      "id": "965:435",
+      "name": "visibility-20",
+      "instanceCount": 0
+    },
+    {
+      "id": "965:436",
+      "name": "visibility-24",
+      "instanceCount": 0
+    },
+    {
+      "id": "965:437",
+      "name": "visibility-40",
+      "instanceCount": 0
+    },
+    {
+      "id": "965:438",
+      "name": "visibility-48",
+      "instanceCount": 0
+    },
+    {
+      "id": "965:472",
+      "name": "visibility_off-48",
+      "instanceCount": 0
+    },
+    {
+      "id": "965:473",
+      "name": "visibility_off-40",
+      "instanceCount": 0
+    },
+    {
+      "id": "965:474",
+      "name": "visibility_off-24",
+      "instanceCount": 0
+    },
+    {
+      "id": "965:475",
+      "name": "visibility_off-20",
+      "instanceCount": 0
+    },
+    {
+      "id": "1022:2122",
+      "name": "google-24",
+      "instanceCount": 0
+    },
+    {
+      "id": "1268:1826",
+      "name": "google-40",
+      "instanceCount": 0
+    },
+    {
+      "id": "1268:1827",
+      "name": "google-48",
+      "instanceCount": 0
+    },
+    {
+      "id": "1268:1825",
+      "name": "google-20",
+      "instanceCount": 0
+    },
+    {
+      "id": "1022:2115",
+      "name": "amazon-24",
+      "instanceCount": 0
+    },
+    {
+      "id": "1268:1716",
+      "name": "amazon-20",
+      "instanceCount": 0
+    },
+    {
+      "id": "1174:629",
+      "name": "amazon-40",
+      "instanceCount": 0
+    },
+    {
+      "id": "1268:1715",
+      "name": "amazon-48",
+      "instanceCount": 0
+    },
+    {
+      "id": "1022:2121",
+      "name": "apple-24",
+      "instanceCount": 0
+    },
+    {
+      "id": "1268:1781",
+      "name": "apple-40",
+      "instanceCount": 0
+    },
+    {
+      "id": "1268:1782",
+      "name": "apple-20",
+      "instanceCount": 0
+    },
+    {
+      "id": "1268:1780",
+      "name": "apple-48",
+      "instanceCount": 0
+    },
+    {
+      "id": "1022:2116",
+      "name": "google-flat-24",
+      "instanceCount": 0
+    },
+    {
+      "id": "1268:1761",
+      "name": "google-flat-20",
+      "instanceCount": 0
+    },
+    {
+      "id": "1268:1760",
+      "name": "google-flat-40",
+      "instanceCount": 0
+    },
+    {
+      "id": "1268:1759",
+      "name": "google-flat-48",
+      "instanceCount": 0
+    },
+    {
+      "id": "1022:2118",
+      "name": "amazon-flat-24",
+      "instanceCount": 0
+    },
+    {
+      "id": "1022:2119",
+      "name": "amazon-flat-40",
+      "instanceCount": 0
+    },
+    {
+      "id": "1022:2120",
+      "name": "amazon-flat-48",
+      "instanceCount": 0
+    },
+    {
+      "id": "1022:2117",
+      "name": "amazon-flat-20",
+      "instanceCount": 0
+    },
+    {
+      "id": "965:4747",
+      "name": "mail-20",
+      "instanceCount": 0
+    },
+    {
+      "id": "965:4746",
+      "name": "mail-24",
+      "instanceCount": 0
+    },
+    {
+      "id": "965:4745",
+      "name": "mail-40",
+      "instanceCount": 0
+    },
+    {
+      "id": "965:4744",
+      "name": "mail-48",
+      "instanceCount": 0
+    },
+    {
+      "id": "965:4123",
+      "name": "arrow_forward-20",
+      "instanceCount": 0
+    },
+    {
+      "id": "965:4124",
+      "name": "arrow_forward-24",
+      "instanceCount": 0
+    },
+    {
+      "id": "965:4125",
+      "name": "arrow_forward-40",
+      "instanceCount": 0
+    },
+    {
+      "id": "965:4126",
+      "name": "arrow_forward-48",
+      "instanceCount": 0
+    },
+    {
+      "id": "1143:201",
+      "name": "arrow_down-20",
+      "instanceCount": 0
+    },
+    {
+      "id": "1143:202",
+      "name": "arrow_down-24",
+      "instanceCount": 0
+    },
+    {
+      "id": "1143:203",
+      "name": "arrow_down-40",
+      "instanceCount": 0
+    },
+    {
+      "id": "1143:204",
+      "name": "arrow_down-48",
+      "instanceCount": 0
+    },
+    {
+      "id": "1268:1921",
+      "name": "more_horiz-20",
+      "instanceCount": 0
+    },
+    {
+      "id": "1268:1920",
+      "name": "more_horiz-24",
+      "instanceCount": 0
+    },
+    {
+      "id": "1268:1919",
+      "name": "more_horiz-40",
+      "instanceCount": 0
+    },
+    {
+      "id": "1268:1918",
+      "name": "more_horiz-48",
+      "instanceCount": 0
+    },
+    {
+      "id": "1299:109",
+      "name": "keyboard_arrow_down-24",
+      "instanceCount": 0
+    },
+    {
+      "id": "1299:110",
+      "name": "keyboard_arrow_down-20",
+      "instanceCount": 0
+    },
+    {
+      "id": "1299:108",
+      "name": "keyboard_arrow_down-40",
+      "instanceCount": 0
+    },
+    {
+      "id": "1299:107",
+      "name": "keyboard_arrow_down-48",
+      "instanceCount": 0
+    },
+    {
+      "id": "1862:784",
+      "name": "delete_48",
+      "instanceCount": 0
+    },
+    {
+      "id": "1862:785",
+      "name": "delete_40",
+      "instanceCount": 0
+    },
+    {
+      "id": "1862:786",
+      "name": "delete_24",
+      "instanceCount": 0
+    },
+    {
+      "id": "1862:787",
+      "name": "delete_20",
+      "instanceCount": 0
+    },
+    {
+      "id": "1866:838",
+      "name": "logout_48",
+      "instanceCount": 0
+    },
+    {
+      "id": "1866:837",
+      "name": "logout_40",
+      "instanceCount": 0
+    },
+    {
+      "id": "1866:836",
+      "name": "logout_24",
+      "instanceCount": 0
+    },
+    {
+      "id": "1866:835",
+      "name": "logout_20",
+      "instanceCount": 0
+    },
+    {
+      "id": "1914:11306",
+      "name": "warning-48",
+      "instanceCount": 0
+    },
+    {
+      "id": "1914:11305",
+      "name": "warning-40",
+      "instanceCount": 0
+    },
+    {
+      "id": "1914:11304",
+      "name": "warning-24",
+      "instanceCount": 0
+    },
+    {
+      "id": "1914:11303",
+      "name": "warning-20",
+      "instanceCount": 0
+    },
+    {
+      "id": "2018:773",
+      "name": "wifi-48",
+      "instanceCount": 0
+    },
+    {
+      "id": "2018:772",
+      "name": "wifi-40",
+      "instanceCount": 0
+    },
+    {
+      "id": "2018:771",
+      "name": "wifi-24",
+      "instanceCount": 0
+    },
+    {
+      "id": "2018:770",
+      "name": "wifi-20",
+      "instanceCount": 0
+    },
+    {
+      "id": "3196:1472",
+      "name": "radio-icon-48",
+      "instanceCount": 0
+    },
+    {
+      "id": "3196:1471",
+      "name": "radio-icon-40",
+      "instanceCount": 0
+    },
+    {
+      "id": "3196:1469",
+      "name": "radio-icon-16",
+      "instanceCount": 0
+    },
+    {
+      "id": "3196:1470",
+      "name": "radio-icon-24",
+      "instanceCount": 0
+    },
+    {
+      "id": "4627:4413",
+      "name": "control-guide-24",
+      "instanceCount": 0
+    },
+    {
+      "id": "4627:4419",
+      "name": "control-guide-40",
+      "instanceCount": 0
+    },
+    {
+      "id": "4627:4423",
+      "name": "control-guide-48",
+      "instanceCount": 0
+    },
+    {
+      "id": "4627:4416",
+      "name": "control-guide-20",
+      "instanceCount": 0
+    },
+    {
+      "id": "965:4107",
+      "name": "close-20",
+      "instanceCount": 0
+    },
+    {
+      "id": "965:4108",
+      "name": "close-24",
+      "instanceCount": 0
+    },
+    {
+      "id": "965:4109",
+      "name": "close-40",
+      "instanceCount": 0
+    },
+    {
+      "id": "965:4110",
+      "name": "close-48",
+      "instanceCount": 0
+    },
+    {
+      "id": "965:4118",
+      "name": "arrow_forward_ios-20",
+      "instanceCount": 0
+    },
+    {
+      "id": "965:4117",
+      "name": "arrow_forward_ios-24",
+      "instanceCount": 0
+    },
+    {
+      "id": "965:4116",
+      "name": "arrow_forward_ios-40",
+      "instanceCount": 0
+    },
+    {
+      "id": "965:4115",
+      "name": "arrow_forward_ios-48",
+      "instanceCount": 0
+    },
+    {
+      "id": "1143:205",
+      "name": "arrow_down_ios-20",
+      "instanceCount": 0
+    },
+    {
+      "id": "1143:206",
+      "name": "arrow_down_ios-24",
+      "instanceCount": 0
+    },
+    {
+      "id": "1143:207",
+      "name": "arrow_down_ios-40",
+      "instanceCount": 0
+    },
+    {
+      "id": "1143:208",
+      "name": "arrow_down_ios-48",
+      "instanceCount": 0
+    },
+    {
+      "id": "965:4099",
+      "name": "check-20",
+      "instanceCount": 0
+    },
+    {
+      "id": "965:4100",
+      "name": "check-24",
+      "instanceCount": 0
+    },
+    {
+      "id": "965:4101",
+      "name": "check-40",
+      "instanceCount": 0
+    },
+    {
+      "id": "965:4102",
+      "name": "check-48",
+      "instanceCount": 0
+    },
+    {
+      "id": "965:4122",
+      "name": "arrow_back-20",
+      "instanceCount": 0
+    },
+    {
+      "id": "965:4121",
+      "name": "arrow_back-24",
+      "instanceCount": 0
+    },
+    {
+      "id": "965:4120",
+      "name": "arrow_back-40",
+      "instanceCount": 0
+    },
+    {
+      "id": "965:4119",
+      "name": "arrow_back-48",
+      "instanceCount": 0
+    },
+    {
+      "id": "1143:231",
+      "name": "plus-20",
+      "instanceCount": 0
+    },
+    {
+      "id": "1143:238",
+      "name": "plus-40",
+      "instanceCount": 0
+    },
+    {
+      "id": "1143:239",
+      "name": "plus-48",
+      "instanceCount": 0
+    },
+    {
+      "id": "1143:224",
+      "name": "plus-24",
+      "instanceCount": 0
+    },
+    {
+      "id": "1219:760",
+      "name": "alexa-flat_40",
+      "instanceCount": 0
+    },
+    {
+      "id": "1219:761",
+      "name": "alexa-flat_48",
+      "instanceCount": 0
+    },
+    {
+      "id": "1219:759",
+      "name": "alexa-flat_24",
+      "instanceCount": 0
+    },
+    {
+      "id": "1219:720",
+      "name": "alexa-flat_20",
+      "instanceCount": 0
+    },
+    {
+      "id": "1861:185",
+      "name": "alexa_40",
+      "instanceCount": 0
+    },
+    {
+      "id": "1861:184",
+      "name": "alexa_48",
+      "instanceCount": 0
+    },
+    {
+      "id": "1861:186",
+      "name": "alexa_24",
+      "instanceCount": 0
+    },
+    {
+      "id": "1861:187",
+      "name": "alexa_20",
+      "instanceCount": 0
+    },
+    {
+      "id": "1219:762",
+      "name": "googleAs-flat_20",
+      "instanceCount": 0
+    },
+    {
+      "id": "1219:781",
+      "name": "googleAs-flat_24",
+      "instanceCount": 0
+    },
+    {
+      "id": "1219:782",
+      "name": "googleAs-flat_32",
+      "instanceCount": 0
+    },
+    {
+      "id": "1219:783",
+      "name": "googleAs-flat_48",
+      "instanceCount": 0
+    },
+    {
+      "id": "1861:227",
+      "name": "googleAs_20",
+      "instanceCount": 0
+    },
+    {
+      "id": "1861:228",
+      "name": "googleAs_24",
+      "instanceCount": 0
+    },
+    {
+      "id": "1861:229",
+      "name": "googleAs_32",
+      "instanceCount": 0
+    },
+    {
+      "id": "1861:230",
+      "name": "googleAs_48",
+      "instanceCount": 0
+    },
+    {
+      "id": "965:4106",
+      "name": "info-20",
+      "instanceCount": 0
+    },
+    {
+      "id": "965:4105",
+      "name": "info-24",
+      "instanceCount": 0
+    },
+    {
+      "id": "965:4104",
+      "name": "info-40",
+      "instanceCount": 0
+    },
+    {
+      "id": "965:4103",
+      "name": "info-48",
+      "instanceCount": 0
+    },
+    {
+      "id": "965:4114",
+      "name": "arrow_back_ios_new-20",
+      "instanceCount": 0
+    },
+    {
+      "id": "965:4113",
+      "name": "arrow_back_ios_new-24",
+      "instanceCount": 0
+    },
+    {
+      "id": "965:4112",
+      "name": "arrow_back_ios_new-40",
+      "instanceCount": 0
+    },
+    {
+      "id": "965:4111",
+      "name": "arrow_back_ios_new-48",
+      "instanceCount": 0
+    },
+    {
+      "id": "965:4098",
+      "name": "home-20",
+      "instanceCount": 0
+    },
+    {
+      "id": "965:4097",
+      "name": "home-24",
+      "instanceCount": 0
+    },
+    {
+      "id": "965:4096",
+      "name": "home-40",
+      "instanceCount": 0
+    },
+    {
+      "id": "965:4095",
+      "name": "home-48",
+      "instanceCount": 0
+    },
+    {
+      "id": "965:4093",
+      "name": "menu-20",
+      "instanceCount": 0
+    },
+    {
+      "id": "965:4092",
+      "name": "menu-24",
+      "instanceCount": 0
+    },
+    {
+      "id": "965:4091",
+      "name": "menu-40",
+      "instanceCount": 0
+    },
+    {
+      "id": "965:4090",
+      "name": "menu-48",
+      "instanceCount": 0
+    },
+    {
+      "id": "4637:4080",
+      "name": "edit-20",
+      "instanceCount": 0
+    },
+    {
+      "id": "4637:4079",
+      "name": "edit-24",
+      "instanceCount": 0
+    },
+    {
+      "id": "4637:4078",
+      "name": "edit-40",
+      "instanceCount": 0
+    },
+    {
+      "id": "4637:4077",
+      "name": "edit-48",
+      "instanceCount": 0
+    },
+    {
+      "id": "4396:3059",
+      "name": "settings-20",
+      "instanceCount": 0
+    },
+    {
+      "id": "4396:3058",
+      "name": "settings-24",
+      "instanceCount": 0
+    },
+    {
+      "id": "4396:3057",
+      "name": "settings-40",
+      "instanceCount": 0
+    },
+    {
+      "id": "4396:3056",
+      "name": "settings-48",
+      "instanceCount": 0
+    },
+    {
+      "id": "4396:3250",
+      "name": "camera-20",
+      "instanceCount": 0
+    },
+    {
+      "id": "4396:3249",
+      "name": "camera-24",
+      "instanceCount": 0
+    },
+    {
+      "id": "4396:3248",
+      "name": "camera-40",
+      "instanceCount": 0
+    },
+    {
+      "id": "4396:3247",
+      "name": "camera-48",
+      "instanceCount": 0
+    },
+    {
+      "id": "4396:3330",
+      "name": "chefhat-20",
+      "instanceCount": 0
+    },
+    {
+      "id": "4396:3329",
+      "name": "chefhat-24",
+      "instanceCount": 0
+    },
+    {
+      "id": "4396:3328",
+      "name": "chefhat-40",
+      "instanceCount": 0
+    },
+    {
+      "id": "4396:3327",
+      "name": "chefhat-48",
+      "instanceCount": 0
+    },
+    {
+      "id": "4901:984",
+      "name": "favorite-added-no-40",
+      "instanceCount": 0
+    },
+    {
+      "id": "4901:983",
+      "name": "favorite-added-no-48",
+      "instanceCount": 0
+    },
+    {
+      "id": "4901:981",
+      "name": "favorite-added-no-24",
+      "instanceCount": 0
+    },
+    {
+      "id": "4901:982",
+      "name": "favorite-added-no-20",
+      "instanceCount": 0
+    },
+    {
+      "id": "4901:988",
+      "name": "favorite-added-yes-48",
+      "instanceCount": 0
+    },
+    {
+      "id": "4901:987",
+      "name": "favorite-added-yes-40",
+      "instanceCount": 0
+    },
+    {
+      "id": "4901:986",
+      "name": "favorite-added-yes-24",
+      "instanceCount": 0
+    },
+    {
+      "id": "4901:985",
+      "name": "favorite-added-yes-20",
+      "instanceCount": 0
+    },
+    {
+      "id": "7844:2371",
+      "name": "favorite-20",
+      "instanceCount": 0
+    },
+    {
+      "id": "7844:2370",
+      "name": "favorite-24",
+      "instanceCount": 0
+    },
+    {
+      "id": "7844:2368",
+      "name": "favorite-40",
+      "instanceCount": 0
+    },
+    {
+      "id": "7844:2369",
+      "name": "favorite-48",
+      "instanceCount": 0
+    },
+    {
+      "id": "4514:996",
+      "name": "lightbulb-tips-24",
+      "instanceCount": 0
+    },
+    {
+      "id": "4514:995",
+      "name": "lightbulb-tips-20",
+      "instanceCount": 0
+    },
+    {
+      "id": "4514:994",
+      "name": "lightbulb-tips-40",
+      "instanceCount": 0
+    },
+    {
+      "id": "4514:993",
+      "name": "lightbulb-tips-48",
+      "instanceCount": 0
+    },
+    {
+      "id": "4907:1115",
+      "name": "tip-24",
+      "instanceCount": 0
+    },
+    {
+      "id": "4907:1113",
+      "name": "tip-40",
+      "instanceCount": 0
+    },
+    {
+      "id": "4907:1112",
+      "name": "tip-48",
+      "instanceCount": 0
+    },
+    {
+      "id": "4907:1114",
+      "name": "tip-20",
+      "instanceCount": 0
+    },
+    {
+      "id": "4907:1119",
+      "name": "power-preheat-24",
+      "instanceCount": 0
+    },
+    {
+      "id": "4907:1117",
+      "name": "power-preheat-40",
+      "instanceCount": 0
+    },
+    {
+      "id": "4907:1118",
+      "name": "power-preheat-48",
+      "instanceCount": 0
+    },
+    {
+      "id": "4907:1116",
+      "name": "power-preheat-20",
+      "instanceCount": 0
+    },
+    {
+      "id": "4907:1123",
+      "name": "control-lock-open-24",
+      "instanceCount": 0
+    },
+    {
+      "id": "4907:1122",
+      "name": "control-lock-open-20",
+      "instanceCount": 0
+    },
+    {
+      "id": "4907:1121",
+      "name": "control-lock-open-40",
+      "instanceCount": 0
+    },
+    {
+      "id": "4907:1120",
+      "name": "control-lock-open-48",
+      "instanceCount": 0
+    },
+    {
+      "id": "4907:1127",
+      "name": "control-lock-close-24",
+      "instanceCount": 0
+    },
+    {
+      "id": "4907:1126",
+      "name": "control-lock-close-40",
+      "instanceCount": 0
+    },
+    {
+      "id": "4907:1125",
+      "name": "control-lock-close-48",
+      "instanceCount": 0
+    },
+    {
+      "id": "4907:1124",
+      "name": "control-lock-close-20",
+      "instanceCount": 0
+    },
+    {
+      "id": "4907:1131",
+      "name": "fan-off-40",
+      "instanceCount": 0
+    },
+    {
+      "id": "4907:1130",
+      "name": "fan-off-24",
+      "instanceCount": 0
+    },
+    {
+      "id": "4907:1129",
+      "name": "fan-off-20",
+      "instanceCount": 0
+    },
+    {
+      "id": "4907:1128",
+      "name": "fan-off-48",
+      "instanceCount": 0
+    },
+    {
+      "id": "7079:308",
+      "name": "verified-40",
+      "instanceCount": 0
+    },
+    {
+      "id": "7079:309",
+      "name": "verified-24",
+      "instanceCount": 0
+    },
+    {
+      "id": "7079:310",
+      "name": "verified-20",
+      "instanceCount": 0
+    },
+    {
+      "id": "7079:307",
+      "name": "verified-48",
+      "instanceCount": 0
+    },
+    {
+      "id": "4907:1135",
+      "name": "fan-low-40",
+      "instanceCount": 0
+    },
+    {
+      "id": "4907:1133",
+      "name": "fan-low-24",
+      "instanceCount": 0
+    },
+    {
+      "id": "4907:1134",
+      "name": "fan-low-20",
+      "instanceCount": 0
+    },
+    {
+      "id": "4907:1132",
+      "name": "fan-low-48",
+      "instanceCount": 0
+    },
+    {
+      "id": "7117:689",
+      "name": "image-40",
+      "instanceCount": 0
+    },
+    {
+      "id": "7117:688",
+      "name": "image-24",
+      "instanceCount": 0
+    },
+    {
+      "id": "7117:687",
+      "name": "image-20",
+      "instanceCount": 0
+    },
+    {
+      "id": "7117:690",
+      "name": "image-48",
+      "instanceCount": 0
+    },
+    {
+      "id": "7117:1525",
+      "name": "hide-image-40",
+      "instanceCount": 0
+    },
+    {
+      "id": "7117:1526",
+      "name": "hide-image-24",
+      "instanceCount": 0
+    },
+    {
+      "id": "7117:1527",
+      "name": "hide-image-20",
+      "instanceCount": 0
+    },
+    {
+      "id": "7117:1524",
+      "name": "hide-image-48",
+      "instanceCount": 0
+    },
+    {
+      "id": "7182:22180",
+      "name": "circle-20",
+      "instanceCount": 0
+    },
+    {
+      "id": "7182:22179",
+      "name": "circle-24",
+      "instanceCount": 0
+    },
+    {
+      "id": "7182:22178",
+      "name": "circle-40",
+      "instanceCount": 0
+    },
+    {
+      "id": "7182:22177",
+      "name": "circle-48",
+      "instanceCount": 0
+    },
+    {
+      "id": "7185:22398",
+      "name": "circle-filled-20",
+      "instanceCount": 0
+    },
+    {
+      "id": "7185:22397",
+      "name": "circle-filled-24",
+      "instanceCount": 0
+    },
+    {
+      "id": "7185:22396",
+      "name": "circle-filled-40",
+      "instanceCount": 0
+    },
+    {
+      "id": "7185:22395",
+      "name": "circle-filled-48",
+      "instanceCount": 0
+    },
+    {
+      "id": "7232:3509",
+      "name": "play_arrow-24",
+      "instanceCount": 0
+    },
+    {
+      "id": "7232:3508",
+      "name": "play_arrow-20",
+      "instanceCount": 0
+    },
+    {
+      "id": "7232:3506",
+      "name": "play_arrow-40",
+      "instanceCount": 0
+    },
+    {
+      "id": "7232:3507",
+      "name": "play_arrow-48",
+      "instanceCount": 0
+    },
+    {
+      "id": "7232:3513",
+      "name": "pause-24",
+      "instanceCount": 0
+    },
+    {
+      "id": "7232:3512",
+      "name": "pause-40",
+      "instanceCount": 0
+    },
+    {
+      "id": "7232:3511",
+      "name": "pause-48",
+      "instanceCount": 0
+    },
+    {
+      "id": "7232:3510",
+      "name": "pause-20",
+      "instanceCount": 0
+    },
+    {
+      "id": "7607:80",
+      "name": "fast-cool-20",
+      "instanceCount": 0
+    },
+    {
+      "id": "7607:79",
+      "name": "fast-cool-24",
+      "instanceCount": 0
+    },
+    {
+      "id": "7607:78",
+      "name": "fast-cool-40",
+      "instanceCount": 0
+    },
+    {
+      "id": "7607:77",
+      "name": "fast-cool-48",
+      "instanceCount": 0
+    },
+    {
+      "id": "8252:5428",
+      "name": "fabric-softener-dispenser-20",
+      "instanceCount": 0
+    },
+    {
+      "id": "8264:5174",
+      "name": "fabric-softener-dispenser-24",
+      "instanceCount": 0
+    },
+    {
+      "id": "8264:5173",
+      "name": "fabric-softener-dispenser-40",
+      "instanceCount": 0
+    },
+    {
+      "id": "8264:5172",
+      "name": "fabric-softener-dispenser-48",
+      "instanceCount": 0
+    },
+    {
+      "id": "7328:4167",
+      "name": "zoom_in-24",
+      "instanceCount": 0
+    },
+    {
+      "id": "7328:4166",
+      "name": "zoom_in-40",
+      "instanceCount": 0
+    },
+    {
+      "id": "7328:4165",
+      "name": "zoom_in-48",
+      "instanceCount": 0
+    },
+    {
+      "id": "7328:4164",
+      "name": "zoom_in-20",
+      "instanceCount": 0
+    },
+    {
+      "id": "7607:84",
+      "name": "fast-ice-20",
+      "instanceCount": 0
+    },
+    {
+      "id": "7607:82",
+      "name": "fast-ice-24",
+      "instanceCount": 0
+    },
+    {
+      "id": "7607:83",
+      "name": "fast-ice-40",
+      "instanceCount": 0
+    },
+    {
+      "id": "7607:81",
+      "name": "fast-ice-48",
+      "instanceCount": 0
+    },
+    {
+      "id": "7328:4171",
+      "name": "zoom_out-48",
+      "instanceCount": 0
+    },
+    {
+      "id": "7328:4170",
+      "name": "zoom_out4040",
+      "instanceCount": 0
+    },
+    {
+      "id": "7328:4169",
+      "name": "zoom_out-24",
+      "instanceCount": 0
+    },
+    {
+      "id": "7328:4168",
+      "name": "zoom_out-20",
+      "instanceCount": 0
+    },
+    {
+      "id": "7590:1801",
+      "name": "stain-outlined-20",
+      "instanceCount": 0
+    },
+    {
+      "id": "7590:1800",
+      "name": "stain-outlined-24",
+      "instanceCount": 0
+    },
+    {
+      "id": "7590:1799",
+      "name": "stain-outlined-40",
+      "instanceCount": 0
+    },
+    {
+      "id": "7590:1798",
+      "name": "stain-outlined-48",
+      "instanceCount": 0
+    },
+    {
+      "id": "7590:1805",
+      "name": "stain-filled-20",
+      "instanceCount": 0
+    },
+    {
+      "id": "7590:1803",
+      "name": "stain-filled-24",
+      "instanceCount": 0
+    },
+    {
+      "id": "7590:1804",
+      "name": "stain-filled-40",
+      "instanceCount": 0
+    },
+    {
+      "id": "7590:1802",
+      "name": "stain-filled-48",
+      "instanceCount": 0
+    },
+    {
+      "id": "4907:1139",
+      "name": "fan-medium-40",
+      "instanceCount": 0
+    },
+    {
+      "id": "4907:1138",
+      "name": "fan-medium-24",
+      "instanceCount": 0
+    },
+    {
+      "id": "4907:1137",
+      "name": "fan-medium-20",
+      "instanceCount": 0
+    },
+    {
+      "id": "4907:1136",
+      "name": "fan-medium-48",
+      "instanceCount": 0
+    },
+    {
+      "id": "4907:1143",
+      "name": "fan-high-40",
+      "instanceCount": 0
+    },
+    {
+      "id": "4907:1142",
+      "name": "fan-high-24",
+      "instanceCount": 0
+    },
+    {
+      "id": "4907:1141",
+      "name": "fan-high-20",
+      "instanceCount": 0
+    },
+    {
+      "id": "4907:1140",
+      "name": "fan-high-48",
+      "instanceCount": 0
+    },
+    {
+      "id": "4907:1147",
+      "name": "fan-boost-40",
+      "instanceCount": 0
+    },
+    {
+      "id": "4907:1146",
+      "name": "fan-boost-24",
+      "instanceCount": 0
+    },
+    {
+      "id": "4907:1145",
+      "name": "fan-boost-20",
+      "instanceCount": 0
+    },
+    {
+      "id": "4907:1144",
+      "name": "fan-boost-48",
+      "instanceCount": 0
+    },
+    {
+      "id": "8252:5432",
+      "name": "detergent-20",
+      "instanceCount": 0
+    },
+    {
+      "id": "8264:5154",
+      "name": "detergent-24",
+      "instanceCount": 0
+    },
+    {
+      "id": "8264:5153",
+      "name": "detergent-40",
+      "instanceCount": 0
+    },
+    {
+      "id": "8264:5152",
+      "name": "detergent-48",
+      "instanceCount": 0
+    },
+    {
+      "id": "8259:5114",
+      "name": "history-20",
+      "instanceCount": 0
+    },
+    {
+      "id": "8259:5113",
+      "name": "history-24",
+      "instanceCount": 0
+    },
+    {
+      "id": "8259:5112",
+      "name": "history-40",
+      "instanceCount": 0
+    },
+    {
+      "id": "8259:5111",
+      "name": "history-48",
+      "instanceCount": 0
+    },
+    {
+      "id": "8252:5440",
+      "name": "clean-washer-20",
+      "instanceCount": 0
+    },
+    {
+      "id": "8266:5193",
+      "name": "clean-washer-24",
+      "instanceCount": 0
+    },
+    {
+      "id": "8266:5192",
+      "name": "clean-washer-40",
+      "instanceCount": 0
+    },
+    {
+      "id": "8266:5191",
+      "name": "clean-washer-48",
+      "instanceCount": 0
+    },
+    {
+      "id": "8252:5427",
+      "name": "smart-reorder-20",
+      "instanceCount": 0
+    },
+    {
+      "id": "8279:5118",
+      "name": "smart-reorder-24",
+      "instanceCount": 0
+    },
+    {
+      "id": "8280:5603",
+      "name": "smart-reorder-40",
+      "instanceCount": 0
+    },
+    {
+      "id": "8280:5602",
+      "name": "smart-reorder-48",
+      "instanceCount": 0
+    },
+    {
+      "id": "8294:5146",
+      "name": "close_fullscreen-20",
+      "instanceCount": 0
+    },
+    {
+      "id": "8294:5144",
+      "name": "close_fullscreen-24",
+      "instanceCount": 0
+    },
+    {
+      "id": "8294:5143",
+      "name": "close_fullscreen-40",
+      "instanceCount": 0
+    },
+    {
+      "id": "8294:5145",
+      "name": "close_fullscreen-48",
+      "instanceCount": 0
+    },
+    {
+      "id": "8543:27661",
+      "name": "loader-20",
+      "instanceCount": 0
+    },
+    {
+      "id": "8543:27660",
+      "name": "loader-24",
+      "instanceCount": 0
+    },
+    {
+      "id": "8543:27659",
+      "name": "loader-40",
+      "instanceCount": 0
+    },
+    {
+      "id": "8543:27658",
+      "name": "loader-48",
+      "instanceCount": 0
+    },
+    {
+      "id": "1342:3356",
+      "name": "Image placeholder",
+      "instanceCount": 0
+    },
+    {
+      "id": "7181:18636",
+      "name": "Appliance Option",
+      "instanceCount": 0
+    },
+    {
+      "id": "7389:3907",
+      "name": "_Swap content container",
+      "instanceCount": 0
+    },
+    {
+      "id": "1077:1911",
+      "name": "Fixed Button",
+      "instanceCount": 0
+    },
+    {
+      "id": "2878:1662",
+      "name": "Device Card",
+      "instanceCount": 0
+    },
+    {
+      "id": "1199:2474",
+      "name": "Maytag / Carousel / Small",
+      "instanceCount": 0
+    },
+    {
+      "id": "1199:2542",
+      "name": "Maytag / Carousel / Big",
+      "instanceCount": 0
+    },
+    {
+      "id": "1203:2543",
+      "name": "Whirlpool / Carousel",
+      "instanceCount": 0
+    },
+    {
+      "id": "1203:2544",
+      "name": "Whirlpool / Carousel",
+      "instanceCount": 0
+    },
+    {
+      "id": "2878:506",
+      "name": "No internet banner",
+      "instanceCount": 0
+    },
+    {
+      "id": "1841:1475",
+      "name": "Dropdown Input",
+      "instanceCount": 0
+    },
+    {
+      "id": "1961:3517",
+      "name": "Dropdown list",
+      "instanceCount": 0
+    },
+    {
+      "id": "4392:2268",
+      "name": "Hero Image",
+      "instanceCount": 0
+    },
+    {
+      "id": "1052:161",
+      "name": "Modal Overlay",
+      "instanceCount": 0
+    },
+    {
+      "id": "8212:2580",
+      "name": "Tracking Status",
+      "instanceCount": 0
+    },
+    {
+      "id": "1194:2287",
+      "name": "Whirlpool / Toggle",
+      "instanceCount": 0
+    },
+    {
+      "id": "1194:2288",
+      "name": "Maytag / Toggle",
+      "instanceCount": 0
+    },
+    {
+      "id": "1194:2289",
+      "name": "JennAir / Toggle",
+      "instanceCount": 0
+    },
+    {
+      "id": "8437:27675",
+      "name": "Image",
+      "instanceCount": 0
+    },
+    {
+      "id": "7846:4205",
+      "name": "_Design note",
+      "instanceCount": 0
+    },
+    {
+      "id": "8220:12066",
+      "name": "_Button 2",
+      "instanceCount": 0
+    },
+    {
+      "id": "7637:1616",
+      "name": "_Base Wheel Picker",
+      "instanceCount": 0
+    },
+    {
+      "id": "7846:12034",
+      "name": "_Base Wheel Picker Item",
+      "instanceCount": 0
+    },
+    {
+      "id": "8524:10610",
+      "name": "_Base Wheel Picker Horizontal",
+      "instanceCount": 0
+    },
+    {
+      "id": "668:5203",
+      "name": "KitchenAid",
+      "instanceCount": 0
+    },
+    {
+      "id": "668:5414",
+      "name": "Maytag",
+      "instanceCount": 0
+    },
+    {
+      "id": "668:5460",
+      "name": "JennAir",
+      "instanceCount": 0
+    },
+    {
+      "id": "668:5656",
+      "name": "Whirlpool",
+      "instanceCount": 0
+    },
+    {
+      "id": "3140:969",
+      "name": "Bottom sheet",
+      "instanceCount": 0
+    },
+    {
+      "id": "668:8566",
+      "name": "Button",
+      "instanceCount": 0
+    },
+    {
+      "id": "1500:914",
+      "name": "SSO Button",
+      "instanceCount": 0
+    },
+    {
+      "id": "2674:3220",
+      "name": "Appliance Card",
+      "instanceCount": 0
+    },
+    {
+      "id": "7537:8118",
+      "name": "Card Button",
+      "instanceCount": 0
+    },
+    {
+      "id": "668:14174",
+      "name": "KitchenAid",
+      "instanceCount": 0
+    },
+    {
+      "id": "914:3764",
+      "name": "Checkbox",
+      "instanceCount": 0
+    },
+    {
+      "id": "668:16013",
+      "name": "Controllers",
+      "instanceCount": 0
+    },
+    {
+      "id": "7234:2358",
+      "name": "Cycle Status Card",
+      "instanceCount": 0
+    },
+    {
+      "id": "1961:3276",
+      "name": "Dropdown content",
+      "instanceCount": 0
+    },
+    {
+      "id": "1471:2826",
+      "name": "Header",
+      "instanceCount": 0
+    },
+    {
+      "id": "7369:2140",
+      "name": "_Header Status Indicator",
+      "instanceCount": 0
+    },
+    {
+      "id": "949:3725",
+      "name": "Input",
+      "instanceCount": 0
+    },
+    {
+      "id": "1222:9255",
+      "name": "List Item",
+      "instanceCount": 0
+    },
+    {
+      "id": "2880:1725",
+      "name": "Loader",
+      "instanceCount": 0
+    },
+    {
+      "id": "1219:193",
+      "name": "Modal",
+      "instanceCount": 0
+    },
+    {
+      "id": "2293:4395",
+      "name": "Options modal",
+      "instanceCount": 0
+    },
+    {
+      "id": "4688:12722",
+      "name": "Mode Button",
+      "instanceCount": 0
+    },
+    {
+      "id": "823:5243",
+      "name": "Navbar",
+      "instanceCount": 0
+    },
+    {
+      "id": "4958:3106",
+      "name": "Neutral Chips",
+      "instanceCount": 0
+    },
+    {
+      "id": "1914:11682",
+      "name": "Notification",
+      "instanceCount": 0
+    },
+    {
+      "id": "7203:23211",
+      "name": "Progress Bar",
+      "instanceCount": 0
+    },
+    {
+      "id": "1319:1971",
+      "name": "Radio Button",
+      "instanceCount": 0
+    },
+    {
+      "id": "8197:2722",
+      "name": "_Tracking Status Item",
+      "instanceCount": 0
+    },
+    {
+      "id": "7025:2042",
+      "name": "_Segmented Control Item",
+      "instanceCount": 0
+    },
+    {
+      "id": "7030:2482",
+      "name": "Segmented Control",
+      "instanceCount": 0
+    },
+    {
+      "id": "668:17850",
+      "name": "Text box",
+      "instanceCount": 0
+    },
+    {
+      "id": "1159:2649",
+      "name": "KitchenAid / Toggle",
+      "instanceCount": 0
+    }
+  ],
+  "pageAnalysis": [
+    {
+      "id": "0:1",
+      "name": "🏁  Cover",
+      "components": 0,
+      "componentSets": 0,
+      "variants": 0
+    },
+    {
+      "id": "668:4130",
+      "name": "🗂️  Index",
+      "components": 0,
+      "componentSets": 0,
+      "variants": 0
+    },
+    {
+      "id": "1:30",
+      "name": "-----------------------------",
+      "components": 0,
+      "componentSets": 0,
+      "variants": 0
+    },
+    {
+      "id": "223:12432",
+      "name": "🏭 Factory (DO NOT USE 🔴)",
+      "components": 0,
+      "componentSets": 1,
+      "variants": 2
+    },
+    {
+      "id": "7846:2734",
+      "name": "     Design notes",
+      "components": 0,
+      "componentSets": 1,
+      "variants": 2
+    },
+    {
+      "id": "8220:5157",
+      "name": "↳ Button Playground",
+      "components": 0,
+      "componentSets": 1,
+      "variants": 12
+    },
+    {
+      "id": "7460:3889",
+      "name": "     Changelogs",
+      "components": 0,
+      "componentSets": 0,
+      "variants": 0
+    },
+    {
+      "id": "7050:2495",
+      "name": "    ↳ Text Styles Sync",
+      "components": 0,
+      "componentSets": 0,
+      "variants": 0
+    },
+    {
+      "id": "4661:761",
+      "name": "    ↳ Screen Tests",
+      "components": 3,
+      "componentSets": 0,
+      "variants": 0
+    },
+    {
+      "id": "7608:854",
+      "name": "↳ Wheel Pickers",
+      "components": 3,
+      "componentSets": 3,
+      "variants": 5
+    },
+    {
+      "id": "4661:849",
+      "name": "----------------------",
+      "components": 0,
+      "componentSets": 0,
+      "variants": 0
+    },
+    {
+      "id": "1551:488",
+      "name": "📃 Examples and pratical cases",
+      "components": 0,
+      "componentSets": 0,
+      "variants": 0
+    },
+    {
+      "id": "1:24",
+      "name": "----------------------------",
+      "components": 0,
+      "componentSets": 0,
+      "variants": 0
+    },
+    {
+      "id": "1:25",
+      "name": "⚙️  Structure, Tokens and Colors",
+      "components": 0,
+      "componentSets": 0,
+      "variants": 0
+    },
+    {
+      "id": "1:26",
+      "name": "🧰  Components",
+      "components": 0,
+      "componentSets": 0,
+      "variants": 0
+    },
+    {
+      "id": "950:6070",
+      "name": "↳ Icons",
+      "components": 280,
+      "componentSets": 0,
+      "variants": 0
+    },
+    {
+      "id": "668:4864",
+      "name": "↳  Graphic assets",
+      "components": 1,
+      "componentSets": 4,
+      "variants": 75
+    },
+    {
+      "id": "7175:14249",
+      "name": "↳ Appliance Option",
+      "components": 1,
+      "componentSets": 0,
+      "variants": 0
+    },
+    {
+      "id": "668:12108",
+      "name": "↳  Bottom sheet",
+      "components": 1,
+      "componentSets": 1,
+      "variants": 7
+    },
+    {
+      "id": "668:8486",
+      "name": "↳  Buttons",
+      "components": 1,
+      "componentSets": 2,
+      "variants": 101
+    },
+    {
+      "id": "2548:616",
+      "name": "↳  Cards",
+      "components": 1,
+      "componentSets": 1,
+      "variants": 7
+    },
+    {
+      "id": "7537:4631",
+      "name": "↳ Card Button",
+      "components": 0,
+      "componentSets": 1,
+      "variants": 3
+    },
+    {
+      "id": "668:13919",
+      "name": "↳  Carousel & Banners",
+      "components": 5,
+      "componentSets": 1,
+      "variants": 2
+    },
+    {
+      "id": "888:629",
+      "name": "↳  Checkbox",
+      "components": 0,
+      "componentSets": 1,
+      "variants": 4
+    },
+    {
+      "id": "668:15730",
+      "name": "↳  Controllers",
+      "components": 0,
+      "componentSets": 1,
+      "variants": 5
+    },
+    {
+      "id": "7190:22510",
+      "name": "↳ Cycle Status Card",
+      "components": 0,
+      "componentSets": 1,
+      "variants": 2
+    },
+    {
+      "id": "1841:1284",
+      "name": "↳  Dropdown",
+      "components": 2,
+      "componentSets": 1,
+      "variants": 2
+    },
+    {
+      "id": "668:10297",
+      "name": "↳ Header",
+      "components": 0,
+      "componentSets": 2,
+      "variants": 4
+    },
+    {
+      "id": "4308:449",
+      "name": "↳ Hero Image",
+      "components": 1,
+      "componentSets": 0,
+      "variants": 0
+    },
+    {
+      "id": "704:1415",
+      "name": "↳  Input field",
+      "components": 0,
+      "componentSets": 1,
+      "variants": 6
+    },
+    {
+      "id": "1222:9220",
+      "name": "↳ List Item",
+      "components": 0,
+      "componentSets": 1,
+      "variants": 4
+    },
+    {
+      "id": "2545:478",
+      "name": "↳  Loader",
+      "components": 0,
+      "componentSets": 1,
+      "variants": 3
+    },
+    {
+      "id": "863:5980",
+      "name": "↳  Modal",
+      "components": 1,
+      "componentSets": 2,
+      "variants": 3
+    },
+    {
+      "id": "4686:11833",
+      "name": "↳ Mode Button",
+      "components": 0,
+      "componentSets": 1,
+      "variants": 6
+    },
+    {
+      "id": "748:4322",
+      "name": "↳  Navbar",
+      "components": 0,
+      "componentSets": 1,
+      "variants": 3
+    },
+    {
+      "id": "4958:1847",
+      "name": "↳ Neutral Chips",
+      "components": 0,
+      "componentSets": 1,
+      "variants": 3
+    },
+    {
+      "id": "1914:11643",
+      "name": "↳  Notifications",
+      "components": 0,
+      "componentSets": 1,
+      "variants": 4
+    },
+    {
+      "id": "7207:27595",
+      "name": "↳ Progress Bar",
+      "components": 0,
+      "componentSets": 1,
+      "variants": 8
+    },
+    {
+      "id": "1319:1869",
+      "name": "↳  Radio Button",
+      "components": 0,
+      "componentSets": 1,
+      "variants": 2
+    },
+    {
+      "id": "8195:13600",
+      "name": "↳ Tracking Status",
+      "components": 1,
+      "componentSets": 1,
+      "variants": 6
+    },
+    {
+      "id": "7021:1687",
+      "name": "↳ Segmented Control",
+      "components": 0,
+      "componentSets": 2,
+      "variants": 6
+    },
+    {
+      "id": "668:17541",
+      "name": "↳  Text box",
+      "components": 0,
+      "componentSets": 1,
+      "variants": 2
+    },
+    {
+      "id": "1159:2478",
+      "name": "↳  Toggle",
+      "components": 3,
+      "componentSets": 1,
+      "variants": 2
+    }
+  ],
+  "issues": [
+    {
+      "type": "single-variant",
+      "nodeId": "7637:1616",
+      "name": "_Base Wheel Picker",
+      "detail": "Only 1 variant"
+    },
+    {
+      "type": "single-variant",
+      "nodeId": "1471:2826",
+      "name": "Header",
+      "detail": "Only 1 variant"
+    },
+    {
+      "type": "single-variant",
+      "nodeId": "1219:193",
+      "name": "Modal",
+      "detail": "Only 1 variant"
+    },
+    {
+      "type": "missing-property",
+      "nodeId": "8197:2722",
+      "name": "_Tracking Status Item",
+      "detail": "No variant properties defined"
+    },
+    {
+      "type": "naming",
+      "nodeId": "7405:1818",
+      "name": "_PIcker",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "7405:1819",
+      "name": "_Toggle and Description",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "7405:1881",
+      "name": "_Picker and Toggle",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "7846:12406",
+      "name": "_Time Picker",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "7648:21751",
+      "name": "_Temperature Picker",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "8524:10632",
+      "name": "_Horizontal Wheel Picker",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "965:383",
+      "name": "search-24",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "965:384",
+      "name": "search-40",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "965:397",
+      "name": "search-20",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "965:398",
+      "name": "search-48",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "965:435",
+      "name": "visibility-20",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "965:436",
+      "name": "visibility-24",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "965:437",
+      "name": "visibility-40",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "965:438",
+      "name": "visibility-48",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "965:472",
+      "name": "visibility_off-48",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "965:473",
+      "name": "visibility_off-40",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "965:474",
+      "name": "visibility_off-24",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "965:475",
+      "name": "visibility_off-20",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "1022:2122",
+      "name": "google-24",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "1268:1826",
+      "name": "google-40",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "1268:1827",
+      "name": "google-48",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "1268:1825",
+      "name": "google-20",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "1022:2115",
+      "name": "amazon-24",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "1268:1716",
+      "name": "amazon-20",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "1174:629",
+      "name": "amazon-40",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "1268:1715",
+      "name": "amazon-48",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "1022:2121",
+      "name": "apple-24",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "1268:1781",
+      "name": "apple-40",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "1268:1782",
+      "name": "apple-20",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "1268:1780",
+      "name": "apple-48",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "1022:2116",
+      "name": "google-flat-24",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "1268:1761",
+      "name": "google-flat-20",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "1268:1760",
+      "name": "google-flat-40",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "1268:1759",
+      "name": "google-flat-48",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "1022:2118",
+      "name": "amazon-flat-24",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "1022:2119",
+      "name": "amazon-flat-40",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "1022:2120",
+      "name": "amazon-flat-48",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "1022:2117",
+      "name": "amazon-flat-20",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "965:4747",
+      "name": "mail-20",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "965:4746",
+      "name": "mail-24",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "965:4745",
+      "name": "mail-40",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "965:4744",
+      "name": "mail-48",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "965:4123",
+      "name": "arrow_forward-20",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "965:4124",
+      "name": "arrow_forward-24",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "965:4125",
+      "name": "arrow_forward-40",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "965:4126",
+      "name": "arrow_forward-48",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "1143:201",
+      "name": "arrow_down-20",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "1143:202",
+      "name": "arrow_down-24",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "1143:203",
+      "name": "arrow_down-40",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "1143:204",
+      "name": "arrow_down-48",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "1268:1921",
+      "name": "more_horiz-20",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "1268:1920",
+      "name": "more_horiz-24",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "1268:1919",
+      "name": "more_horiz-40",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "1268:1918",
+      "name": "more_horiz-48",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "1299:109",
+      "name": "keyboard_arrow_down-24",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "1299:110",
+      "name": "keyboard_arrow_down-20",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "1299:108",
+      "name": "keyboard_arrow_down-40",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "1299:107",
+      "name": "keyboard_arrow_down-48",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "1862:784",
+      "name": "delete_48",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "1862:785",
+      "name": "delete_40",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "1862:786",
+      "name": "delete_24",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "1862:787",
+      "name": "delete_20",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "1866:838",
+      "name": "logout_48",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "1866:837",
+      "name": "logout_40",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "1866:836",
+      "name": "logout_24",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "1866:835",
+      "name": "logout_20",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "1914:11306",
+      "name": "warning-48",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "1914:11305",
+      "name": "warning-40",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "1914:11304",
+      "name": "warning-24",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "1914:11303",
+      "name": "warning-20",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "2018:773",
+      "name": "wifi-48",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "2018:772",
+      "name": "wifi-40",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "2018:771",
+      "name": "wifi-24",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "2018:770",
+      "name": "wifi-20",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "3196:1472",
+      "name": "radio-icon-48",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "3196:1471",
+      "name": "radio-icon-40",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "3196:1469",
+      "name": "radio-icon-16",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "3196:1470",
+      "name": "radio-icon-24",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "4627:4413",
+      "name": "control-guide-24",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "4627:4419",
+      "name": "control-guide-40",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "4627:4423",
+      "name": "control-guide-48",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "4627:4416",
+      "name": "control-guide-20",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "965:4107",
+      "name": "close-20",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "965:4108",
+      "name": "close-24",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "965:4109",
+      "name": "close-40",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "965:4110",
+      "name": "close-48",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "965:4118",
+      "name": "arrow_forward_ios-20",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "965:4117",
+      "name": "arrow_forward_ios-24",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "965:4116",
+      "name": "arrow_forward_ios-40",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "965:4115",
+      "name": "arrow_forward_ios-48",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "1143:205",
+      "name": "arrow_down_ios-20",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "1143:206",
+      "name": "arrow_down_ios-24",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "1143:207",
+      "name": "arrow_down_ios-40",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "1143:208",
+      "name": "arrow_down_ios-48",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "965:4099",
+      "name": "check-20",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "965:4100",
+      "name": "check-24",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "965:4101",
+      "name": "check-40",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "965:4102",
+      "name": "check-48",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "965:4122",
+      "name": "arrow_back-20",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "965:4121",
+      "name": "arrow_back-24",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "965:4120",
+      "name": "arrow_back-40",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "965:4119",
+      "name": "arrow_back-48",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "1143:231",
+      "name": "plus-20",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "1143:238",
+      "name": "plus-40",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "1143:239",
+      "name": "plus-48",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "1143:224",
+      "name": "plus-24",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "1219:760",
+      "name": "alexa-flat_40",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "1219:761",
+      "name": "alexa-flat_48",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "1219:759",
+      "name": "alexa-flat_24",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "1219:720",
+      "name": "alexa-flat_20",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "1861:185",
+      "name": "alexa_40",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "1861:184",
+      "name": "alexa_48",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "1861:186",
+      "name": "alexa_24",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "1861:187",
+      "name": "alexa_20",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "1219:762",
+      "name": "googleAs-flat_20",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "1219:781",
+      "name": "googleAs-flat_24",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "1219:782",
+      "name": "googleAs-flat_32",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "1219:783",
+      "name": "googleAs-flat_48",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "1861:227",
+      "name": "googleAs_20",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "1861:228",
+      "name": "googleAs_24",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "1861:229",
+      "name": "googleAs_32",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "1861:230",
+      "name": "googleAs_48",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "965:4106",
+      "name": "info-20",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "965:4105",
+      "name": "info-24",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "965:4104",
+      "name": "info-40",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "965:4103",
+      "name": "info-48",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "965:4114",
+      "name": "arrow_back_ios_new-20",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "965:4113",
+      "name": "arrow_back_ios_new-24",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "965:4112",
+      "name": "arrow_back_ios_new-40",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "965:4111",
+      "name": "arrow_back_ios_new-48",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "965:4098",
+      "name": "home-20",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "965:4097",
+      "name": "home-24",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "965:4096",
+      "name": "home-40",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "965:4095",
+      "name": "home-48",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "965:4093",
+      "name": "menu-20",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "965:4092",
+      "name": "menu-24",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "965:4091",
+      "name": "menu-40",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "965:4090",
+      "name": "menu-48",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "4637:4080",
+      "name": "edit-20",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "4637:4079",
+      "name": "edit-24",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "4637:4078",
+      "name": "edit-40",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "4637:4077",
+      "name": "edit-48",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "4396:3059",
+      "name": "settings-20",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "4396:3058",
+      "name": "settings-24",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "4396:3057",
+      "name": "settings-40",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "4396:3056",
+      "name": "settings-48",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "4396:3250",
+      "name": "camera-20",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "4396:3249",
+      "name": "camera-24",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "4396:3248",
+      "name": "camera-40",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "4396:3247",
+      "name": "camera-48",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "4396:3330",
+      "name": "chefhat-20",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "4396:3329",
+      "name": "chefhat-24",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "4396:3328",
+      "name": "chefhat-40",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "4396:3327",
+      "name": "chefhat-48",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "4901:984",
+      "name": "favorite-added-no-40",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "4901:983",
+      "name": "favorite-added-no-48",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "4901:981",
+      "name": "favorite-added-no-24",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "4901:982",
+      "name": "favorite-added-no-20",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "4901:988",
+      "name": "favorite-added-yes-48",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "4901:987",
+      "name": "favorite-added-yes-40",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "4901:986",
+      "name": "favorite-added-yes-24",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "4901:985",
+      "name": "favorite-added-yes-20",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "7844:2371",
+      "name": "favorite-20",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "7844:2370",
+      "name": "favorite-24",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "7844:2368",
+      "name": "favorite-40",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "7844:2369",
+      "name": "favorite-48",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "4514:996",
+      "name": "lightbulb-tips-24",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "4514:995",
+      "name": "lightbulb-tips-20",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "4514:994",
+      "name": "lightbulb-tips-40",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "4514:993",
+      "name": "lightbulb-tips-48",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "4907:1115",
+      "name": "tip-24",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "4907:1113",
+      "name": "tip-40",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "4907:1112",
+      "name": "tip-48",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "4907:1114",
+      "name": "tip-20",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "4907:1119",
+      "name": "power-preheat-24",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "4907:1117",
+      "name": "power-preheat-40",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "4907:1118",
+      "name": "power-preheat-48",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "4907:1116",
+      "name": "power-preheat-20",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "4907:1123",
+      "name": "control-lock-open-24",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "4907:1122",
+      "name": "control-lock-open-20",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "4907:1121",
+      "name": "control-lock-open-40",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "4907:1120",
+      "name": "control-lock-open-48",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "4907:1127",
+      "name": "control-lock-close-24",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "4907:1126",
+      "name": "control-lock-close-40",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "4907:1125",
+      "name": "control-lock-close-48",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "4907:1124",
+      "name": "control-lock-close-20",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "4907:1131",
+      "name": "fan-off-40",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "4907:1130",
+      "name": "fan-off-24",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "4907:1129",
+      "name": "fan-off-20",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "4907:1128",
+      "name": "fan-off-48",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "7079:308",
+      "name": "verified-40",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "7079:309",
+      "name": "verified-24",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "7079:310",
+      "name": "verified-20",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "7079:307",
+      "name": "verified-48",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "4907:1135",
+      "name": "fan-low-40",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "4907:1133",
+      "name": "fan-low-24",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "4907:1134",
+      "name": "fan-low-20",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "4907:1132",
+      "name": "fan-low-48",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "7117:689",
+      "name": "image-40",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "7117:688",
+      "name": "image-24",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "7117:687",
+      "name": "image-20",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "7117:690",
+      "name": "image-48",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "7117:1525",
+      "name": "hide-image-40",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "7117:1526",
+      "name": "hide-image-24",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "7117:1527",
+      "name": "hide-image-20",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "7117:1524",
+      "name": "hide-image-48",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "7182:22180",
+      "name": "circle-20",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "7182:22179",
+      "name": "circle-24",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "7182:22178",
+      "name": "circle-40",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "7182:22177",
+      "name": "circle-48",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "7185:22398",
+      "name": "circle-filled-20",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "7185:22397",
+      "name": "circle-filled-24",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "7185:22396",
+      "name": "circle-filled-40",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "7185:22395",
+      "name": "circle-filled-48",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "7232:3509",
+      "name": "play_arrow-24",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "7232:3508",
+      "name": "play_arrow-20",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "7232:3506",
+      "name": "play_arrow-40",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "7232:3507",
+      "name": "play_arrow-48",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "7232:3513",
+      "name": "pause-24",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "7232:3512",
+      "name": "pause-40",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "7232:3511",
+      "name": "pause-48",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "7232:3510",
+      "name": "pause-20",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "7607:80",
+      "name": "fast-cool-20",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "7607:79",
+      "name": "fast-cool-24",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "7607:78",
+      "name": "fast-cool-40",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "7607:77",
+      "name": "fast-cool-48",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "8252:5428",
+      "name": "fabric-softener-dispenser-20",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "8264:5174",
+      "name": "fabric-softener-dispenser-24",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "8264:5173",
+      "name": "fabric-softener-dispenser-40",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "8264:5172",
+      "name": "fabric-softener-dispenser-48",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "7328:4167",
+      "name": "zoom_in-24",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "7328:4166",
+      "name": "zoom_in-40",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "7328:4165",
+      "name": "zoom_in-48",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "7328:4164",
+      "name": "zoom_in-20",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "7607:84",
+      "name": "fast-ice-20",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "7607:82",
+      "name": "fast-ice-24",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "7607:83",
+      "name": "fast-ice-40",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "7607:81",
+      "name": "fast-ice-48",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "7328:4171",
+      "name": "zoom_out-48",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "7328:4170",
+      "name": "zoom_out4040",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "7328:4169",
+      "name": "zoom_out-24",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "7328:4168",
+      "name": "zoom_out-20",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "7590:1801",
+      "name": "stain-outlined-20",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "7590:1800",
+      "name": "stain-outlined-24",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "7590:1799",
+      "name": "stain-outlined-40",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "7590:1798",
+      "name": "stain-outlined-48",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "7590:1805",
+      "name": "stain-filled-20",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "7590:1803",
+      "name": "stain-filled-24",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "7590:1804",
+      "name": "stain-filled-40",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "7590:1802",
+      "name": "stain-filled-48",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "4907:1139",
+      "name": "fan-medium-40",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "4907:1138",
+      "name": "fan-medium-24",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "4907:1137",
+      "name": "fan-medium-20",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "4907:1136",
+      "name": "fan-medium-48",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "4907:1143",
+      "name": "fan-high-40",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "4907:1142",
+      "name": "fan-high-24",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "4907:1141",
+      "name": "fan-high-20",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "4907:1140",
+      "name": "fan-high-48",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "4907:1147",
+      "name": "fan-boost-40",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "4907:1146",
+      "name": "fan-boost-24",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "4907:1145",
+      "name": "fan-boost-20",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "4907:1144",
+      "name": "fan-boost-48",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "8252:5432",
+      "name": "detergent-20",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "8264:5154",
+      "name": "detergent-24",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "8264:5153",
+      "name": "detergent-40",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "8264:5152",
+      "name": "detergent-48",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "8259:5114",
+      "name": "history-20",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "8259:5113",
+      "name": "history-24",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "8259:5112",
+      "name": "history-40",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "8259:5111",
+      "name": "history-48",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "8252:5440",
+      "name": "clean-washer-20",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "8266:5193",
+      "name": "clean-washer-24",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "8266:5192",
+      "name": "clean-washer-40",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "8266:5191",
+      "name": "clean-washer-48",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "8252:5427",
+      "name": "smart-reorder-20",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "8279:5118",
+      "name": "smart-reorder-24",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "8280:5603",
+      "name": "smart-reorder-40",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "8280:5602",
+      "name": "smart-reorder-48",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "8294:5146",
+      "name": "close_fullscreen-20",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "8294:5144",
+      "name": "close_fullscreen-24",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "8294:5143",
+      "name": "close_fullscreen-40",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "8294:5145",
+      "name": "close_fullscreen-48",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "8543:27661",
+      "name": "loader-20",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "8543:27660",
+      "name": "loader-24",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "8543:27659",
+      "name": "loader-40",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "8543:27658",
+      "name": "loader-48",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "1342:3356",
+      "name": "Image placeholder",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "7181:18636",
+      "name": "Appliance Option",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "7389:3907",
+      "name": "_Swap content container",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "1077:1911",
+      "name": "Fixed Button",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "2878:1662",
+      "name": "Device Card",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "2878:506",
+      "name": "No internet banner",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "1841:1475",
+      "name": "Dropdown Input",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "1961:3517",
+      "name": "Dropdown list",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "4392:2268",
+      "name": "Hero Image",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "1052:161",
+      "name": "Modal Overlay",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "8212:2580",
+      "name": "Tracking Status",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "8437:27675",
+      "name": "Image",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "7846:4205",
+      "name": "_Design note",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "8220:12066",
+      "name": "_Button 2",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "7637:1616",
+      "name": "_Base Wheel Picker",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "7846:12034",
+      "name": "_Base Wheel Picker Item",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "8524:10610",
+      "name": "_Base Wheel Picker Horizontal",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "668:5203",
+      "name": "KitchenAid",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "668:5414",
+      "name": "Maytag",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "668:5460",
+      "name": "JennAir",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "668:5656",
+      "name": "Whirlpool",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "3140:969",
+      "name": "Bottom sheet",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "668:8566",
+      "name": "Button",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "1500:914",
+      "name": "SSO Button",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "2674:3220",
+      "name": "Appliance Card",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "7537:8118",
+      "name": "Card Button",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "668:14174",
+      "name": "KitchenAid",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "914:3764",
+      "name": "Checkbox",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "668:16013",
+      "name": "Controllers",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "7234:2358",
+      "name": "Cycle Status Card",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "1961:3276",
+      "name": "Dropdown content",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "1471:2826",
+      "name": "Header",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "7369:2140",
+      "name": "_Header Status Indicator",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "949:3725",
+      "name": "Input",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "1222:9255",
+      "name": "List Item",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "2880:1725",
+      "name": "Loader",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "1219:193",
+      "name": "Modal",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "2293:4395",
+      "name": "Options modal",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "4688:12722",
+      "name": "Mode Button",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "823:5243",
+      "name": "Navbar",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "4958:3106",
+      "name": "Neutral Chips",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "1914:11682",
+      "name": "Notification",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "7203:23211",
+      "name": "Progress Bar",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "1319:1971",
+      "name": "Radio Button",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "8197:2722",
+      "name": "_Tracking Status Item",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "7025:2042",
+      "name": "_Segmented Control Item",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "7030:2482",
+      "name": "Segmented Control",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "668:17850",
+      "name": "Text box",
+      "detail": "No / separator"
+    },
+    {
+      "type": "duplicate",
+      "nodeId": "1203:2543",
+      "name": "Whirlpool / Carousel",
+      "detail": "Found 2 with this name"
+    },
+    {
+      "type": "duplicate",
+      "nodeId": "668:5203",
+      "name": "KitchenAid",
+      "detail": "Found 2 with this name"
+    }
+  ],
+  "scannedPages": 43,
+  "scope": "all"
+}

@@ -1,0 +1,87 @@
+{
+  "Shadow Level": {
+    "Level 1": {
+      "$type": "shadow",
+      "$value": [
+        {
+          "offsetX": "0px",
+          "offsetY": "2px",
+          "blur": "4px",
+          "spread": "-2px",
+          "color": "#1018280f"
+        },
+        {
+          "offsetX": "0px",
+          "offsetY": "4px",
+          "blur": "8px",
+          "spread": "-2px",
+          "color": "#1018281a"
+        }
+      ]
+    },
+    "Level 2": {
+      "$type": "shadow",
+      "$value": [
+        {
+          "offsetX": "0px",
+          "offsetY": "4px",
+          "blur": "6px",
+          "spread": "-2px",
+          "color": "#1018280a"
+        },
+        {
+          "offsetX": "0px",
+          "offsetY": "12px",
+          "blur": "16px",
+          "spread": "-4px",
+          "color": "#10182814"
+        }
+      ]
+    },
+    "Level 3": {
+      "$type": "shadow",
+      "$value": [
+        {
+          "offsetX": "0px",
+          "offsetY": "8px",
+          "blur": "8px",
+          "spread": "-4px",
+          "color": "#1018280a"
+        },
+        {
+          "offsetX": "0px",
+          "offsetY": "20px",
+          "blur": "24px",
+          "spread": "-4px",
+          "color": "#10182814"
+        }
+      ]
+    },
+    "Level 4": {
+      "$type": "shadow",
+      "$value": [
+        {
+          "offsetX": "0px",
+          "offsetY": "32px",
+          "blur": "64px",
+          "spread": "-12px",
+          "color": "#10182824"
+        }
+      ]
+    },
+    "Highlight": {
+      "Focus Ring": {
+        "$type": "shadow",
+        "$value": [
+          {
+            "offsetX": "0px",
+            "offsetY": "0px",
+            "blur": "0px",
+            "spread": "4px",
+            "color": "{Highlight.Focus Alternative}"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,228 @@
+{
+  "display": {
+    "font-family": {
+      "$type": "string",
+      "$value": "{Font.family.kitchenaid.primary}"
+    },
+    "font-size": {
+      "$type": "dimension",
+      "$value": "{Font.size.xxl}"
+    },
+    "font-weight": {
+      "$type": "string",
+      "$value": "{Font.weight.kitchenaid.Heavy}"
+    },
+    "line-height": {
+      "$type": "dimension",
+      "$value": "32px"
+    },
+    "letter-spacing": {
+      "$type": "dimension",
+      "$value": "0px"
+    }
+  },
+  "heading": {
+    "page-title": {
+      "font-family": {
+        "$type": "string",
+        "$value": "{Font.family.kitchenaid.primary}"
+      },
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{Font.size.xl}"
+      },
+      "font-weight": {
+        "$type": "string",
+        "$value": "{Font.weight.kitchenaid.Heavy}"
+      },
+      "line-height": {
+        "$type": "dimension",
+        "$value": "32px"
+      },
+      "letter-spacing": {
+        "$type": "dimension",
+        "$value": "0px"
+      }
+    },
+    "section-title": {
+      "font-family": {
+        "$type": "string",
+        "$value": "{Font.family.kitchenaid.primary}"
+      },
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{Font.size.lg}"
+      },
+      "font-weight": {
+        "$type": "string",
+        "$value": "{Font.weight.kitchenaid.Heavy}"
+      },
+      "line-height": {
+        "$type": "dimension",
+        "$value": "24px"
+      },
+      "letter-spacing": {
+        "$type": "dimension",
+        "$value": "0px"
+      }
+    },
+    "subsection-title": {
+      "font-family": {
+        "$type": "string",
+        "$value": "{Font.family.kitchenaid.primary}"
+      },
+      "font-size": {
+        "$type": "dimension",
+        "$value": "18px"
+      },
+      "font-weight": {
+        "$type": "string",
+        "$value": "{Font.weight.kitchenaid.Heavy}"
+      },
+      "line-height": {
+        "$type": "dimension",
+        "$value": "24px"
+      },
+      "letter-spacing": {
+        "$type": "dimension",
+        "$value": "0px"
+      }
+    },
+    "item-title": {
+      "font-family": {
+        "$type": "string",
+        "$value": "{Font.family.kitchenaid.primary}"
+      },
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{Font.size.md}"
+      },
+      "font-weight": {
+        "$type": "string",
+        "$value": "{Font.weight.kitchenaid.Heavy}"
+      },
+      "line-height": {
+        "$type": "dimension",
+        "$value": "24px"
+      },
+      "letter-spacing": {
+        "$type": "dimension",
+        "$value": "0px"
+      }
+    }
+  },
+  "String": {
+    "$type": "string",
+    "$value": "String value"
+  },
+  "body": {
+    "medium": {
+      "font-family": {
+        "$type": "string",
+        "$value": "{Font.family.kitchenaid.primary}"
+      },
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{Font.size.md}"
+      },
+      "font-weight": {
+        "$type": "string",
+        "$value": "{Font.weight.kitchenaid.Roman}"
+      },
+      "line-height": {
+        "$type": "dimension",
+        "$value": "24px"
+      },
+      "letter-spacing": {
+        "$type": "dimension",
+        "$value": "0px"
+      }
+    },
+    "small": {
+      "font-family": {
+        "$type": "string",
+        "$value": "{Font.family.kitchenaid.primary}"
+      },
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{Font.size.sm}"
+      },
+      "font-weight": {
+        "$type": "string",
+        "$value": "{Font.weight.kitchenaid.Roman}"
+      },
+      "line-height": {
+        "$type": "dimension",
+        "$value": "24px"
+      },
+      "letter-spacing": {
+        "$type": "dimension",
+        "$value": "0px"
+      }
+    }
+  },
+  "caption": {
+    "font-family": {
+      "$type": "string",
+      "$value": "{Font.family.kitchenaid.primary}"
+    },
+    "font-size": {
+      "$type": "dimension",
+      "$value": "{Font.size.xs}"
+    },
+    "font-weight": {
+      "$type": "string",
+      "$value": "{Font.weight.kitchenaid.Roman}"
+    },
+    "line-height": {
+      "$type": "dimension",
+      "$value": "16px"
+    },
+    "letter-spacing": {
+      "$type": "dimension",
+      "$value": "0px"
+    }
+  },
+  "font-family": {
+    "$type": "string",
+    "$value": "{Font.family.kitchenaid.primary}"
+  },
+  "font-size": {
+    "$type": "dimension",
+    "$value": "{Font.size.xs}"
+  },
+  "font-weight": {
+    "$type": "string",
+    "$value": "{Font.weight.kitchenaid.Roman}"
+  },
+  "line-height": {
+    "$type": "dimension",
+    "$value": "20px"
+  },
+  "letter-spacing": {
+    "$type": "dimension",
+    "$value": "0px"
+  },
+  "label": {
+    "font-family": {
+      "$type": "string",
+      "$value": "{Font.family.kitchenaid.primary}"
+    },
+    "font-size": {
+      "$type": "dimension",
+      "$value": "{Font.size.sm}"
+    },
+    "font-weight": {
+      "$type": "string",
+      "$value": "{Font.weight.kitchenaid.Medium}"
+    },
+    "line-height": {
+      "$type": "dimension",
+      "$value": "16px"
+    },
+    "letter-spacing": {
+      "$type": "dimension",
+      "$value": "0px"
+    }
+  }
+}

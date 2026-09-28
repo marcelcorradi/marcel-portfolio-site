@@ -1,0 +1,995 @@
+{
+  "aether": {
+    "color": {
+      "brand": {
+        "100": {
+          "$type": "color",
+          "$value": "#f3effd"
+        },
+        "200": {
+          "$type": "color",
+          "$value": "#e2d7fa"
+        },
+        "300": {
+          "$type": "color",
+          "$value": "#c5b0f5"
+        },
+        "400": {
+          "$type": "color",
+          "$value": "#a888f0"
+        },
+        "500": {
+          "$type": "color",
+          "$value": "#8b61eb"
+        },
+        "600": {
+          "$type": "color",
+          "$value": "#6849b0"
+        },
+        "700": {
+          "$type": "color",
+          "$value": "#453075"
+        },
+        "800": {
+          "$type": "color",
+          "$value": "#23183b"
+        },
+        "900": {
+          "$type": "color",
+          "$value": "#0e0a17"
+        },
+        "primary": {
+          "$type": "color",
+          "$value": "#8b61eb"
+        },
+        "secondary": {
+          "$type": "color",
+          "$value": "#7939fd"
+        },
+        "alt-1": {
+          "$type": "color",
+          "$value": "#eed3ff"
+        },
+        "alt-2": {
+          "$type": "color",
+          "$value": "#dabcfb"
+        },
+        "alt-3": {
+          "$type": "color",
+          "$value": "#c6a5f7"
+        },
+        "alt-4": {
+          "$type": "color",
+          "$value": "#773bff"
+        }
+      },
+      "red": {
+        "ultralight": {
+          "$type": "color",
+          "$value": "#ffedeb"
+        },
+        "light": {
+          "$type": "color",
+          "$value": "#f05d6c"
+        },
+        "medium": {
+          "$type": "color",
+          "$value": "#cf4632"
+        },
+        "dark": {
+          "$type": "color",
+          "$value": "#672319"
+        }
+      },
+      "green": {
+        "ultralight": {
+          "$type": "color",
+          "$value": "#f2f9f2"
+        },
+        "light": {
+          "$type": "color",
+          "$value": "#6ee7b7"
+        },
+        "medium": {
+          "$type": "color",
+          "$value": "#0f7e00"
+        },
+        "dark": {
+          "$type": "color",
+          "$value": "#014424"
+        }
+      },
+      "blue": {
+        "ultralight": {
+          "$type": "color",
+          "$value": "#e3f0ff"
+        },
+        "light": {
+          "$type": "color",
+          "$value": "#58a8fe"
+        },
+        "medium": {
+          "$type": "color",
+          "$value": "#2f80ed"
+        },
+        "dark": {
+          "$type": "color",
+          "$value": "#083a70"
+        }
+      }
+    },
+    "typography": {
+      "font-family": {
+        "primary": {
+          "$type": "string",
+          "$value": "Inter"
+        },
+        "secondary": {
+          "$type": "string",
+          "$value": "Roboto"
+        }
+      },
+      "font-weight": {
+        "primary": {
+          "thin": {
+            "$type": "string",
+            "$value": "Thin"
+          },
+          "light": {
+            "$type": "string",
+            "$value": "Light",
+            "$description": "300"
+          },
+          "regular": {
+            "$type": "string",
+            "$value": "Regular"
+          },
+          "medium": {
+            "$type": "string",
+            "$value": "Medium"
+          },
+          "semibold": {
+            "$type": "string",
+            "$value": "SemiBold"
+          },
+          "bold": {
+            "$type": "string",
+            "$value": "Bold"
+          },
+          "heavy": {
+            "$type": "string",
+            "$value": "Heavy"
+          },
+          "black": {
+            "$type": "string",
+            "$value": "Black"
+          }
+        },
+        "secondary": {
+          "thin": {
+            "$type": "string",
+            "$value": "Thin"
+          },
+          "light": {
+            "$type": "string",
+            "$value": "Light"
+          },
+          "regular": {
+            "$type": "string",
+            "$value": "Regular"
+          },
+          "medium": {
+            "$type": "string",
+            "$value": "Medium"
+          },
+          "semibold": {
+            "$type": "string",
+            "$value": "SemiBold"
+          },
+          "bold": {
+            "$type": "string",
+            "$value": "Bold"
+          },
+          "heavy": {
+            "$type": "string",
+            "$value": "Heavy"
+          },
+          "black": {
+            "$type": "string",
+            "$value": "Black"
+          }
+        }
+      }
+    }
+  },
+  "amana": {
+    "color": {
+      "brand": {
+        "primary": {
+          "$type": "color",
+          "$value": "#e31c3d"
+        },
+        "secondary": {
+          "$type": "color",
+          "$value": "#981b1e"
+        },
+        "alt-1": {
+          "$type": "color",
+          "$value": "#fff7f8"
+        },
+        "alt-2": {
+          "$type": "color",
+          "$value": "#f1e7e9"
+        },
+        "alt-3": {
+          "$type": "color",
+          "$value": "#d6cccd"
+        },
+        "alt-4": {
+          "$type": "color",
+          "$value": "#62585a"
+        }
+      },
+      "blue": {
+        "ultralight": {
+          "$type": "color",
+          "$value": "#e3f0ff"
+        },
+        "light": {
+          "$type": "color",
+          "$value": "#87baf0"
+        },
+        "light-alt-1": {
+          "$type": "color",
+          "$value": "#bbd8ea"
+        },
+        "light-alt-2": {
+          "$type": "color",
+          "$value": "#9ec7e0"
+        },
+        "medium": {
+          "$type": "color",
+          "$value": "#2f80ed"
+        },
+        "dark": {
+          "$type": "color",
+          "$value": "#083a70"
+        }
+      },
+      "red": {
+        "ultralight": {
+          "$type": "color",
+          "$value": "#ffedeb"
+        },
+        "light": {
+          "$type": "color",
+          "$value": "#e7a299"
+        },
+        "medium": {
+          "$type": "color",
+          "$value": "#c80a33"
+        },
+        "dark": {
+          "$type": "color",
+          "$value": "#672319"
+        }
+      },
+      "green": {
+        "ultralight": {
+          "$type": "color",
+          "$value": "#f2f9f2"
+        },
+        "light": {
+          "$type": "color",
+          "$value": "#80c3a3"
+        },
+        "medium": {
+          "$type": "color",
+          "$value": "#0f7e00"
+        },
+        "dark": {
+          "$type": "color",
+          "$value": "#014424"
+        }
+      }
+    },
+    "typography": {
+      "font-family": {
+        "primary": {
+          "$type": "string",
+          "$value": "Gotham"
+        },
+        "secondary": {
+          "$type": "string",
+          "$value": "Helvetica Neue"
+        }
+      },
+      "font-weight": {
+        "primary": {
+          "light": {
+            "$type": "string",
+            "$value": "Book"
+          },
+          "medium": {
+            "$type": "string",
+            "$value": "Medium"
+          },
+          "bold": {
+            "$type": "string",
+            "$value": "Bold"
+          }
+        },
+        "secondary": {
+          "thin": {
+            "$type": "string",
+            "$value": "Thin"
+          },
+          "light": {
+            "$type": "string",
+            "$value": "Light"
+          },
+          "regular": {
+            "$type": "string",
+            "$value": "Regular"
+          },
+          "medium": {
+            "$type": "string",
+            "$value": "Medium"
+          },
+          "semibold": {
+            "$type": "string",
+            "$value": "SemiBold"
+          },
+          "heavy": {
+            "$type": "string",
+            "$value": "Heavy"
+          },
+          "black": {
+            "$type": "string",
+            "$value": "Black"
+          },
+          "bold": {
+            "$type": "string",
+            "$value": "Bold Condensed"
+          }
+        }
+      }
+    }
+  },
+  "jennair": {
+    "color": {
+      "brand": {
+        "primary": {
+          "$type": "color",
+          "$value": "#bd9b60"
+        },
+        "secondary": {
+          "$type": "color",
+          "$value": "#caaf80"
+        },
+        "alt-1": {
+          "$type": "color",
+          "$value": "#fcfbf9"
+        },
+        "alt-2": {
+          "$type": "color",
+          "$value": "#e5d7bf"
+        },
+        "alt-3": {
+          "$type": "color",
+          "$value": "#d1b990"
+        },
+        "alt-4": {
+          "$type": "color",
+          "$value": "#4c3e26"
+        },
+        "alt-5": {
+          "$type": "color",
+          "$value": "#261f13"
+        }
+      },
+      "blue": {
+        "light": {
+          "$type": "color",
+          "$value": "#87baf0"
+        },
+        "medium": {
+          "$type": "color",
+          "$value": "#2f80ed"
+        },
+        "dark": {
+          "$type": "color",
+          "$value": "#083a70"
+        }
+      },
+      "green": {
+        "light": {
+          "$type": "color",
+          "$value": "#80c3a3"
+        },
+        "medium": {
+          "$type": "color",
+          "$value": "#0f7e00"
+        },
+        "dark": {
+          "$type": "color",
+          "$value": "#014424"
+        }
+      },
+      "red": {
+        "light": {
+          "$type": "color",
+          "$value": "#e7a299"
+        },
+        "medium": {
+          "$type": "color",
+          "$value": "#c80a33"
+        },
+        "dark": {
+          "$type": "color",
+          "$value": "#672319"
+        }
+      }
+    },
+    "typography": {
+      "font-family": {
+        "primary": {
+          "$type": "string",
+          "$value": "Montserrat"
+        }
+      },
+      "font-weight": {
+        "primary": {
+          "thin": {
+            "$type": "string",
+            "$value": "Thin"
+          },
+          "light": {
+            "$type": "string",
+            "$value": "Light"
+          },
+          "regular": {
+            "$type": "string",
+            "$value": "Regular"
+          },
+          "medium": {
+            "$type": "string",
+            "$value": "Medium"
+          },
+          "semibold": {
+            "$type": "string",
+            "$value": "SemiBold"
+          },
+          "bold": {
+            "$type": "string",
+            "$value": "Bold"
+          },
+          "black": {
+            "$type": "string",
+            "$value": "Black"
+          }
+        }
+      }
+    }
+  },
+  "kitchenaid": {
+    "color": {
+      "brand": {
+        "primary": {
+          "$type": "color",
+          "$value": "#c41239"
+        },
+        "secondary": {
+          "$type": "color",
+          "$value": "#9b132b"
+        },
+        "alt-1": {
+          "$type": "color",
+          "$value": "#fdf6f7"
+        },
+        "alt-2": {
+          "$type": "color",
+          "$value": "#f0e7e9"
+        },
+        "alt-3": {
+          "$type": "color",
+          "$value": "#e6dddf"
+        },
+        "alt-4": {
+          "$type": "color",
+          "$value": "#27040b"
+        }
+      },
+      "green": {
+        "ultralight": {
+          "$type": "color",
+          "$value": "#f2f9f2"
+        },
+        "light": {
+          "$type": "color",
+          "$value": "#80c3a3"
+        },
+        "medium": {
+          "$type": "color",
+          "$value": "#0f7e00"
+        },
+        "dark": {
+          "$type": "color",
+          "$value": "#014424"
+        }
+      },
+      "orange": {
+        "ultralight": {
+          "$type": "color",
+          "$value": "#ffedeb"
+        },
+        "light": {
+          "$type": "color",
+          "$value": "#e7a299"
+        },
+        "medium": {
+          "$type": "color",
+          "$value": "#cf4632"
+        },
+        "dark": {
+          "$type": "color",
+          "$value": "#672319"
+        }
+      },
+      "blue": {
+        "ultralight": {
+          "$type": "color",
+          "$value": "#e3f0ff"
+        },
+        "light": {
+          "$type": "color",
+          "$value": "#87baf0"
+        },
+        "medium": {
+          "$type": "color",
+          "$value": "#2f80ed"
+        },
+        "dark": {
+          "$type": "color",
+          "$value": "#083a70"
+        }
+      }
+    },
+    "typography": {
+      "font-family": {
+        "primary": {
+          "$type": "string",
+          "$value": "Avenir"
+        }
+      },
+      "font-weight": {
+        "thin": {
+          "$type": "string",
+          "$value": "Thin"
+        },
+        "light": {
+          "$type": "string",
+          "$value": "Light"
+        },
+        "regular": {
+          "$type": "string",
+          "$value": "Regular"
+        },
+        "medium": {
+          "$type": "string",
+          "$value": "Medium"
+        },
+        "semibold": {
+          "$type": "string",
+          "$value": "SemiBold"
+        },
+        "bold": {
+          "$type": "string",
+          "$value": "Bold"
+        },
+        "heavy": {
+          "$type": "string",
+          "$value": "Heavy"
+        },
+        "black": {
+          "$type": "string",
+          "$value": "Black"
+        }
+      }
+    }
+  },
+  "maytag": {
+    "color": {
+      "brand": {
+        "primary": {
+          "$type": "color",
+          "$value": "#005abb"
+        },
+        "secondary": {
+          "$type": "color",
+          "$value": "#002e5f"
+        },
+        "alt-1": {
+          "$type": "color",
+          "$value": "#f1f8ff"
+        },
+        "alt-2": {
+          "$type": "color",
+          "$value": "#dae3ec"
+        },
+        "alt-3": {
+          "$type": "color",
+          "$value": "#1d2a39"
+        },
+        "alt-4": {
+          "$type": "color",
+          "$value": "#00172f"
+        }
+      },
+      "blue": {
+        "ultralight": {
+          "$type": "color",
+          "$value": "#e3f0ff"
+        },
+        "light": {
+          "$type": "color",
+          "$value": "#58a8fe"
+        },
+        "medium": {
+          "$type": "color",
+          "$value": "#2f80ed"
+        },
+        "dark": {
+          "$type": "color",
+          "$value": "#083a70"
+        }
+      },
+      "green": {
+        "ultralight": {
+          "$type": "color",
+          "$value": "#f2f9f2"
+        },
+        "light": {
+          "$type": "color",
+          "$value": "#6ee7b7"
+        },
+        "medium": {
+          "$type": "color",
+          "$value": "#0f7e00"
+        },
+        "dark": {
+          "$type": "color",
+          "$value": "#014424"
+        }
+      },
+      "red": {
+        "light": {
+          "$type": "color",
+          "$value": "#e7a299"
+        },
+        "medium": {
+          "$type": "color",
+          "$value": "#c80a33"
+        },
+        "dark": {
+          "$type": "color",
+          "$value": "#672319"
+        },
+        "ultralight": {
+          "$type": "color",
+          "$value": "#ffedeb"
+        }
+      }
+    },
+    "typography": {
+      "font-family": {
+        "primary": {
+          "$type": "string",
+          "$value": "Berthold Akzidenz Grotesk"
+        },
+        "secondary": {
+          "$type": "string",
+          "$value": "Helvetica Neue"
+        }
+      },
+      "font-weight": {
+        "primary": {
+          "bold": {
+            "$type": "string",
+            "$value": "Bold Condensed"
+          }
+        },
+        "secondary": {
+          "thin": {
+            "$type": "string",
+            "$value": "Thin"
+          },
+          "light": {
+            "$type": "string",
+            "$value": "Light"
+          },
+          "regular": {
+            "$type": "string",
+            "$value": "Regular"
+          },
+          "medium": {
+            "$type": "string",
+            "$value": "Medium"
+          },
+          "semibold": {
+            "$type": "string",
+            "$value": "SemiBold"
+          },
+          "heavy": {
+            "$type": "string",
+            "$value": "Heavy"
+          },
+          "black": {
+            "$type": "string",
+            "$value": "Black"
+          },
+          "bold": {
+            "$type": "string",
+            "$value": "Bold Condensed"
+          }
+        }
+      }
+    }
+  },
+  "whirlpool-default": {
+    "color": {
+      "brand": {
+        "primary": {
+          "$type": "color",
+          "$value": "#eeb111"
+        },
+        "secondary": {
+          "$type": "color",
+          "$value": "#d99e02"
+        },
+        "alt-1": {
+          "$type": "color",
+          "$value": "#fbfaf6"
+        },
+        "alt-2": {
+          "$type": "color",
+          "$value": "#f2efe7"
+        },
+        "alt-3": {
+          "$type": "color",
+          "$value": "#d6d3cb"
+        },
+        "alt-4": {
+          "$type": "color",
+          "$value": "#2c2921"
+        }
+      },
+      "red": {
+        "ultralight": {
+          "$type": "color",
+          "$value": "#ffedeb"
+        },
+        "light": {
+          "$type": "color",
+          "$value": "#e7a299"
+        },
+        "medium": {
+          "$type": "color",
+          "$value": "#c80a33"
+        },
+        "dark": {
+          "$type": "color",
+          "$value": "#672319"
+        }
+      },
+      "green": {
+        "ultralight": {
+          "$type": "color",
+          "$value": "#f2f9f2"
+        },
+        "light": {
+          "$type": "color",
+          "$value": "#80c3a3"
+        },
+        "medium": {
+          "$type": "color",
+          "$value": "#0f7e00"
+        },
+        "dark": {
+          "$type": "color",
+          "$value": "#014424"
+        }
+      },
+      "blue": {
+        "ultralight": {
+          "$type": "color",
+          "$value": "#e3f0ff"
+        },
+        "light": {
+          "$type": "color",
+          "$value": "#87baf0"
+        },
+        "medium": {
+          "$type": "color",
+          "$value": "#2f80ed"
+        },
+        "dark": {
+          "$type": "color",
+          "$value": "#083a70"
+        }
+      }
+    },
+    "typography": {
+      "font-family": {
+        "primary": {
+          "$type": "string",
+          "$value": "Helvetica Neue"
+        }
+      },
+      "font-weight": {
+        "thin": {
+          "$type": "string",
+          "$value": "Thin"
+        },
+        "light": {
+          "$type": "string",
+          "$value": "Light"
+        },
+        "regular": {
+          "$type": "string",
+          "$value": "Regular"
+        },
+        "medium": {
+          "$type": "string",
+          "$value": "Medium"
+        },
+        "semibold": {
+          "$type": "string",
+          "$value": "SemiBold"
+        },
+        "bold": {
+          "$type": "string",
+          "$value": "Bold"
+        },
+        "heavy": {
+          "$type": "string",
+          "$value": "Heavy"
+        },
+        "black": {
+          "$type": "string",
+          "$value": "Black"
+        }
+      }
+    }
+  },
+  "whirlpool-b2b": {
+    "color": {
+      "blue": {
+        "100": {
+          "$type": "color",
+          "$value": "#edf4fc"
+        },
+        "200": {
+          "$type": "color",
+          "$value": "#cbe5f6"
+        },
+        "300": {
+          "$type": "color",
+          "$value": "#9ed3f0"
+        },
+        "400": {
+          "$type": "color",
+          "$value": "#4dbfea"
+        },
+        "500": {
+          "$type": "color",
+          "$value": "#00a0dd"
+        },
+        "600": {
+          "$type": "color",
+          "$value": "#007bb5"
+        },
+        "700": {
+          "$type": "color",
+          "$value": "#0d436b"
+        },
+        "800": {
+          "$type": "color",
+          "$value": "#0b3555"
+        },
+        "900": {
+          "$type": "color",
+          "$value": "#08253a"
+        },
+        "1000": {
+          "$type": "color",
+          "$value": "#04131f"
+        }
+      },
+      "green": {
+        "light": {
+          "$type": "color",
+          "$value": "#f6f9ed"
+        },
+        "medium": {
+          "$type": "color",
+          "$value": "#c7d88e"
+        },
+        "dark": {
+          "$type": "color",
+          "$value": "#6aa342"
+        }
+      },
+      "yellow": {
+        "light": {
+          "$type": "color",
+          "$value": "#fdf7e4"
+        },
+        "medium": {
+          "$type": "color",
+          "$value": "#f3d04f"
+        },
+        "dark": {
+          "$type": "color",
+          "$value": "#eeb111"
+        }
+      },
+      "orange": {
+        "light": {
+          "$type": "color",
+          "$value": "#fcf6ed"
+        },
+        "medium": {
+          "$type": "color",
+          "$value": "#faa961"
+        },
+        "dark": {
+          "$type": "color",
+          "$value": "#e08650"
+        }
+      }
+    },
+    "typography": {
+      "font-family": {
+        "primary": {
+          "$type": "string",
+          "$value": "Helvetica Neue"
+        }
+      },
+      "font-weight": {
+        "thin": {
+          "$type": "string",
+          "$value": "Thin"
+        },
+        "light": {
+          "$type": "string",
+          "$value": "Light"
+        },
+        "regular": {
+          "$type": "string",
+          "$value": "Regular"
+        },
+        "medium": {
+          "$type": "string",
+          "$value": "Medium"
+        },
+        "semibold": {
+          "$type": "string",
+          "$value": "SemiBold"
+        },
+        "bold": {
+          "$type": "string",
+          "$value": "Bold"
+        },
+        "heavy": {
+          "$type": "string",
+          "$value": "Heavy"
+        },
+        "black": {
+          "$type": "string",
+          "$value": "Black"
+        }
+      }
+    }
+  }
+}

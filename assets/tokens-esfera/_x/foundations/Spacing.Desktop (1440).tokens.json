@@ -1,0 +1,68 @@
+{
+  "Horizontal": {
+    "Between_Chips": {
+      "$type": "dimension",
+      "$value": "{Spacing.XS}"
+    },
+    "Between_Cards": {
+      "$type": "dimension",
+      "$value": "{Spacing.XL}"
+    },
+    "Between_Fields": {
+      "$type": "dimension",
+      "$value": "{Spacing.LG}"
+    },
+    "Screen": {
+      "$type": "dimension",
+      "$value": "{Spacing.XL}"
+    },
+    "Default": {
+      "$type": "dimension",
+      "$value": "{Spacing.MD}"
+    }
+  },
+  "Vertical": {
+    "Between_Options": {
+      "$type": "dimension",
+      "$value": "{Spacing.LG}"
+    },
+    "Between_Text": {
+      "$type": "dimension",
+      "$value": "{Spacing.2XS}"
+    },
+    "Between_Fields": {
+      "$type": "dimension",
+      "$value": "{Spacing.LG}"
+    },
+    "Image_Bottom": {
+      "$type": "dimension",
+      "$value": "{Spacing.XS}"
+    },
+    "Display_Text_Bottom": {
+      "$type": "dimension",
+      "$value": "{Spacing.MD}"
+    },
+    "Heading_to_Content": {
+      "$type": "dimension",
+      "$value": "{Spacing.XL}"
+    },
+    "Content_to_Button": {
+      "$type": "dimension",
+      "$value": "{Spacing.XL}"
+    },
+    "Section": {
+      "$type": "dimension",
+      "$value": "{Spacing.XL}"
+    },
+    "Default": {
+      "$type": "dimension",
+      "$value": "{Spacing.MD}"
+    }
+  },
+  "Inset": {
+    "Default": {
+      "$type": "dimension",
+      "$value": "{Spacing.XL}"
+    }
+  }
+}

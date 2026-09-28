@@ -1,0 +1,172 @@
+{
+  "KitchenAid": {
+    "Brand": {
+      "Primary": {
+        "$type": "color",
+        "$value": "#c41239"
+      },
+      "Secondary": {
+        "$type": "color",
+        "$value": "#9b132b"
+      },
+      "Red 1": {
+        "$type": "color",
+        "$value": "#fdf6f7"
+      },
+      "Red 2": {
+        "$type": "color",
+        "$value": "#f0e7e9"
+      },
+      "Red 3": {
+        "$type": "color",
+        "$value": "#e6dddf"
+      },
+      "Red 4": {
+        "$type": "color",
+        "$value": "#27040b"
+      }
+    },
+    "Base": {
+      "White": {
+        "$type": "color",
+        "$value": "#ffffff"
+      },
+      "Black": {
+        "$type": "color",
+        "$value": "#000000"
+      }
+    },
+    "Grey": {
+      "Grey Super Light": {
+        "$type": "color",
+        "$value": "#f2f2f2"
+      },
+      "Grey Light": {
+        "$type": "color",
+        "$value": "#d5d5d5"
+      },
+      "Grey Medium Light": {
+        "$type": "color",
+        "$value": "#989898"
+      },
+      "Grey Medium": {
+        "$type": "color",
+        "$value": "#5b5b5b"
+      },
+      "Grey Dark": {
+        "$type": "color",
+        "$value": "#222222"
+      }
+    },
+    "Blue": {
+      "Blue Light": {
+        "$type": "color",
+        "$value": "#87baf0"
+      },
+      "Blue Medium": {
+        "$type": "color",
+        "$value": "#2f80ed"
+      },
+      "Blue Dark": {
+        "$type": "color",
+        "$value": "#083a70"
+      }
+    },
+    "Green": {
+      "Green Light": {
+        "$type": "color",
+        "$value": "#80c3a3"
+      },
+      "Green Medium": {
+        "$type": "color",
+        "$value": "#0f7e00"
+      },
+      "Green Dark": {
+        "$type": "color",
+        "$value": "#014424"
+      }
+    },
+    "Red": {
+      "Red Light": {
+        "$type": "color",
+        "$value": "#e7a299"
+      },
+      "Red Medium": {
+        "$type": "color",
+        "$value": "#cf4632"
+      },
+      "Red Dark": {
+        "$type": "color",
+        "$value": "#672319"
+      },
+      "Red Alert": {
+        "$type": "color",
+        "$value": "#ae1d1d"
+      }
+    }
+  },
+  "Whirlpool": {
+    "Brand": {
+      "Primary": {
+        "$type": "color",
+        "$value": "#eeb111"
+      },
+      "Secondary": {
+        "$type": "color",
+        "$value": "#d99e02"
+      },
+      "Gold 1": {
+        "$type": "color",
+        "$value": "#fbfaf6"
+      },
+      "Gold 2": {
+        "$type": "color",
+        "$value": "#f2efe7"
+      },
+      "Gold 3": {
+        "$type": "color",
+        "$value": "#d6d3cb"
+      },
+      "Gold 4": {
+        "$type": "color",
+        "$value": "#2c2921"
+      }
+    },
+    "Base": {
+      "Black": {
+        "$type": "color",
+        "$value": "#000000"
+      }
+    }
+  },
+  "_linear-gradient": {
+    "$type": "gradient",
+    "$description": "Used in progress bar undefined state",
+    "$value": {
+      "type": "linear",
+      "angle": 90,
+      "stops": [
+        {
+          "color": "#ffffff00",
+          "position": 0
+        },
+        {
+          "color": "#ffffff",
+          "position": 0.25
+        },
+        {
+          "color": "#ffffff00",
+          "position": 0.5
+        },
+        {
+          "color": "#ffffff",
+          "position": 0.75
+        },
+        {
+          "color": "#ffffff00",
+          "position": 1
+        }
+      ]
+    }
+  }
+}

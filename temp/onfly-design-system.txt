@@ -1,0 +1,30 @@
+PROJECT TITLE
+Onfly: a design system that keeps itself in sync
+(47 caracteres)
+
+YOUR ROLE
+Senior Product Designer, Design System
+
+PROJECT DESCRIPTION
+Onfly's design system was not missing when I arrived. It was orphaned. A Vue/Quasar framework and a Figma library both existed but had never been connected, and the team that built the framework was gone.
+
+I audited the product first: 102 typography variants, 101 spacing values, 26% WCAG conformance on the home page.
+
+Then I rebuilt the foundation as 611 tokens and 143 components, and closed the loop. Tokens live as Figma Variables, export as JSON, and become the SCSS the framework consumes.
+
+Adopted by 5 designers and around 40 developers.
+
+(541 caracteres)
+
+SKILLS (5 max)
+Design Systems
+Figma
+Design Token
+UX & UI Design
+Accessibility
+
+COVER IMAGE
+onfly-design-system-cover.png
+
+LINK
+https://marcelcorradi.com/cases/onfly-design-system

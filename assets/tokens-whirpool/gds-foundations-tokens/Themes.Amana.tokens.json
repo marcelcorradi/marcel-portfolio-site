@@ -1,0 +1,1784 @@
+{
+  "semantics": {
+    "font-system": {
+      "size": {
+        "2xs": {
+          "$type": "dimension",
+          "$value": "{scale.10}"
+        },
+        "xs": {
+          "$type": "dimension",
+          "$value": "{scale.12}"
+        },
+        "sm": {
+          "$type": "dimension",
+          "$value": "{scale.14}"
+        },
+        "md": {
+          "$type": "dimension",
+          "$value": "{scale.16}"
+        },
+        "lg": {
+          "$type": "dimension",
+          "$value": "{scale.18}"
+        },
+        "xl": {
+          "$type": "dimension",
+          "$value": "{scale.20}"
+        },
+        "2xl": {
+          "$type": "dimension",
+          "$value": "{scale.24}"
+        },
+        "3xl": {
+          "$type": "dimension",
+          "$value": "{scale.32}"
+        },
+        "4xl": {
+          "$type": "dimension",
+          "$value": "{scale.36}"
+        },
+        "5xl": {
+          "$type": "dimension",
+          "$value": "{scale.40}"
+        }
+      },
+      "family": {
+        "primary": {
+          "$type": "string",
+          "$value": "{amana.typography.font-family.primary}"
+        },
+        "secondary": {
+          "$type": "string",
+          "$value": "{amana.typography.font-family.secondary}"
+        }
+      },
+      "weight": {
+        "primary": {
+          "thin": {
+            "$type": "string",
+            "$value": "{amana.typography.font-weight.primary.light}"
+          },
+          "light": {
+            "$type": "string",
+            "$value": "{amana.typography.font-weight.primary.light}"
+          },
+          "regular": {
+            "$type": "string",
+            "$value": "{amana.typography.font-weight.primary.light}"
+          },
+          "medium": {
+            "$type": "string",
+            "$value": "{amana.typography.font-weight.primary.medium}"
+          },
+          "semibold": {
+            "$type": "string",
+            "$value": "{amana.typography.font-weight.primary.medium}"
+          },
+          "bold": {
+            "$type": "string",
+            "$value": "{amana.typography.font-weight.primary.bold}"
+          },
+          "heavy": {
+            "$type": "string",
+            "$value": "{amana.typography.font-weight.primary.bold}"
+          },
+          "black": {
+            "$type": "string",
+            "$value": "{amana.typography.font-weight.primary.bold}"
+          }
+        },
+        "secondary": {
+          "thin": {
+            "$type": "string",
+            "$value": "{amana.typography.font-weight.secondary.thin}"
+          },
+          "light": {
+            "$type": "string",
+            "$value": "{amana.typography.font-weight.secondary.light}"
+          },
+          "regular": {
+            "$type": "string",
+            "$value": "{amana.typography.font-weight.secondary.regular}"
+          },
+          "medium": {
+            "$type": "string",
+            "$value": "{amana.typography.font-weight.secondary.medium}"
+          },
+          "semibold": {
+            "$type": "string",
+            "$value": "{amana.typography.font-weight.secondary.semibold}"
+          },
+          "bold": {
+            "$type": "string",
+            "$value": "{amana.typography.font-weight.secondary.bold}"
+          },
+          "heavy": {
+            "$type": "string",
+            "$value": "{amana.typography.font-weight.secondary.heavy}"
+          },
+          "black": {
+            "$type": "string",
+            "$value": "{amana.typography.font-weight.secondary.black}"
+          }
+        }
+      }
+    },
+    "typography": {
+      "display": {
+        "large-mobile": {
+          "font-family": {
+            "$type": "string",
+            "$value": "{amana.typography.font-family.primary}"
+          },
+          "font-size": {
+            "$type": "dimension",
+            "$value": "{scale.32}"
+          },
+          "font-weight": {
+            "$type": "string",
+            "$value": "{amana.typography.font-weight.primary.bold}"
+          },
+          "line-height": {
+            "$type": "dimension",
+            "$value": "{scale.40}"
+          },
+          "letter-spacing": {
+            "$type": "dimension",
+            "$value": "-0.5px"
+          }
+        },
+        "large-tablet": {
+          "font-family": {
+            "$type": "string",
+            "$value": "{amana.typography.font-family.primary}"
+          },
+          "font-size": {
+            "$type": "dimension",
+            "$value": "{scale.44}"
+          },
+          "font-weight": {
+            "$type": "string",
+            "$value": "{amana.typography.font-weight.primary.bold}"
+          },
+          "line-height": {
+            "$type": "dimension",
+            "$value": "{scale.52}"
+          },
+          "letter-spacing": {
+            "$type": "dimension",
+            "$value": "-0.5px"
+          }
+        },
+        "large-desktop": {
+          "font-family": {
+            "$type": "string",
+            "$value": "{amana.typography.font-family.primary}"
+          },
+          "font-size": {
+            "$type": "dimension",
+            "$value": "{scale.52}"
+          },
+          "font-weight": {
+            "$type": "string",
+            "$value": "{amana.typography.font-weight.primary.bold}"
+          },
+          "line-height": {
+            "$type": "dimension",
+            "$value": "{scale.64}"
+          },
+          "letter-spacing": {
+            "$type": "dimension",
+            "$value": "-0.5px"
+          }
+        },
+        "medium-mobile": {
+          "font-family": {
+            "$type": "string",
+            "$value": "{amana.typography.font-family.primary}"
+          },
+          "font-size": {
+            "$type": "dimension",
+            "$value": "{scale.28}"
+          },
+          "font-weight": {
+            "$type": "string",
+            "$value": "{amana.typography.font-weight.primary.bold}"
+          },
+          "line-height": {
+            "$type": "dimension",
+            "$value": "{scale.36}"
+          },
+          "letter-spacing": {
+            "$type": "dimension",
+            "$value": "-0.5px"
+          }
+        },
+        "medium-tablet": {
+          "font-family": {
+            "$type": "string",
+            "$value": "{amana.typography.font-family.primary}"
+          },
+          "font-size": {
+            "$type": "dimension",
+            "$value": "{scale.40}"
+          },
+          "font-weight": {
+            "$type": "string",
+            "$value": "{amana.typography.font-weight.primary.bold}"
+          },
+          "line-height": {
+            "$type": "dimension",
+            "$value": "{scale.48}"
+          },
+          "letter-spacing": {
+            "$type": "dimension",
+            "$value": "-0.5px"
+          }
+        },
+        "medium-desktop": {
+          "font-family": {
+            "$type": "string",
+            "$value": "{amana.typography.font-family.primary}"
+          },
+          "font-size": {
+            "$type": "dimension",
+            "$value": "{scale.44}"
+          },
+          "font-weight": {
+            "$type": "string",
+            "$value": "{amana.typography.font-weight.primary.bold}"
+          },
+          "line-height": {
+            "$type": "dimension",
+            "$value": "{scale.52}"
+          },
+          "letter-spacing": {
+            "$type": "dimension",
+            "$value": "-0.5px"
+          }
+        },
+        "small-mobile": {
+          "font-family": {
+            "$type": "string",
+            "$value": "{amana.typography.font-family.primary}"
+          },
+          "font-size": {
+            "$type": "dimension",
+            "$value": "{scale.24}"
+          },
+          "font-weight": {
+            "$type": "string",
+            "$value": "{amana.typography.font-weight.primary.bold}"
+          },
+          "line-height": {
+            "$type": "dimension",
+            "$value": "{scale.32}"
+          },
+          "letter-spacing": {
+            "$type": "dimension",
+            "$value": "-0.5px"
+          }
+        },
+        "small-tablet": {
+          "font-family": {
+            "$type": "string",
+            "$value": "{amana.typography.font-family.primary}"
+          },
+          "font-size": {
+            "$type": "dimension",
+            "$value": "{scale.36}"
+          },
+          "font-weight": {
+            "$type": "string",
+            "$value": "{amana.typography.font-weight.primary.bold}"
+          },
+          "line-height": {
+            "$type": "dimension",
+            "$value": "{scale.44}"
+          },
+          "letter-spacing": {
+            "$type": "dimension",
+            "$value": "-0.5px"
+          }
+        },
+        "small-desktop": {
+          "font-family": {
+            "$type": "string",
+            "$value": "{amana.typography.font-family.primary}"
+          },
+          "font-size": {
+            "$type": "dimension",
+            "$value": "{scale.40}"
+          },
+          "font-weight": {
+            "$type": "string",
+            "$value": "{amana.typography.font-weight.primary.bold}"
+          },
+          "line-height": {
+            "$type": "dimension",
+            "$value": "{scale.48}"
+          },
+          "letter-spacing": {
+            "$type": "dimension",
+            "$value": "-0.5px"
+          }
+        }
+      },
+      "heading": {
+        "page-mobile": {
+          "font-family": {
+            "$type": "string",
+            "$value": "{amana.typography.font-family.primary}"
+          },
+          "font-size": {
+            "$type": "dimension",
+            "$value": "{scale.28}"
+          },
+          "font-weight": {
+            "$type": "string",
+            "$value": "{amana.typography.font-weight.primary.bold}"
+          },
+          "line-height": {
+            "$type": "dimension",
+            "$value": "{scale.36}"
+          },
+          "letter-spacing": {
+            "$type": "dimension",
+            "$value": "-0.28px"
+          }
+        },
+        "page-tablet": {
+          "font-family": {
+            "$type": "string",
+            "$value": "{amana.typography.font-family.primary}"
+          },
+          "font-size": {
+            "$type": "dimension",
+            "$value": "{scale.32}"
+          },
+          "font-weight": {
+            "$type": "string",
+            "$value": "{amana.typography.font-weight.primary.bold}"
+          },
+          "line-height": {
+            "$type": "dimension",
+            "$value": "{scale.40}"
+          },
+          "letter-spacing": {
+            "$type": "dimension",
+            "$value": "-0.32px"
+          }
+        },
+        "page-desktop": {
+          "font-family": {
+            "$type": "string",
+            "$value": "{amana.typography.font-family.primary}"
+          },
+          "font-size": {
+            "$type": "dimension",
+            "$value": "{scale.36}"
+          },
+          "font-weight": {
+            "$type": "string",
+            "$value": "{amana.typography.font-weight.primary.bold}"
+          },
+          "line-height": {
+            "$type": "dimension",
+            "$value": "{scale.44}"
+          },
+          "letter-spacing": {
+            "$type": "dimension",
+            "$value": "-0.36px"
+          }
+        },
+        "section-mobile": {
+          "font-family": {
+            "$type": "string",
+            "$value": "{amana.typography.font-family.primary}"
+          },
+          "font-size": {
+            "$type": "dimension",
+            "$value": "{scale.24}"
+          },
+          "font-weight": {
+            "$type": "string",
+            "$value": "{amana.typography.font-weight.primary.medium}"
+          },
+          "line-height": {
+            "$type": "dimension",
+            "$value": "{scale.32}"
+          },
+          "letter-spacing": {
+            "$type": "dimension",
+            "$value": "-0.25px"
+          }
+        },
+        "section-tablet": {
+          "font-family": {
+            "$type": "string",
+            "$value": "{amana.typography.font-family.primary}"
+          },
+          "font-size": {
+            "$type": "dimension",
+            "$value": "{scale.28}"
+          },
+          "font-weight": {
+            "$type": "string",
+            "$value": "{amana.typography.font-weight.primary.medium}"
+          },
+          "line-height": {
+            "$type": "dimension",
+            "$value": "{scale.36}"
+          },
+          "letter-spacing": {
+            "$type": "dimension",
+            "$value": "-0.28px"
+          }
+        },
+        "section-desktop": {
+          "font-family": {
+            "$type": "string",
+            "$value": "{amana.typography.font-family.primary}"
+          },
+          "font-size": {
+            "$type": "dimension",
+            "$value": "{scale.32}"
+          },
+          "font-weight": {
+            "$type": "string",
+            "$value": "{amana.typography.font-weight.primary.medium}"
+          },
+          "line-height": {
+            "$type": "dimension",
+            "$value": "{scale.40}"
+          },
+          "letter-spacing": {
+            "$type": "dimension",
+            "$value": "-0.32px"
+          }
+        },
+        "subsection-mobile": {
+          "font-family": {
+            "$type": "string",
+            "$value": "{amana.typography.font-family.primary}"
+          },
+          "font-size": {
+            "$type": "dimension",
+            "$value": "{scale.20}"
+          },
+          "font-weight": {
+            "$type": "string",
+            "$value": "{amana.typography.font-weight.primary.medium}"
+          },
+          "line-height": {
+            "$type": "dimension",
+            "$value": "{scale.24}"
+          },
+          "letter-spacing": {
+            "$type": "dimension",
+            "$value": "0px"
+          }
+        },
+        "subsection-tablet": {
+          "font-family": {
+            "$type": "string",
+            "$value": "{amana.typography.font-family.primary}"
+          },
+          "font-size": {
+            "$type": "dimension",
+            "$value": "{scale.24}"
+          },
+          "font-weight": {
+            "$type": "string",
+            "$value": "{amana.typography.font-weight.primary.medium}"
+          },
+          "line-height": {
+            "$type": "dimension",
+            "$value": "{scale.28}"
+          },
+          "letter-spacing": {
+            "$type": "dimension",
+            "$value": "0px"
+          }
+        },
+        "subsection-desktop": {
+          "font-family": {
+            "$type": "string",
+            "$value": "{amana.typography.font-family.primary}"
+          },
+          "font-size": {
+            "$type": "dimension",
+            "$value": "{scale.24}"
+          },
+          "font-weight": {
+            "$type": "string",
+            "$value": "{amana.typography.font-weight.primary.medium}"
+          },
+          "line-height": {
+            "$type": "dimension",
+            "$value": "{scale.32}"
+          },
+          "letter-spacing": {
+            "$type": "dimension",
+            "$value": "0px"
+          }
+        },
+        "item-mobile": {
+          "font-family": {
+            "$type": "string",
+            "$value": "{amana.typography.font-family.primary}"
+          },
+          "font-size": {
+            "$type": "dimension",
+            "$value": "{scale.18}"
+          },
+          "font-weight": {
+            "$type": "string",
+            "$value": "{amana.typography.font-weight.primary.medium}"
+          },
+          "line-height": {
+            "$type": "dimension",
+            "$value": "{scale.24}"
+          },
+          "letter-spacing": {
+            "$type": "dimension",
+            "$value": "0px"
+          }
+        },
+        "item-tablet": {
+          "font-family": {
+            "$type": "string",
+            "$value": "{amana.typography.font-family.primary}"
+          },
+          "font-size": {
+            "$type": "dimension",
+            "$value": "{scale.22}"
+          },
+          "font-weight": {
+            "$type": "string",
+            "$value": "{amana.typography.font-weight.primary.medium}"
+          },
+          "line-height": {
+            "$type": "dimension",
+            "$value": "{scale.32}"
+          },
+          "letter-spacing": {
+            "$type": "dimension",
+            "$value": "0px"
+          }
+        },
+        "item-desktop": {
+          "font-family": {
+            "$type": "string",
+            "$value": "{amana.typography.font-family.primary}"
+          },
+          "font-size": {
+            "$type": "dimension",
+            "$value": "{scale.22}"
+          },
+          "font-weight": {
+            "$type": "string",
+            "$value": "{amana.typography.font-weight.primary.medium}"
+          },
+          "line-height": {
+            "$type": "dimension",
+            "$value": "{scale.32}"
+          },
+          "letter-spacing": {
+            "$type": "dimension",
+            "$value": "0px"
+          }
+        },
+        "subitem-mobile": {
+          "font-family": {
+            "$type": "string",
+            "$value": "{amana.typography.font-family.primary}"
+          },
+          "font-size": {
+            "$type": "dimension",
+            "$value": "{scale.16}"
+          },
+          "font-weight": {
+            "$type": "string",
+            "$value": "{amana.typography.font-weight.primary.medium}"
+          },
+          "line-height": {
+            "$type": "dimension",
+            "$value": "{scale.24}"
+          },
+          "letter-spacing": {
+            "$type": "dimension",
+            "$value": "0px"
+          }
+        },
+        "subitem-tablet": {
+          "font-family": {
+            "$type": "string",
+            "$value": "{amana.typography.font-family.primary}"
+          },
+          "font-size": {
+            "$type": "dimension",
+            "$value": "{scale.18}"
+          },
+          "font-weight": {
+            "$type": "string",
+            "$value": "{amana.typography.font-weight.primary.medium}"
+          },
+          "line-height": {
+            "$type": "dimension",
+            "$value": "{scale.28}"
+          },
+          "letter-spacing": {
+            "$type": "dimension",
+            "$value": "0px"
+          }
+        },
+        "subitem-desktop": {
+          "font-family": {
+            "$type": "string",
+            "$value": "{amana.typography.font-family.primary}"
+          },
+          "font-size": {
+            "$type": "dimension",
+            "$value": "{scale.18}"
+          },
+          "font-weight": {
+            "$type": "string",
+            "$value": "{amana.typography.font-weight.primary.medium}"
+          },
+          "line-height": {
+            "$type": "dimension",
+            "$value": "{scale.28}"
+          },
+          "letter-spacing": {
+            "$type": "dimension",
+            "$value": "0px"
+          }
+        },
+        "detail-mobile": {
+          "font-family": {
+            "$type": "string",
+            "$value": "{amana.typography.font-family.primary}"
+          },
+          "font-size": {
+            "$type": "dimension",
+            "$value": "{scale.14}"
+          },
+          "font-weight": {
+            "$type": "string",
+            "$value": "{amana.typography.font-weight.primary.medium}"
+          },
+          "line-height": {
+            "$type": "dimension",
+            "$value": "{scale.24}"
+          },
+          "letter-spacing": {
+            "$type": "dimension",
+            "$value": "0px"
+          }
+        },
+        "detail-tablet": {
+          "font-family": {
+            "$type": "string",
+            "$value": "{amana.typography.font-family.primary}"
+          },
+          "font-size": {
+            "$type": "dimension",
+            "$value": "{scale.16}"
+          },
+          "font-weight": {
+            "$type": "string",
+            "$value": "{amana.typography.font-weight.primary.medium}"
+          },
+          "line-height": {
+            "$type": "dimension",
+            "$value": "{scale.24}"
+          },
+          "letter-spacing": {
+            "$type": "dimension",
+            "$value": "0px"
+          }
+        },
+        "detail-desktop": {
+          "font-family": {
+            "$type": "string",
+            "$value": "{amana.typography.font-family.primary}"
+          },
+          "font-size": {
+            "$type": "dimension",
+            "$value": "{scale.16}"
+          },
+          "font-weight": {
+            "$type": "string",
+            "$value": "{amana.typography.font-weight.primary.medium}"
+          },
+          "line-height": {
+            "$type": "dimension",
+            "$value": "{scale.24}"
+          },
+          "letter-spacing": {
+            "$type": "dimension",
+            "$value": "0px"
+          }
+        }
+      },
+      "body": {
+        "large": {
+          "font-family": {
+            "$type": "string",
+            "$value": "{amana.typography.font-family.secondary}"
+          },
+          "font-size": {
+            "$type": "dimension",
+            "$value": "{scale.18}"
+          },
+          "font-weight": {
+            "$type": "string",
+            "$value": "{amana.typography.font-weight.secondary.regular}"
+          },
+          "line-height": {
+            "$type": "dimension",
+            "$value": "{scale.24}"
+          },
+          "letter-spacing": {
+            "$type": "dimension",
+            "$value": "0px"
+          }
+        },
+        "medium": {
+          "font-family": {
+            "$type": "string",
+            "$value": "{amana.typography.font-family.secondary}"
+          },
+          "font-size": {
+            "$type": "dimension",
+            "$value": "{scale.16}"
+          },
+          "font-weight": {
+            "$type": "string",
+            "$value": "{amana.typography.font-weight.secondary.regular}"
+          },
+          "line-height": {
+            "$type": "dimension",
+            "$value": "{scale.24}"
+          },
+          "letter-spacing": {
+            "$type": "dimension",
+            "$value": "0px"
+          }
+        },
+        "small": {
+          "font-family": {
+            "$type": "string",
+            "$value": "{amana.typography.font-family.secondary}"
+          },
+          "font-size": {
+            "$type": "dimension",
+            "$value": "{scale.14}"
+          },
+          "font-weight": {
+            "$type": "string",
+            "$value": "{amana.typography.font-weight.secondary.regular}"
+          },
+          "line-height": {
+            "$type": "dimension",
+            "$value": "{scale.20}"
+          },
+          "letter-spacing": {
+            "$type": "dimension",
+            "$value": "0px"
+          }
+        }
+      },
+      "label": {
+        "large": {
+          "font-family": {
+            "$type": "string",
+            "$value": "{amana.typography.font-family.primary}"
+          },
+          "font-size": {
+            "$type": "dimension",
+            "$value": "{scale.18}"
+          },
+          "font-weight": {
+            "$type": "string",
+            "$value": "{amana.typography.font-weight.primary.medium}"
+          },
+          "line-height": {
+            "$type": "dimension",
+            "$value": "{scale.28}"
+          },
+          "letter-spacing": {
+            "$type": "dimension",
+            "$value": "0px"
+          }
+        },
+        "medium": {
+          "font-family": {
+            "$type": "string",
+            "$value": "{amana.typography.font-family.primary}"
+          },
+          "font-size": {
+            "$type": "dimension",
+            "$value": "{scale.16}"
+          },
+          "font-weight": {
+            "$type": "string",
+            "$value": "{amana.typography.font-weight.primary.medium}"
+          },
+          "line-height": {
+            "$type": "dimension",
+            "$value": "{scale.24}"
+          },
+          "letter-spacing": {
+            "$type": "dimension",
+            "$value": "0px"
+          }
+        },
+        "small": {
+          "font-family": {
+            "$type": "string",
+            "$value": "{amana.typography.font-family.primary}"
+          },
+          "font-size": {
+            "$type": "dimension",
+            "$value": "{scale.14}"
+          },
+          "font-weight": {
+            "$type": "string",
+            "$value": "{amana.typography.font-weight.primary.medium}"
+          },
+          "line-height": {
+            "$type": "dimension",
+            "$value": "{scale.20}"
+          },
+          "letter-spacing": {
+            "$type": "dimension",
+            "$value": "0px"
+          }
+        }
+      },
+      "caption": {
+        "large": {
+          "font-family": {
+            "$type": "string",
+            "$value": "{amana.typography.font-family.secondary}"
+          },
+          "font-size": {
+            "$type": "dimension",
+            "$value": "{scale.14}"
+          },
+          "font-weight": {
+            "$type": "string",
+            "$value": "{amana.typography.font-weight.secondary.regular}"
+          },
+          "line-height": {
+            "$type": "dimension",
+            "$value": "{scale.20}"
+          },
+          "letter-spacing": {
+            "$type": "dimension",
+            "$value": "0px"
+          }
+        },
+        "small": {
+          "font-family": {
+            "$type": "string",
+            "$value": "{amana.typography.font-family.secondary}"
+          },
+          "font-size": {
+            "$type": "dimension",
+            "$value": "{scale.12}"
+          },
+          "font-weight": {
+            "$type": "string",
+            "$value": "{amana.typography.font-weight.secondary.regular}"
+          },
+          "line-height": {
+            "$type": "dimension",
+            "$value": "{scale.16}"
+          },
+          "letter-spacing": {
+            "$type": "dimension",
+            "$value": "0px"
+          }
+        }
+      },
+      "value": {
+        "large": {
+          "font-family": {
+            "$type": "string",
+            "$value": "{amana.typography.font-family.primary}"
+          },
+          "font-size": {
+            "$type": "dimension",
+            "$value": "{scale.28}"
+          },
+          "font-weight": {
+            "$type": "string",
+            "$value": "{amana.typography.font-weight.primary.bold}"
+          },
+          "line-height": {
+            "$type": "dimension",
+            "$value": "{scale.36}"
+          },
+          "letter-spacing": {
+            "$type": "dimension",
+            "$value": "-0.5px"
+          }
+        },
+        "medium": {
+          "font-family": {
+            "$type": "string",
+            "$value": "{amana.typography.font-family.primary}"
+          },
+          "font-size": {
+            "$type": "dimension",
+            "$value": "{scale.24}"
+          },
+          "font-weight": {
+            "$type": "string",
+            "$value": "{amana.typography.font-weight.primary.bold}"
+          },
+          "line-height": {
+            "$type": "dimension",
+            "$value": "{scale.32}"
+          },
+          "letter-spacing": {
+            "$type": "dimension",
+            "$value": "-0.5px"
+          }
+        },
+        "small": {
+          "font-family": {
+            "$type": "string",
+            "$value": "{amana.typography.font-family.primary}"
+          },
+          "font-size": {
+            "$type": "dimension",
+            "$value": "{scale.20}"
+          },
+          "font-weight": {
+            "$type": "string",
+            "$value": "{amana.typography.font-weight.primary.bold}"
+          },
+          "line-height": {
+            "$type": "dimension",
+            "$value": "{scale.28}"
+          },
+          "letter-spacing": {
+            "$type": "dimension",
+            "$value": "0px"
+          }
+        }
+      }
+    },
+    "color": {
+      "border": {
+        "default": {
+          "$type": "color",
+          "$value": "{color.neutral.500}",
+          "$description": "Standard borders on inputs, cards, dividers"
+        },
+        "subtle": {
+          "$type": "color",
+          "$value": "{color.neutral.300}",
+          "$description": "Faint dividers, light separators"
+        },
+        "inverse": {
+          "$type": "color",
+          "$value": "{color.neutral.300}",
+          "$description": "Borders on dark backgrounds"
+        },
+        "brand": {
+          "$type": "color",
+          "$value": "{amana.color.brand.primary}",
+          "$description": "Highlighted borders, focus states"
+        },
+        "focus-ring": {
+          "$type": "color",
+          "$value": "{amana.color.brand.alt-4}",
+          "$description": "Highlighted borders, focus states"
+        },
+        "brand-hover": {
+          "$type": "color",
+          "$value": "{amana.color.brand.secondary}",
+          "$description": "Highlighted borders, focus states"
+        },
+        "error": {
+          "$type": "color",
+          "$value": "{amana.color.red.medium}",
+          "$description": "Borders on dark backgrounds"
+        },
+        "informative": {
+          "$type": "color",
+          "$value": "{amana.color.blue.medium}",
+          "$description": "Borders on dark backgrounds"
+        },
+        "success": {
+          "$type": "color",
+          "$value": "{amana.color.green.medium}",
+          "$description": "Borders on dark backgrounds"
+        },
+        "focus": {
+          "$type": "color",
+          "$value": "{amana.color.brand.primary}",
+          "$description": "Highlighted borders, focus states"
+        },
+        "hover": {
+          "$type": "color",
+          "$value": "{color.neutral.400}",
+          "$description": "Standard borders on inputs, cards, dividers"
+        },
+        "disabled": {
+          "$type": "color",
+          "$value": "{color.neutral.200}"
+        }
+      },
+      "background": {
+        "primary": {
+          "$type": "color",
+          "$value": "{color.neutral.white}",
+          "$description": "Main app background, primary surface color"
+        },
+        "primary-inverse": {
+          "$type": "color",
+          "$value": "{color.neutral.black}",
+          "$description": "Main app background, primary surface color"
+        },
+        "secondary": {
+          "$type": "color",
+          "$value": "{color.neutral.50}",
+          "$description": "Secondary surfaces, cards, sidebars"
+        },
+        "tertiary": {
+          "$type": "color",
+          "$value": "{color.neutral.100}"
+        },
+        "primary-hover": {
+          "$type": "color",
+          "$value": "{color.neutral.white}",
+          "$description": "Main app background, primary surface color"
+        },
+        "secondary-hover": {
+          "$type": "color",
+          "$value": "{color.neutral.50}",
+          "$description": "Secondary surfaces, cards, sidebars"
+        },
+        "tertiary-hover": {
+          "$type": "color",
+          "$value": "{color.neutral.100}"
+        },
+        "disabled": {
+          "$type": "color",
+          "$value": "{color.neutral.200}"
+        },
+        "brand": {
+          "$type": "color",
+          "$value": "{amana.color.brand.primary}",
+          "$description": "Highlighted borders, focus states"
+        },
+        "brand-hover": {
+          "$type": "color",
+          "$value": "{amana.color.brand.secondary}",
+          "$description": "Highlighted borders, focus states"
+        },
+        "brand-medium": {
+          "$type": "color",
+          "$value": "{amana.color.brand.secondary}",
+          "$description": "Highlighted borders, focus states"
+        },
+        "brand-darker": {
+          "$type": "color",
+          "$value": "{amana.color.brand.secondary}",
+          "$description": "Highlighted borders, focus states"
+        },
+        "error-primary": {
+          "$type": "color",
+          "$value": "{amana.color.red.ultralight}"
+        },
+        "error-primary-hover": {
+          "$type": "color",
+          "$value": "{amana.color.red.light}"
+        },
+        "error-secondary": {
+          "$type": "color",
+          "$value": "{amana.color.red.medium}"
+        },
+        "success-primary": {
+          "$type": "color",
+          "$value": "{amana.color.green.ultralight}"
+        },
+        "success-primary-hover": {
+          "$type": "color",
+          "$value": "{amana.color.green.light}"
+        },
+        "success-secondary": {
+          "$type": "color",
+          "$value": "{amana.color.green.medium}"
+        },
+        "info-primary": {
+          "$type": "color",
+          "$value": "{amana.color.blue.ultralight}"
+        },
+        "info-primary-hover": {
+          "$type": "color",
+          "$value": "{amana.color.blue.light}"
+        },
+        "info-secondary": {
+          "$type": "color",
+          "$value": "{amana.color.blue.medium}"
+        },
+        "overlay-primary": {
+          "$type": "color",
+          "$value": "{color.alpha.light.500}"
+        }
+      },
+      "text": {
+        "primary": {
+          "$type": "color",
+          "$value": "{color.neutral.black}",
+          "$description": "Main app background, primary surface color"
+        },
+        "primary-hover": {
+          "$type": "color",
+          "$value": "{color.neutral.900}",
+          "$description": "Main app background, primary surface color"
+        },
+        "primary-pressed": {
+          "$type": "color",
+          "$value": "{color.neutral.800}",
+          "$description": "Main app background, primary surface color"
+        },
+        "primary-inverse": {
+          "$type": "color",
+          "$value": "{color.neutral.white}",
+          "$description": "Main app background, primary surface color"
+        },
+        "primary-inverse-hover": {
+          "$type": "color",
+          "$value": "{color.neutral.100}",
+          "$description": "Main app background, primary surface color"
+        },
+        "primary-inverse-pressed": {
+          "$type": "color",
+          "$value": "{color.neutral.200}",
+          "$description": "Main app background, primary surface color"
+        },
+        "secondary": {
+          "$type": "color",
+          "$value": "{color.neutral.900}",
+          "$description": "Secondary surfaces, cards, sidebars"
+        },
+        "tertiary": {
+          "$type": "color",
+          "$value": "{color.neutral.700}"
+        },
+        "placeholder": {
+          "$type": "color",
+          "$value": "{color.neutral.600}"
+        },
+        "secondary-hover": {
+          "$type": "color",
+          "$value": "{color.neutral.900}",
+          "$description": "Secondary surfaces, cards, sidebars"
+        },
+        "tertiary-hover": {
+          "$type": "color",
+          "$value": "{color.neutral.800}"
+        },
+        "disabled": {
+          "$type": "color",
+          "$value": "{color.neutral.500}"
+        },
+        "disabled-inverse": {
+          "$type": "color",
+          "$value": "{color.neutral.400}"
+        },
+        "brand": {
+          "$type": "color",
+          "$value": "{amana.color.brand.primary}",
+          "$description": "Highlighted borders, focus states"
+        },
+        "brand-hover": {
+          "$type": "color",
+          "$value": "{amana.color.brand.secondary}",
+          "$description": "Highlighted borders, focus states"
+        },
+        "brand-pressed": {
+          "$type": "color",
+          "$value": "{amana.color.brand.alt-4}",
+          "$description": "Standard borders on inputs, cards, dividers"
+        },
+        "on-brand": {
+          "$type": "color",
+          "$value": "{amana.color.brand.alt-1}",
+          "$description": "Highlighted borders, focus states"
+        },
+        "on-brand-hover": {
+          "$type": "color",
+          "$value": "{amana.color.brand.alt-2}",
+          "$description": "Highlighted borders, focus states"
+        },
+        "on-brand-pressed": {
+          "$type": "color",
+          "$value": "{amana.color.brand.alt-3}",
+          "$description": "Standard borders on inputs, cards, dividers"
+        },
+        "on-brand-disabled": {
+          "$type": "color",
+          "$value": "{color.neutral.300}",
+          "$description": "Standard borders on inputs, cards, dividers"
+        },
+        "error-primary": {
+          "$type": "color",
+          "$value": "{amana.color.red.dark}"
+        },
+        "error-primary-hover": {
+          "$type": "color",
+          "$value": "{amana.color.red.dark}"
+        },
+        "error-secondary": {
+          "$type": "color",
+          "$value": "{amana.color.red.ultralight}"
+        },
+        "success-primary": {
+          "$type": "color",
+          "$value": "{amana.color.green.medium}"
+        },
+        "success-primary-hover": {
+          "$type": "color",
+          "$value": "{amana.color.green.dark}"
+        },
+        "success-secondary": {
+          "$type": "color",
+          "$value": "{amana.color.green.ultralight}"
+        },
+        "info-primary": {
+          "$type": "color",
+          "$value": "{amana.color.blue.dark}"
+        },
+        "info-primary-hover": {
+          "$type": "color",
+          "$value": "{amana.color.blue.dark}"
+        },
+        "info-secondary": {
+          "$type": "color",
+          "$value": "{amana.color.blue.ultralight}"
+        }
+      },
+      "icon": {
+        "primary": {
+          "$type": "color",
+          "$value": "{color.neutral.black}",
+          "$description": "Main app background, primary surface color"
+        },
+        "primary-hover": {
+          "$type": "color",
+          "$value": "{color.neutral.900}",
+          "$description": "Main app background, primary surface color"
+        },
+        "primary-pressed": {
+          "$type": "color",
+          "$value": "{color.neutral.800}",
+          "$description": "Main app background, primary surface color"
+        },
+        "primary-inverse-hover": {
+          "$type": "color",
+          "$value": "{color.neutral.100}",
+          "$description": "Main app background, primary surface color"
+        },
+        "primary-inverse-pressed": {
+          "$type": "color",
+          "$value": "{color.neutral.200}",
+          "$description": "Main app background, primary surface color"
+        },
+        "primary-inverse": {
+          "$type": "color",
+          "$value": "{color.neutral.white}",
+          "$description": "Main app background, primary surface color"
+        },
+        "secondary": {
+          "$type": "color",
+          "$value": "{color.neutral.900}",
+          "$description": "Secondary surfaces, cards, sidebars"
+        },
+        "secondary-hover": {
+          "$type": "color",
+          "$value": "{color.neutral.900}",
+          "$description": "Secondary surfaces, cards, sidebars"
+        },
+        "tertiary": {
+          "$type": "color",
+          "$value": "{color.neutral.700}"
+        },
+        "placeholder": {
+          "$type": "color",
+          "$value": "{color.neutral.600}"
+        },
+        "tertiary-hover": {
+          "$type": "color",
+          "$value": "{color.neutral.800}"
+        },
+        "disabled": {
+          "$type": "color",
+          "$value": "{color.neutral.500}"
+        },
+        "disabled-inverse": {
+          "$type": "color",
+          "$value": "{color.neutral.400}"
+        },
+        "on-disabled": {
+          "$type": "color",
+          "$value": "{color.neutral.white}",
+          "$description": "Main app background, primary surface color"
+        },
+        "on-color": {
+          "$type": "color",
+          "$value": "{color.neutral.white}",
+          "$description": "Main app background, primary surface color"
+        },
+        "brand": {
+          "$type": "color",
+          "$value": "{amana.color.brand.primary}",
+          "$description": "Main app background, primary surface color"
+        },
+        "brand-hover": {
+          "$type": "color",
+          "$value": "{amana.color.brand.secondary}",
+          "$description": "Highlighted borders, focus states"
+        },
+        "brand-pressed": {
+          "$type": "color",
+          "$value": "{amana.color.brand.secondary}",
+          "$description": "Standard borders on inputs, cards, dividers"
+        },
+        "error-primary": {
+          "$type": "color",
+          "$value": "{amana.color.red.dark}"
+        },
+        "error-primary-hover": {
+          "$type": "color",
+          "$value": "{amana.color.red.dark}"
+        },
+        "error-secondary": {
+          "$type": "color",
+          "$value": "{amana.color.red.ultralight}"
+        },
+        "success-primary": {
+          "$type": "color",
+          "$value": "{amana.color.green.medium}"
+        },
+        "success-primary-hover": {
+          "$type": "color",
+          "$value": "{amana.color.green.dark}"
+        },
+        "success-secondary": {
+          "$type": "color",
+          "$value": "{amana.color.green.ultralight}"
+        },
+        "info-primary": {
+          "$type": "color",
+          "$value": "{amana.color.blue.dark}"
+        },
+        "info-primary-hover": {
+          "$type": "color",
+          "$value": "{amana.color.blue.dark}"
+        },
+        "info-secondary": {
+          "$type": "color",
+          "$value": "{amana.color.blue.ultralight}"
+        }
+      }
+    },
+    "border": {
+      "radius": {
+        "brand": {
+          "$type": "dimension",
+          "$value": "{border.radius.0}"
+        },
+        "none": {
+          "$type": "dimension",
+          "$value": "{border.radius.0}"
+        },
+        "sm": {
+          "$type": "dimension",
+          "$value": "{border.radius.4}"
+        },
+        "md": {
+          "$type": "dimension",
+          "$value": "{border.radius.8}"
+        },
+        "lg": {
+          "$type": "dimension",
+          "$value": "{border.radius.16}"
+        },
+        "xl": {
+          "$type": "dimension",
+          "$value": "{border.radius.120}"
+        }
+      },
+      "width": {
+        "brand-icons-24": {
+          "$type": "dimension",
+          "$value": "{border.width.2}"
+        },
+        "brand-icons-16": {
+          "$type": "dimension",
+          "$value": "1.33px"
+        },
+        "sm": {
+          "$type": "dimension",
+          "$value": "{border.width.1}"
+        },
+        "md": {
+          "$type": "dimension",
+          "$value": "{border.width.2}"
+        }
+      }
+    },
+    "spacing": {
+      "zero": {
+        "$type": "dimension",
+        "$value": "{scale.0}",
+        "$description": "Spacing value for zero (tshirt)"
+      },
+      "2xs": {
+        "$type": "dimension",
+        "$value": "{scale.4}",
+        "$description": "Spacing value for xs2 (tshirt)"
+      },
+      "xs": {
+        "$type": "dimension",
+        "$value": "{scale.8}",
+        "$description": "Spacing value for xs (tshirt)"
+      },
+      "sm": {
+        "$type": "dimension",
+        "$value": "{scale.12}",
+        "$description": "Spacing value for sm (tshirt)"
+      },
+      "base": {
+        "$type": "dimension",
+        "$value": "{scale.16}",
+        "$description": "Spacing value for base (tshirt)"
+      },
+      "md": {
+        "$type": "dimension",
+        "$value": "{scale.20}",
+        "$description": "Spacing value for md (tshirt)"
+      },
+      "lg": {
+        "$type": "dimension",
+        "$value": "{scale.24}",
+        "$description": "Spacing value for lg (tshirt)"
+      },
+      "xl": {
+        "$type": "dimension",
+        "$value": "{scale.28}",
+        "$description": "Spacing value for xl (tshirt)"
+      },
+      "2xl": {
+        "$type": "dimension",
+        "$value": "{scale.32}",
+        "$description": "Spacing value for xl2 (tshirt)"
+      },
+      "3xl": {
+        "$type": "dimension",
+        "$value": "{scale.40}",
+        "$description": "Spacing value for xl3 (tshirt)"
+      },
+      "4xl": {
+        "$type": "dimension",
+        "$value": "{scale.48}",
+        "$description": "Spacing value for xl4 (tshirt)"
+      },
+      "5xl": {
+        "$type": "dimension",
+        "$value": "{scale.64}",
+        "$description": "Spacing value for xl5 (tshirt)"
+      },
+      "6xl": {
+        "$type": "dimension",
+        "$value": "{scale.72}",
+        "$description": "Spacing value for xl6 (tshirt)"
+      },
+      "7xl": {
+        "$type": "dimension",
+        "$value": "{scale.80}",
+        "$description": "Spacing value for xl6 (tshirt)"
+      },
+      "8xl": {
+        "$type": "dimension",
+        "$value": "{scale.88}",
+        "$description": "Spacing value for xl6 (tshirt)"
+      },
+      "9xl": {
+        "$type": "dimension",
+        "$value": "{scale.96}",
+        "$description": "Spacing value for xl6 (tshirt)"
+      },
+      "11xl": {
+        "$type": "dimension",
+        "$value": "{scale.104}",
+        "$description": "Spacing value for xl6 (tshirt)"
+      },
+      "12xl": {
+        "$type": "dimension",
+        "$value": "{scale.112}",
+        "$description": "Spacing value for xl6 (tshirt)"
+      },
+      "13xl": {
+        "$type": "dimension",
+        "$value": "{scale.120}",
+        "$description": "Spacing value for xl6 (tshirt)"
+      }
+    }
+  },
+  "composite": {
+    "typography": {
+      "heading": {
+        "subsection-mobile": {
+          "font-weight": {
+            "$type": "string",
+            "$value": "{amana.typography.font-weight.primary.medium}"
+          }
+        }
+      },
+      "label": {
+        "medium": {
+          "line-height_2": {
+            "$type": "dimension",
+            "$value": "20px"
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "button": {
+      "background": {
+        "brand": {
+          "$type": "color",
+          "$value": "{amana.color.brand.primary}",
+          "$description": "Highlighted borders, focus states"
+        },
+        "brand-hover": {
+          "$type": "color",
+          "$value": "{amana.color.brand.secondary}",
+          "$description": "Highlighted borders, focus states"
+        }
+      },
+      "text": {
+        "on-primary": {
+          "$type": "color",
+          "$value": "{color.neutral.white}",
+          "$description": "Main app background, primary surface color"
+        },
+        "secondary": {
+          "$type": "color",
+          "$value": "{amana.color.brand.primary}",
+          "$description": "Highlighted borders, focus states"
+        },
+        "tertiary": {
+          "$type": "color",
+          "$value": "{amana.color.brand.primary}",
+          "$description": "Highlighted borders, focus states"
+        },
+        "tertiary-hover": {
+          "$type": "color",
+          "$value": "{amana.color.brand.secondary}",
+          "$description": "Highlighted borders, focus states"
+        }
+      },
+      "icon": {
+        "on-primary": {
+          "$type": "color",
+          "$value": "{color.neutral.white}",
+          "$description": "Main app background, primary surface color"
+        },
+        "secondary": {
+          "$type": "color",
+          "$value": "{amana.color.brand.primary}",
+          "$description": "Highlighted borders, focus states"
+        },
+        "tertiary": {
+          "$type": "color",
+          "$value": "{amana.color.brand.primary}",
+          "$description": "Highlighted borders, focus states"
+        },
+        "tertiary-hover": {
+          "$type": "color",
+          "$value": "{amana.color.brand.secondary}",
+          "$description": "Highlighted borders, focus states"
+        }
+      },
+      "border": {
+        "secondary": {
+          "$type": "color",
+          "$value": "{amana.color.brand.primary}",
+          "$description": "Highlighted borders, focus states"
+        },
+        "tertiary": {
+          "$type": "color",
+          "$value": "{amana.color.brand.primary}",
+          "$description": "Highlighted borders, focus states"
+        },
+        "tertiary-hover": {
+          "$type": "color",
+          "$value": "{amana.color.brand.secondary}",
+          "$description": "Highlighted borders, focus states"
+        }
+      }
+    },
+    "link": {
+      "text": {
+        "on-dark": {
+          "$type": "color",
+          "$value": "{amana.color.brand.alt-1}",
+          "$description": "Highlighted borders, focus states"
+        },
+        "on-dark-hover": {
+          "$type": "color",
+          "$value": "{amana.color.brand.alt-2}",
+          "$description": "Highlighted borders, focus states"
+        },
+        "on-dark-pressed": {
+          "$type": "color",
+          "$value": "{amana.color.brand.alt-3}",
+          "$description": "Standard borders on inputs, cards, dividers"
+        },
+        "on-dark-disabled": {
+          "$type": "color",
+          "$value": "{amana.color.brand.alt-3}",
+          "$description": "Standard borders on inputs, cards, dividers"
+        },
+        "on-light": {
+          "$type": "color",
+          "$value": "{amana.color.brand.secondary}",
+          "$description": "Highlighted borders, focus states"
+        },
+        "on-light-hover": {
+          "$type": "color",
+          "$value": "{amana.color.brand.primary}",
+          "$description": "Highlighted borders, focus states"
+        },
+        "on-light-pressed": {
+          "$type": "color",
+          "$value": "{amana.color.brand.alt-4}",
+          "$description": "Standard borders on inputs, cards, dividers"
+        },
+        "on-light-disabled": {
+          "$type": "color",
+          "$value": "{amana.color.brand.alt-4}",
+          "$description": "Standard borders on inputs, cards, dividers"
+        }
+      },
+      "icon": {
+        "on-dark": {
+          "$type": "color",
+          "$value": "{amana.color.brand.alt-1}",
+          "$description": "Highlighted borders, focus states"
+        },
+        "on-dark-hover": {
+          "$type": "color",
+          "$value": "{amana.color.brand.alt-2}",
+          "$description": "Highlighted borders, focus states"
+        },
+        "on-dark-pressed": {
+          "$type": "color",
+          "$value": "{amana.color.brand.alt-3}",
+          "$description": "Standard borders on inputs, cards, dividers"
+        },
+        "on-light": {
+          "$type": "color",
+          "$value": "{amana.color.brand.secondary}",
+          "$description": "Highlighted borders, focus states"
+        },
+        "on-light-hover": {
+          "$type": "color",
+          "$value": "{amana.color.brand.primary}",
+          "$description": "Highlighted borders, focus states"
+        },
+        "on-light-pressed": {
+          "$type": "color",
+          "$value": "{amana.color.brand.alt-4}",
+          "$description": "Standard borders on inputs, cards, dividers"
+        }
+      }
+    },
+    "checkbox": {
+      "border": {
+        "radius": {
+          "$type": "dimension",
+          "$value": "{border.radius.0}"
+        }
+      }
+    },
+    "input": {
+      "border-radius": {
+        "default": {
+          "$type": "dimension",
+          "$value": "{border.radius.0}"
+        }
+      }
+    },
+    "product_card": {
+      "color": {
+        "discount": {
+          "$type": "color",
+          "$value": "#ffffff"
+        },
+        "background": {
+          "flag-badge": {
+            "$type": "color",
+            "$value": "{color.neutral.900}"
+          }
+        }
+      }
+    },
+    "logo": {
+      "aether": {
+        "$type": "boolean",
+        "$value": false
+      },
+      "amana": {
+        "$type": "boolean",
+        "$value": true
+      },
+      "whirlpool-_default": {
+        "$type": "boolean",
+        "$value": false
+      },
+      "whirlpool-_b2b": {
+        "$type": "boolean",
+        "$value": false
+      },
+      "jennair": {
+        "$type": "boolean",
+        "$value": false
+      },
+      "maytag": {
+        "$type": "boolean",
+        "$value": false
+      },
+      "kitchenaid": {
+        "$type": "boolean",
+        "$value": false
+      }
+    },
+    "switch": {
+      "background": {
+        "default": {
+          "$type": "color",
+          "$value": "{color.neutral.400}"
+        },
+        "toogle": {
+          "$type": "color",
+          "$value": "{color.neutral.white}"
+        }
+      }
+    }
+  }
+}

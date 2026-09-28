@@ -1,0 +1,182 @@
+{
+  "Content": {
+    "Primary": {
+      "$type": "color",
+      "$value": "{Core_Colors.Neutral.White}"
+    },
+    "Secondary": {
+      "$type": "color",
+      "$value": "#ffffffb8"
+    },
+    "Placeholder": {
+      "$type": "color",
+      "$value": "#ffffffa3"
+    },
+    "Link": {
+      "$type": "color",
+      "$value": "{Core_Colors.Primary.300}"
+    },
+    "Informative": {
+      "$type": "color",
+      "$value": "{Core_Colors.Informative.200}"
+    },
+    "Success": {
+      "$type": "color",
+      "$value": "{Core_Colors.Success.200}"
+    },
+    "Warning": {
+      "$type": "color",
+      "$value": "{Core_Colors.Warning.400}"
+    },
+    "Danger": {
+      "$type": "color",
+      "$value": "{Core_Colors.Danger.200}"
+    },
+    "Promote": {
+      "$type": "color",
+      "$value": "{Core_Colors.Discovery.200}"
+    },
+    "Brand_Esfera": {
+      "$type": "color",
+      "$value": "{Core_Colors.Esfera.300}"
+    },
+    "Primary_Inverse": {
+      "$type": "color",
+      "$value": "{Core_Colors.Gray.900}"
+    },
+    "Secondary_Inverse": {
+      "$type": "color",
+      "$value": "#292929b8"
+    },
+    "Success_Inverse": {
+      "$type": "color",
+      "$value": "{Core_Colors.Success.900}"
+    },
+    "Warning_Inverse": {
+      "$type": "color",
+      "$value": "{Core_Colors.Warning.900}"
+    },
+    "Danger_Inverse": {
+      "$type": "color",
+      "$value": "{Core_Colors.Danger.600}"
+    }
+  },
+  "Layout": {
+    "Body": {
+      "$type": "color",
+      "$value": "{Core_Colors.Gray.800}"
+    },
+    "Surface": {
+      "$type": "color",
+      "$value": "{Core_Colors.Gray.900}"
+    },
+    "Spotlight": {
+      "$type": "color",
+      "$value": "{Core_Colors.Gray.700}"
+    },
+    "Overlay": {
+      "$type": "color",
+      "$value": "#14141452"
+    },
+    "Informative": {
+      "$type": "color",
+      "$value": "#3366ff52"
+    },
+    "Success": {
+      "$type": "color",
+      "$value": "#64ba6952"
+    },
+    "Warning": {
+      "$type": "color",
+      "$value": "#ffcc3329"
+    },
+    "Danger": {
+      "$type": "color",
+      "$value": "#b701cc52"
+    },
+    "Promote": {
+      "$type": "color",
+      "$value": "#e7183c52"
+    },
+    "Brand_Esfera": {
+      "$type": "color",
+      "$value": "{Core_Colors.Esfera.500}"
+    },
+    "Border": {
+      "$type": "color",
+      "$value": "#ffffff14"
+    },
+    "Spotlight_Inverse": {
+      "$type": "color",
+      "$value": "{Core_Colors.Neutral.White}"
+    },
+    "Success_Inverse": {
+      "$type": "color",
+      "$value": "#489f5529"
+    },
+    "Warning_Inverse": {
+      "$type": "color",
+      "$value": "#ffcc3352"
+    },
+    "Danger_Inverse": {
+      "$type": "color",
+      "$value": "#8b3ce529"
+    }
+  },
+  "Interactive": {
+    "Primary": {
+      "$type": "color",
+      "$value": "{Core_Colors.Primary.500}"
+    },
+    "Primary_Hover": {
+      "$type": "color",
+      "$value": "{Core_Colors.Primary.600}"
+    },
+    "Primary_Pressed": {
+      "$type": "color",
+      "$value": "{Core_Colors.Primary.700}"
+    },
+    "Secondary": {
+      "$type": "color",
+      "$value": "#f5f5f529"
+    },
+    "Secondary_Hover": {
+      "$type": "color",
+      "$value": "#525252b8"
+    },
+    "Secondary_Pressed": {
+      "$type": "color",
+      "$value": "#a3a3a329"
+    },
+    "Destructive": {
+      "$type": "color",
+      "$value": "{Core_Colors.Danger.500}"
+    },
+    "Destructive_Hover": {
+      "$type": "color",
+      "$value": "{Core_Colors.Danger.600}"
+    },
+    "Destructive_Pressed": {
+      "$type": "color",
+      "$value": "{Core_Colors.Danger.700}"
+    },
+    "Secondary_Hover_Inverse": {
+      "$type": "color",
+      "$value": "#52525229"
+    },
+    "Secondary_Pressed_Inverse": {
+      "$type": "color",
+      "$value": "#a3a3a37a"
+    }
+  },
+  "Highlight": {
+    "Focus": {
+      "$type": "color",
+      "$value": "{Core_Colors.Primary.500}"
+    },
+    "Focus_Alternative": {
+      "$type": "color",
+      "$value": "{Core_Colors.Primary.100}"
+    }
+  }
+}

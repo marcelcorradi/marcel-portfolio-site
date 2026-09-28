@@ -1,0 +1,48 @@
+{
+  "name": "Design Tokens",
+  "collections": {
+    "Primitives": {
+      "modes": {
+        "Value": [
+          "Primitives.Value.tokens.json"
+        ]
+      }
+    },
+    "Theme": {
+      "modes": {
+        "KitchenAid": [
+          "Theme.KitchenAid.tokens.json"
+        ],
+        "Maytag": [
+          "Theme.Maytag.tokens.json"
+        ],
+        "Whirlpool": [
+          "Theme.Whirlpool.tokens.json"
+        ],
+        "JennAir": [
+          "Theme.JennAir.tokens.json"
+        ]
+      }
+    }
+  },
+  "styles": {
+    "Styles": [
+      "Styles.KitchenAid.tokens.json",
+      "Styles.Maytag.tokens.json",
+      "Styles.Whirlpool.tokens.json",
+      "Styles.JennAir.tokens.json"
+    ],
+    "text": [
+      "text.styles.tokens.json"
+    ],
+    "effect": [
+      "effect.styles.tokens.json"
+    ],
+    "color": [
+      "color.styles.tokens.json"
+    ],
+    "grid": [
+      "grid.styles.tokens.json"
+    ]
+  }
+}

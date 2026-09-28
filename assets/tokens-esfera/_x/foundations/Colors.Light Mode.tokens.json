@@ -1,0 +1,182 @@
+{
+  "Content": {
+    "Primary": {
+      "$type": "color",
+      "$value": "{Core_Colors.Gray.900}"
+    },
+    "Secondary": {
+      "$type": "color",
+      "$value": "#292929b8"
+    },
+    "Placeholder": {
+      "$type": "color",
+      "$value": "#292929a3"
+    },
+    "Link": {
+      "$type": "color",
+      "$value": "{Core_Colors.Primary.500}"
+    },
+    "Informative": {
+      "$type": "color",
+      "$value": "{Core_Colors.Informative.700}"
+    },
+    "Success": {
+      "$type": "color",
+      "$value": "{Core_Colors.Success.900}"
+    },
+    "Warning": {
+      "$type": "color",
+      "$value": "{Core_Colors.Warning.900}"
+    },
+    "Danger": {
+      "$type": "color",
+      "$value": "{Core_Colors.Danger.600}"
+    },
+    "Promote": {
+      "$type": "color",
+      "$value": "{Core_Colors.Discovery.600}"
+    },
+    "Brand_Esfera": {
+      "$type": "color",
+      "$value": "{Core_Colors.Esfera.600}"
+    },
+    "Primary_Inverse": {
+      "$type": "color",
+      "$value": "{Core_Colors.Neutral.White}"
+    },
+    "Secondary_Inverse": {
+      "$type": "color",
+      "$value": "#ffffffb8"
+    },
+    "Success_Inverse": {
+      "$type": "color",
+      "$value": "{Core_Colors.Success.200}"
+    },
+    "Warning_Inverse": {
+      "$type": "color",
+      "$value": "{Core_Colors.Warning.400}"
+    },
+    "Danger_Inverse": {
+      "$type": "color",
+      "$value": "{Core_Colors.Danger.200}"
+    }
+  },
+  "Layout": {
+    "Body": {
+      "$type": "color",
+      "$value": "{Core_Colors.Neutral.White}"
+    },
+    "Surface": {
+      "$type": "color",
+      "$value": "#e5e5e5a3"
+    },
+    "Spotlight": {
+      "$type": "color",
+      "$value": "{Core_Colors.Neutral.White}"
+    },
+    "Overlay": {
+      "$type": "color",
+      "$value": "#14141452"
+    },
+    "Informative": {
+      "$type": "color",
+      "$value": "#3366ff29"
+    },
+    "Success": {
+      "$type": "color",
+      "$value": "#489f5529"
+    },
+    "Warning": {
+      "$type": "color",
+      "$value": "#ffcc3352"
+    },
+    "Danger": {
+      "$type": "color",
+      "$value": "#8b3ce529"
+    },
+    "Promote": {
+      "$type": "color",
+      "$value": "#e7183c29"
+    },
+    "Brand_Esfera": {
+      "$type": "color",
+      "$value": "{Core_Colors.Esfera.500}"
+    },
+    "Border": {
+      "$type": "color",
+      "$value": "#00000014"
+    },
+    "Spotlight_Inverse": {
+      "$type": "color",
+      "$value": "{Core_Colors.Gray.900}"
+    },
+    "Success_Inverse": {
+      "$type": "color",
+      "$value": "#64ba6952"
+    },
+    "Warning_Inverse": {
+      "$type": "color",
+      "$value": "#ffcc3329"
+    },
+    "Danger_Inverse": {
+      "$type": "color",
+      "$value": "#b701cc52"
+    }
+  },
+  "Interactive": {
+    "Primary": {
+      "$type": "color",
+      "$value": "{Core_Colors.Primary.500}"
+    },
+    "Primary_Hover": {
+      "$type": "color",
+      "$value": "{Core_Colors.Primary.600}"
+    },
+    "Primary_Pressed": {
+      "$type": "color",
+      "$value": "{Core_Colors.Primary.700}"
+    },
+    "Secondary": {
+      "$type": "color",
+      "$value": "#29292929"
+    },
+    "Secondary_Hover": {
+      "$type": "color",
+      "$value": "#52525229"
+    },
+    "Secondary_Pressed": {
+      "$type": "color",
+      "$value": "#a3a3a37a"
+    },
+    "Destructive": {
+      "$type": "color",
+      "$value": "{Core_Colors.Danger.500}"
+    },
+    "Destructive_Hover": {
+      "$type": "color",
+      "$value": "{Core_Colors.Danger.600}"
+    },
+    "Destructive_Pressed": {
+      "$type": "color",
+      "$value": "{Core_Colors.Danger.700}"
+    },
+    "Secondary_Hover_Inverse": {
+      "$type": "color",
+      "$value": "#525252b8"
+    },
+    "Secondary_Pressed_Inverse": {
+      "$type": "color",
+      "$value": "#a3a3a329"
+    }
+  },
+  "Highlight": {
+    "Focus": {
+      "$type": "color",
+      "$value": "{Core_Colors.Primary.500}"
+    },
+    "Focus_Alternative": {
+      "$type": "color",
+      "$value": "{Core_Colors.Primary.100}"
+    }
+  }
+}

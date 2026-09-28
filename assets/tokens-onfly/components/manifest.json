@@ -1,0 +1,13 @@
+{
+  "name": "Design Tokens",
+  "collections": {
+    "Components": {
+      "modes": {
+        "Value": [
+          "Components.Value.tokens.json"
+        ]
+      }
+    }
+  },
+  "styles": {}
+}

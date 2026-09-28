@@ -1,0 +1,28 @@
+PROJECT TITLE
+Santander/Esfera: the design system I had to sell first
+(54 caracteres)
+
+YOUR ROLE
+Product Designer, Design System (via Rethink)
+
+PROJECT DESCRIPTION
+Esfera is Santander's loyalty marketplace. There was no design system and nobody had asked for one, so I spent four months making the internal case before any construction. It worked: a team was staffed around it, including a developer allocated to us.
+
+We did not build it in the abstract and wait for adoption. We took pilot journeys, onboarding and checkout, redesigned them at desktop and mobile, and got stakeholder approval. Only then did we extract tokens and components from what had been approved.
+
+224 tokens, 59 components and 443 variants, in Figma and in code.
+
+(564 caracteres)
+
+SKILLS (5 max)
+Design Systems
+Design Token
+Figma
+UX & UI Design
+Product Design
+
+COVER IMAGE
+esfera-design-system-cover.png
+
+LINK
+https://marcelcorradi.com/cases/esfera-design-system

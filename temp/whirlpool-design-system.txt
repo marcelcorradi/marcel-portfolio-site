@@ -1,0 +1,28 @@
+PROJECT TITLE
+Whirlpool: seven brands, one token system
+(40 caracteres)
+
+YOUR ROLE
+Product Designer, Design Systems (via More)
+
+PROJECT DESCRIPTION
+Whirlpool's Figma libraries were already live and maintained across seven brands. Nobody could stop and rebuild, so the job was to build a global foundation underneath them without interrupting anyone.
+
+I created the GDS Foundations system from scratch: token architecture, documentation, rules and the web library. It came to 653 tokens, and the shape is what matters. All seven brands share the same 379 tokens, same names and different values, so a brand is a configuration rather than a fork.
+
+It went live in my second month and kept evolving after I left.
+
+(556 caracteres)
+
+SKILLS (5 max)
+Design Systems
+Design Token
+Figma
+UX & UI Design
+Brand Identity & Guidelines
+
+COVER IMAGE
+whirlpool-design-system-cover.png
+
+LINK
+https://marcelcorradi.com/cases/whirlpool-design-system

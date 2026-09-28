@@ -1,0 +1,1528 @@
+{
+  "Components": {
+    "Appliance_Card": {
+      "Colors": {
+        "background-color": {
+          "$type": "color",
+          "$value": "{Color.General.black}"
+        },
+        "title": {
+          "$type": "color",
+          "$value": "{Color.General.white}"
+        },
+        "appliance-status": {
+          "$type": "color",
+          "$value": "{Color.General.white}"
+        },
+        "stroke": {
+          "$type": "color",
+          "$value": "#31302e00"
+        },
+        "badge-content": {
+          "$type": "color",
+          "$value": "#ff2d5b"
+        },
+        "badge-background": {
+          "$type": "color",
+          "$value": "{Color.General.grey-800}"
+        },
+        "loading-color": {
+          "$type": "color",
+          "$value": "{Color.General.grey-800}"
+        }
+      },
+      "Border": {
+        "border-radius": {
+          "$type": "dimension",
+          "$value": "{Semantics.Spacing.spacing-none}"
+        },
+        "stroke": {
+          "$type": "dimension",
+          "$value": "{Font.letter-spacing.none}"
+        }
+      },
+      "Text_Style": {
+        "Machine": {
+          "$type": "string",
+          "$value": "String value"
+        }
+      },
+      "Shadows": {
+        "Machine": {
+          "$type": "string",
+          "$value": "String value"
+        }
+      }
+    },
+    "Appliance_Option": {
+      "border": {
+        "radius": {
+          "$type": "dimension",
+          "$value": "{Semantics.Spacing.radius-none}"
+        }
+      },
+      "color": {
+        "stroke": {
+          "$type": "color",
+          "$value": "{Color.General.grey-800}"
+        },
+        "icon": {
+          "$type": "color",
+          "$value": "{Color.General.white}"
+        },
+        "text-value": {
+          "$type": "color",
+          "$value": "{Color.General.grey-50}"
+        },
+        "text-label": {
+          "$type": "color",
+          "$value": "{Color.General.grey-200}"
+        },
+        "background": {
+          "$type": "color",
+          "$value": "{Color.General.grey-800}"
+        }
+      },
+      "text": {
+        "value": {
+          "font-weight": {
+            "$type": "string",
+            "$value": "{Font.weight.jennair.medium}"
+          },
+          "font-size": {
+            "$type": "dimension",
+            "$value": "{Font.size.xl}"
+          }
+        },
+        "label": {
+          "font-weight": {
+            "$type": "string",
+            "$value": "{Font.weight.jennair.semibold}"
+          },
+          "font-size": {
+            "$type": "dimension",
+            "$value": "{Font.size.sm}"
+          }
+        }
+      }
+    },
+    "Cycle_Status_Card": {
+      "border": {
+        "radius": {
+          "$type": "dimension",
+          "$value": "{Semantics.Spacing.radius-none}"
+        }
+      },
+      "color": {
+        "stroke": {
+          "$type": "color",
+          "$value": "{Color.General.grey-400}"
+        },
+        "icon": {
+          "$type": "color",
+          "$value": "{Semantics.Color.Brand_matches.primary}"
+        },
+        "label-text": {
+          "$type": "color",
+          "$value": "{Color.General.grey-50}"
+        },
+        "title-text": {
+          "$type": "color",
+          "$value": "{Color.General.grey-50}"
+        },
+        "progress-bar-filled": {
+          "$type": "color",
+          "$value": "{Color.General.grey-200}"
+        },
+        "progress-bar-background": {
+          "$type": "color",
+          "$value": "{Color.General.grey-200}"
+        }
+      },
+      "text": {
+        "label": {
+          "font-weight": {
+            "$type": "string",
+            "$value": "{Font.weight.jennair.regular}"
+          },
+          "font-size": {
+            "$type": "dimension",
+            "$value": "{Font.size.sm}"
+          }
+        },
+        "title": {
+          "font-weight": {
+            "$type": "string",
+            "$value": "{Font.weight.jennair.regular}"
+          },
+          "font-size": {
+            "$type": "dimension",
+            "$value": "{Font.size.sm}"
+          }
+        },
+        "mode": {
+          "font-weight": {
+            "$type": "string",
+            "$value": "{Font.weight.jennair.semibold}"
+          },
+          "font-size": {
+            "$type": "dimension",
+            "$value": "{Font.size.sm}"
+          }
+        }
+      }
+    },
+    "Card_Button": {
+      "border": {
+        "color": {
+          "$type": "color",
+          "$value": "{Color.General.grey-800}"
+        },
+        "radius": {
+          "$type": "dimension",
+          "$value": "{Semantics.Spacing.radius-none}"
+        }
+      },
+      "content": {
+        "icon-default": {
+          "$type": "color",
+          "$value": "{Color.General.white}"
+        },
+        "icon-disabled": {
+          "$type": "color",
+          "$value": "{Color.General.grey-400}"
+        },
+        "label-default": {
+          "$type": "color",
+          "$value": "{Color.General.grey-50}"
+        },
+        "label-disabled": {
+          "$type": "color",
+          "$value": "{Color.General.grey-400}"
+        },
+        "font-family": {
+          "$type": "string",
+          "$value": "{Semantics.Typography.font-family.primary}"
+        },
+        "font-weight": {
+          "$type": "string",
+          "$value": "{Font.weight.jennair.bold}"
+        },
+        "font-size": {
+          "$type": "dimension",
+          "$value": "{Font.size.sm}"
+        },
+        "letter-spacing": {
+          "$type": "dimension",
+          "$value": "{Font.letter-spacing.none}"
+        }
+      },
+      "background": {
+        "default": {
+          "$type": "color",
+          "$value": "{Color.General.grey-800}"
+        },
+        "disabled": {
+          "$type": "color",
+          "$value": "{Color.General.grey-800}"
+        },
+        "pressed": {
+          "$type": "color",
+          "$value": "{Color.General.grey-700}"
+        }
+      }
+    },
+    "Bottom_sheet": {
+      "Color": {
+        "swiper-color": {
+          "$type": "color",
+          "$value": "{Color.General.grey-200}"
+        },
+        "background-cnc": {
+          "$type": "color",
+          "$value": "{Color.General.grey-800}"
+        },
+        "text-cnc": {
+          "$type": "color",
+          "$value": "{Color.General.white}"
+        },
+        "cook-time-main-number": {
+          "$type": "color",
+          "$value": "{Color.General.grey-50}"
+        },
+        "cook-time-secondary-number": {
+          "$type": "color",
+          "$value": "{Color.General.grey-400}"
+        },
+        "icon-colors": {
+          "$type": "color",
+          "$value": "{Color.JennAir.brand-primary}"
+        },
+        "background-container-swapable": {
+          "$type": "color",
+          "$value": "{Color.General.grey-700}"
+        },
+        "text-container-swapable": {
+          "$type": "color",
+          "$value": "{Color.General.grey-200}"
+        },
+        "border-container-swapable": {
+          "$type": "color",
+          "$value": "{Color.General.grey-400}"
+        }
+      },
+      "Heading": {
+        "font-family": {
+          "$type": "string",
+          "$value": "{Semantics.Typography.font-family.primary}"
+        },
+        "font-weight": {
+          "$type": "string",
+          "$value": "{Semantics.Typography.font-weight.Primary_font.semibold}"
+        },
+        "font-size": {
+          "$type": "dimension",
+          "$value": "{Font.size.lg}"
+        },
+        "letter-spacing": {
+          "$type": "dimension",
+          "$value": "{Font.letter-spacing.none}"
+        }
+      },
+      "Content": {
+        "font-family": {
+          "$type": "string",
+          "$value": "{Semantics.Typography.font-family.primary}"
+        },
+        "font-weight": {
+          "$type": "string",
+          "$value": "{Semantics.Typography.font-weight.Primary_font.medium}"
+        },
+        "font-size": {
+          "$type": "dimension",
+          "$value": "{Font.size.sm}"
+        },
+        "letter-spacing": {
+          "$type": "dimension",
+          "$value": "{Font.letter-spacing.none}"
+        }
+      },
+      "Corners": {
+        "corner-radius": {
+          "$type": "dimension",
+          "$value": "{Semantics.Spacing.radius-none}"
+        }
+      }
+    },
+    "Button": {
+      "Neutral": {
+        "background-default": {
+          "$type": "color",
+          "$value": "{Color.General.grey-800}"
+        },
+        "background-hovered": {
+          "$type": "color",
+          "$value": "{Color.General.grey-700}"
+        },
+        "background-disabled": {
+          "$type": "color",
+          "$value": "{Color.General.grey-800}"
+        },
+        "icon-default": {
+          "$type": "color",
+          "$value": "{Color.General.grey-50}"
+        },
+        "icon-hovered": {
+          "$type": "color",
+          "$value": "{Color.General.grey-100}"
+        },
+        "icon-disabled": {
+          "$type": "color",
+          "$value": "{Color.General.grey-400}"
+        },
+        "label-default": {
+          "$type": "color",
+          "$value": "{Color.General.grey-50}"
+        },
+        "label-hovered": {
+          "$type": "color",
+          "$value": "{Color.General.grey-100}"
+        },
+        "label-disabled": {
+          "$type": "color",
+          "$value": "{Color.General.grey-400}"
+        }
+      },
+      "Fill": {
+        "primary": {
+          "$type": "color",
+          "$value": "{Semantics.Color.Brand_matches.primary}"
+        },
+        "highlight": {
+          "$type": "color",
+          "$value": "{Semantics.Color.Brand_matches.secondary}"
+        },
+        "disabled": {
+          "$type": "color",
+          "$value": "{Color.General.grey-200}"
+        },
+        "sso-primary": {
+          "$type": "color",
+          "$value": "{Color.General.black}"
+        }
+      },
+      "Stroke": {
+        "primary": {
+          "$type": "color",
+          "$value": "{Color.General.white}"
+        },
+        "highlight": {
+          "$type": "color",
+          "$value": "{Semantics.Color.Brand_matches.secondary}"
+        },
+        "disabled": {
+          "$type": "color",
+          "$value": "{Color.General.grey-400}"
+        },
+        "sso-primary": {
+          "$type": "color",
+          "$value": "{Color.General.white}"
+        }
+      },
+      "Label": {
+        "primary": {
+          "$type": "color",
+          "$value": "{Color.General.black}"
+        },
+        "secondary": {
+          "$type": "color",
+          "$value": "{Color.General.white}"
+        },
+        "highlight-primary": {
+          "$type": "color",
+          "$value": "{Color.General.black}"
+        },
+        "highlight-secondary": {
+          "$type": "color",
+          "$value": "{Color.General.white}"
+        },
+        "disabled-primary": {
+          "$type": "color",
+          "$value": "{Color.General.black}"
+        },
+        "disabled-secondary": {
+          "$type": "color",
+          "$value": "{Color.General.grey-400}"
+        },
+        "sso-primary": {
+          "$type": "color",
+          "$value": "{Color.General.white}"
+        },
+        "font-family": {
+          "$type": "string",
+          "$value": "{Semantics.Typography.font-family.primary}"
+        },
+        "font-weight": {
+          "$type": "string",
+          "$value": "{Font.weight.jennair.bold}"
+        },
+        "font-size": {
+          "$type": "dimension",
+          "$value": "{Font.size.sm}"
+        },
+        "letter-spacing": {
+          "$type": "dimension",
+          "$value": "{Font.letter-spacing.none}"
+        }
+      },
+      "Icon": {
+        "primary": {
+          "$type": "color",
+          "$value": "{Color.General.black}"
+        },
+        "secondary": {
+          "$type": "color",
+          "$value": "{Color.General.white}"
+        },
+        "highlight": {
+          "$type": "color",
+          "$value": "{Color.General.white}"
+        },
+        "disabled-primary": {
+          "$type": "color",
+          "$value": "{Color.General.black}"
+        },
+        "disabled-secondary": {
+          "$type": "color",
+          "$value": "{Color.General.grey-400}"
+        },
+        "sso-primary": {
+          "$type": "color",
+          "$value": "{Color.General.white}"
+        }
+      },
+      "Corner": {
+        "corner-radius": {
+          "$type": "dimension",
+          "$value": "{Semantics.Spacing.radius-none}"
+        },
+        "corner-radius-icon-button-square": {
+          "$type": "dimension",
+          "$value": "{Semantics.Spacing.radius-none}"
+        },
+        "corner-radius-icon-button-rounded": {
+          "$type": "dimension",
+          "$value": "{Semantics.Spacing.radius-full}"
+        }
+      }
+    },
+    "Carousel": {
+      "coner-radius": {
+        "$type": "dimension",
+        "$value": "{Semantics.Spacing.radius-none}"
+      }
+    },
+    "Checkbox": {
+      "Colors": {
+        "unselected-color": {
+          "$type": "color",
+          "$value": "{Semantics.Color.Brand_matches.primary}"
+        },
+        "selected-icon-color": {
+          "$type": "color",
+          "$value": "{Color.General.grey-800}"
+        }
+      },
+      "Content": {
+        "font-family": {
+          "$type": "string",
+          "$value": "{Semantics.Typography.font-family.primary}"
+        },
+        "font-weight": {
+          "$type": "string",
+          "$value": "{Semantics.Typography.font-weight.Primary_font.regular}"
+        },
+        "font-size": {
+          "$type": "dimension",
+          "$value": "{Font.size.md}"
+        },
+        "letter-spacing": {
+          "$type": "dimension",
+          "$value": "{Font.letter-spacing.none}"
+        }
+      }
+    },
+    "Controllers": {
+      "unselected": {
+        "$type": "color",
+        "$value": "{Color.General.white}"
+      },
+      "selected": {
+        "$type": "color",
+        "$value": "{Semantics.Color.Brand_matches.primary}"
+      }
+    },
+    "Dropdown": {
+      "content-selected": {
+        "$type": "color",
+        "$value": "{Semantics.Color.Brand_matches.primary}"
+      },
+      "selected-background": {
+        "$type": "color",
+        "$value": "{Color.General.grey-800}"
+      },
+      "icon-right-fill": {
+        "$type": "color",
+        "$value": "{Color.General.white}"
+      },
+      "list-stroke": {
+        "$type": "color",
+        "$value": "{Color.General.grey-700}"
+      },
+      "weight-selected": {
+        "$type": "string",
+        "$value": "{Semantics.Typography.font-weight.Primary_font.medium}"
+      }
+    },
+    "Header": {
+      "Status_indicator": {
+        "disabled": {
+          "$type": "color",
+          "$value": "{Color.General.grey-100}"
+        },
+        "active": {
+          "$type": "color",
+          "$value": "{Color.General.green-500}"
+        },
+        "error": {
+          "$type": "color",
+          "$value": "{Color.General.red-500}"
+        }
+      },
+      "Base": {
+        "logo-content": {
+          "$type": "dimension",
+          "$value": "{Semantics.Spacing.spacing-md}"
+        },
+        "heading-subheading": {
+          "$type": "dimension",
+          "$value": "{Semantics.Spacing.spacing-xs}"
+        }
+      },
+      "Heading": {
+        "font-family": {
+          "$type": "string",
+          "$value": "{Semantics.Typography.font-family.primary}"
+        },
+        "font-weight": {
+          "$type": "string",
+          "$value": "{Semantics.Typography.font-weight.Primary_font.bold}"
+        },
+        "font-size": {
+          "$type": "dimension",
+          "$value": "{Font.size.lg}"
+        },
+        "letter-spacing": {
+          "$type": "dimension",
+          "$value": "{Font.letter-spacing.none}"
+        }
+      },
+      "Subheading": {
+        "font-family": {
+          "$type": "string",
+          "$value": "{Semantics.Typography.font-family.primary}"
+        },
+        "font-weight": {
+          "$type": "string",
+          "$value": "{Semantics.Typography.font-weight.Primary_font.medium}"
+        },
+        "font-size": {
+          "$type": "dimension",
+          "$value": "{Font.size.md}"
+        },
+        "letter-spacing": {
+          "$type": "dimension",
+          "$value": "{Font.letter-spacing.none}"
+        }
+      }
+    },
+    "Input_field": {
+      "colors": {
+        "label-disable": {
+          "$type": "color",
+          "$value": "{Color.General.grey-100}"
+        },
+        "background-disable": {
+          "$type": "color",
+          "$value": "{Color.General.grey-300}"
+        },
+        "placeholder": {
+          "$type": "color",
+          "$value": "{Color.General.grey-100}"
+        },
+        "stroke-inactive": {
+          "$type": "color",
+          "$value": "{Color.General.grey-700}"
+        },
+        "stroke-active": {
+          "$type": "color",
+          "$value": "{Color.General.grey-700}"
+        },
+        "field-icon": {
+          "$type": "color",
+          "$value": "{Color.General.white}"
+        },
+        "field-icon-active": {
+          "$type": "color",
+          "$value": "{Color.General.white}"
+        },
+        "field-icon-disable": {
+          "$type": "color",
+          "$value": "{Color.General.grey-50}"
+        }
+      },
+      "border": {
+        "radius": {
+          "$type": "dimension",
+          "$value": "{Semantics.Spacing.spacing-none}"
+        },
+        "width": {
+          "$type": "dimension",
+          "$value": "1px"
+        }
+      }
+    },
+    "Loader": {
+      "color": {
+        "$type": "color",
+        "$value": "{Color.General.white}"
+      }
+    },
+    "Modal": {
+      "Color": {
+        "background": {
+          "$type": "color",
+          "$value": "{Color.General.grey-800}"
+        }
+      },
+      "Title": {
+        "font-family": {
+          "$type": "string",
+          "$value": "{Semantics.Typography.font-family.primary}"
+        },
+        "font-weight": {
+          "$type": "string",
+          "$value": "{Semantics.Typography.font-weight.Primary_font.semibold}"
+        },
+        "font-size": {
+          "$type": "dimension",
+          "$value": "{Font.size.lg}"
+        },
+        "letter-spacing": {
+          "$type": "dimension",
+          "$value": "{Font.letter-spacing.none}"
+        }
+      },
+      "Base": {
+        "corner-radius": {
+          "$type": "dimension",
+          "$value": "{Semantics.Spacing.radius-none}"
+        }
+      },
+      "Subtitle": {
+        "font-family": {
+          "$type": "string",
+          "$value": "{Semantics.Typography.font-family.primary}"
+        },
+        "font-weight": {
+          "$type": "string",
+          "$value": "{Semantics.Typography.font-weight.Primary_font.medium}"
+        },
+        "font-size": {
+          "$type": "dimension",
+          "$value": "{Font.size.sm}"
+        },
+        "letter-spacing": {
+          "$type": "dimension",
+          "$value": "{Font.letter-spacing.none}"
+        }
+      },
+      "Content": {
+        "font-family": {
+          "$type": "string",
+          "$value": "{Semantics.Typography.font-family.primary}"
+        },
+        "font-weight": {
+          "$type": "string",
+          "$value": "{Semantics.Typography.font-weight.Primary_font.regular}"
+        },
+        "font-size": {
+          "$type": "dimension",
+          "$value": "{Font.size.sm}"
+        },
+        "letter-spacing": {
+          "$type": "dimension",
+          "$value": "{Font.letter-spacing.none}"
+        }
+      }
+    },
+    "Segmented_Control": {
+      "Color": {
+        "text-color-default": {
+          "$type": "color",
+          "$value": "{Color.General.grey-50}"
+        },
+        "text-color-hovered": {
+          "$type": "color",
+          "$value": "{Color.General.grey-50}"
+        },
+        "text-color-active": {
+          "$type": "color",
+          "$value": "{Color.General.black}"
+        },
+        "border-color": {
+          "$type": "color",
+          "$value": "{Color.General.grey-400}"
+        }
+      }
+    },
+    "Mode_Button": {
+      "Border": {
+        "border-radius": {
+          "$type": "dimension",
+          "$value": "{Semantics.Spacing.radius-none}"
+        }
+      },
+      "Color": {
+        "background-default": {
+          "$type": "color",
+          "$value": "{Color.General.grey-800}"
+        },
+        "background-hovered": {
+          "$type": "color",
+          "$value": "{Color.General.grey-700}"
+        },
+        "background-disabled": {
+          "$type": "color",
+          "$value": "{Color.General.grey-800}"
+        },
+        "icon-default": {
+          "$type": "color",
+          "$value": "{Color.General.grey-50}"
+        },
+        "icon-hovered": {
+          "$type": "color",
+          "$value": "{Color.General.grey-100}"
+        },
+        "icon-disabled": {
+          "$type": "color",
+          "$value": "{Color.General.grey-400}"
+        },
+        "label-default": {
+          "$type": "color",
+          "$value": "{Color.General.grey-50}"
+        },
+        "label-hovered": {
+          "$type": "color",
+          "$value": "{Color.General.grey-100}"
+        },
+        "label-disabled": {
+          "$type": "color",
+          "$value": "{Color.General.grey-400}"
+        },
+        "background-default_2": {
+          "$type": "color",
+          "$value": "{Color.General.grey-800}"
+        },
+        "background-hovered_2": {
+          "$type": "color",
+          "$value": "{Color.General.grey-700}"
+        },
+        "background-disabled_2": {
+          "$type": "color",
+          "$value": "{Color.General.grey-800}"
+        },
+        "icon-default_2": {
+          "$type": "color",
+          "$value": "{Color.General.grey-50}"
+        },
+        "icon-hovered_2": {
+          "$type": "color",
+          "$value": "{Color.General.grey-100}"
+        },
+        "icon-disabled_2": {
+          "$type": "color",
+          "$value": "{Color.General.grey-400}"
+        },
+        "label-default_2": {
+          "$type": "color",
+          "$value": "{Color.General.grey-50}"
+        },
+        "label-hovered_2": {
+          "$type": "color",
+          "$value": "{Color.General.grey-100}"
+        },
+        "label-disabled_2": {
+          "$type": "color",
+          "$value": "{Color.General.grey-400}"
+        }
+      },
+      "Text": {
+        "font-family": {
+          "$type": "string",
+          "$value": "{Semantics.Typography.font-family.primary}"
+        },
+        "font-weight": {
+          "$type": "string",
+          "$value": "{Font.weight.jennair.bold}"
+        },
+        "font-size": {
+          "$type": "dimension",
+          "$value": "{Font.size.md}"
+        },
+        "letter-spacing": {
+          "$type": "dimension",
+          "$value": "{Font.letter-spacing.none}"
+        }
+      }
+    },
+    "Banners": {
+      "No_internet": {
+        "background": {
+          "$type": "color",
+          "$value": "{Color.General.grey-800}"
+        },
+        "text-color": {
+          "$type": "color",
+          "$value": "{Color.General.white}"
+        }
+      }
+    },
+    "List_Item": {
+      "border": {
+        "radius": {
+          "$type": "dimension",
+          "$value": "{Semantics.Spacing.radius-none}"
+        }
+      },
+      "colors": {
+        "stroke": {
+          "$type": "color",
+          "$value": "{Color.General.grey-800}"
+        },
+        "icon-right": {
+          "$type": "color",
+          "$value": "{Semantics.Color.Brand_matches.primary}"
+        },
+        "background-color": {
+          "$type": "color",
+          "$value": "{Color.General.grey-800}"
+        }
+      },
+      "stroke": {
+        "weight": {
+          "$type": "dimension",
+          "$value": "1"
+        }
+      },
+      "texts": {
+        "title": {
+          "font-weight": {
+            "$type": "string",
+            "$value": "{Font.weight.jennair.medium}"
+          },
+          "font-size": {
+            "$type": "dimension",
+            "$value": "{Font.size.md}"
+          }
+        },
+        "subtitle": {
+          "font-weight": {
+            "$type": "string",
+            "$value": "{Font.weight.jennair.regular}"
+          },
+          "font-size": {
+            "$type": "dimension",
+            "$value": "{Font.size.sm}"
+          }
+        }
+      },
+      "size": {
+        "min-height": {
+          "$type": "dimension",
+          "$value": "70px"
+        }
+      }
+    },
+    "Navbar": {
+      "Colors": {
+        "highlight-color": {
+          "$type": "color",
+          "$value": "{Semantics.Color.Brand_matches.primary}"
+        },
+        "disabled-font-color": {
+          "$type": "color",
+          "$value": "{Color.General.white}"
+        },
+        "stroke-color": {
+          "$type": "color",
+          "$value": "{Color.General.grey-800}"
+        }
+      },
+      "Text": {
+        "font-family": {
+          "$type": "string",
+          "$value": "{Semantics.Typography.font-family.primary}"
+        },
+        "font-weight": {
+          "$type": "string",
+          "$value": "{Semantics.Typography.font-weight.Primary_font.bold}"
+        },
+        "disabled-font-weight": {
+          "$type": "string",
+          "$value": "{Semantics.Typography.font-weight.Primary_font.regular}"
+        },
+        "font-size": {
+          "$type": "dimension",
+          "$value": "{Font.size.xs}"
+        },
+        "letter-spacing": {
+          "$type": "dimension",
+          "$value": "{Font.letter-spacing.none}"
+        },
+        "center-option": {
+          "$type": "string",
+          "$value": "Culinary Center"
+        }
+      }
+    },
+    "Neutral_Chips": {
+      "corner-radius": {
+        "$type": "dimension",
+        "$value": "{Semantics.Spacing.radius-none}"
+      },
+      "Colors": {
+        "background-enabled": {
+          "$type": "color",
+          "$value": "{Color.General.grey-700}"
+        },
+        "background-active": {
+          "$type": "color",
+          "$value": "{Color.General.white}"
+        },
+        "background-disabled": {
+          "$type": "color",
+          "$value": "{Color.General.grey-600}"
+        },
+        "text-enabled": {
+          "$type": "color",
+          "$value": "{Color.General.white}"
+        },
+        "text-active": {
+          "$type": "color",
+          "$value": "{Color.General.black}"
+        },
+        "text-disabled": {
+          "$type": "color",
+          "$value": "{Color.General.grey-300}"
+        }
+      }
+    },
+    "Notification": {
+      "Effect": {
+        "shadow": {
+          "$type": "boolean",
+          "$value": false
+        }
+      },
+      "Sucess": {
+        "background": {
+          "$type": "color",
+          "$value": "{Color.General.grey-800}"
+        },
+        "stroke": {
+          "$type": "color",
+          "$value": "#00000000"
+        },
+        "icon-left": {
+          "$type": "color",
+          "$value": "{Color.General.white}"
+        },
+        "text-color": {
+          "$type": "color",
+          "$value": "{Color.General.white}"
+        }
+      },
+      "Warning": {
+        "background": {
+          "$type": "color",
+          "$value": "{Color.General.grey-800}"
+        },
+        "stroke": {
+          "$type": "color",
+          "$value": "#00000000"
+        },
+        "icon-text-left": {
+          "$type": "color",
+          "$value": "{Color.General.white}"
+        }
+      },
+      "Information": {
+        "background": {
+          "$type": "color",
+          "$value": "{Color.General.grey-800}"
+        },
+        "iconLeft-text": {
+          "$type": "color",
+          "$value": "{Color.General.white}"
+        },
+        "stroke": {
+          "$type": "color",
+          "$value": "#00000000"
+        },
+        "icon-right-color": {
+          "$type": "color",
+          "$value": "{Color.General.white}"
+        }
+      },
+      "Loading": {
+        "background": {
+          "$type": "color",
+          "$value": "{Color.General.grey-800}"
+        },
+        "iconLeft-text": {
+          "$type": "color",
+          "$value": "{Color.General.white}"
+        },
+        "stroke": {
+          "$type": "color",
+          "$value": "#00000000"
+        },
+        "icon-right-color": {
+          "$type": "color",
+          "$value": "{Color.General.white}"
+        }
+      }
+    },
+    "Options_modal": {
+      "unselected-icon": {
+        "$type": "color",
+        "$value": "{Semantics.Color.Brand_matches.primary}"
+      },
+      "unselected-text": {
+        "$type": "color",
+        "$value": "{Color.General.white}"
+      }
+    },
+    "Progress_Bar": {
+      "color": {
+        "indicator-disabled": {
+          "$type": "color",
+          "$value": "{Color.General.grey-300}"
+        },
+        "background": {
+          "$type": "color",
+          "$value": "{Color.General.grey-600}"
+        }
+      }
+    },
+    "Radio_Button": {
+      "radio-selected": {
+        "$type": "color",
+        "$value": "{Semantics.Color.Brand_matches.primary}"
+      },
+      "text-selected": {
+        "$type": "color",
+        "$value": "{Semantics.Color.Brand_matches.primary}"
+      }
+    },
+    "Text_box": {
+      "Heading": {
+        "font-family": {
+          "$type": "string",
+          "$value": "{Semantics.Typography.font-family.primary}"
+        },
+        "font-weight": {
+          "$type": "string",
+          "$value": "{Semantics.Typography.font-weight.Primary_font.semibold}"
+        },
+        "font-size": {
+          "$type": "dimension",
+          "$value": "{Font.size.lg}"
+        },
+        "letter-spacing": {
+          "$type": "dimension",
+          "$value": "{Font.letter-spacing.none}"
+        }
+      },
+      "Subheading": {
+        "font-family": {
+          "$type": "string",
+          "$value": "{Semantics.Typography.font-family.primary}"
+        },
+        "font-weight": {
+          "$type": "string",
+          "$value": "{Semantics.Typography.font-weight.Primary_font.medium}"
+        },
+        "font-size": {
+          "$type": "dimension",
+          "$value": "{Font.size.md}"
+        },
+        "letter-spacing": {
+          "$type": "dimension",
+          "$value": "{Font.letter-spacing.none}"
+        }
+      },
+      "Content": {
+        "font-family": {
+          "$type": "string",
+          "$value": "{Semantics.Typography.font-family.primary}"
+        },
+        "font-weight": {
+          "$type": "string",
+          "$value": "{Semantics.Typography.font-weight.Primary_font.regular}"
+        },
+        "font-size": {
+          "$type": "dimension",
+          "$value": "{Font.size.sm}"
+        },
+        "letter-spacing": {
+          "$type": "dimension",
+          "$value": "{Font.letter-spacing.none}"
+        }
+      },
+      "Hyperlink": {
+        "font-family": {
+          "$type": "string",
+          "$value": "{Semantics.Typography.font-family.primary}"
+        },
+        "font-weight": {
+          "$type": "string",
+          "$value": "{Semantics.Typography.font-weight.Primary_font.semibold}"
+        },
+        "font-size": {
+          "$type": "dimension",
+          "$value": "{Font.size.xs}"
+        },
+        "letter-spacing": {
+          "$type": "dimension",
+          "$value": "{Font.letter-spacing.none}"
+        }
+      }
+    },
+    "Tracking_Status": {
+      "spacing": {
+        "status-item-vertical-padding": {
+          "$type": "dimension",
+          "$value": "8px"
+        }
+      }
+    },
+    "Wheel_Picker": {
+      "size": {
+        "marker": {
+          "$type": "dimension",
+          "$value": "34px"
+        }
+      },
+      "color": {
+        "text-default": {
+          "$type": "color",
+          "$value": "{Color.General.white}"
+        },
+        "text-inactive": {
+          "$type": "color",
+          "$value": "{Color.General.grey-600}"
+        },
+        "mark": {
+          "$type": "color",
+          "$value": "{Color.General.grey-600}"
+        }
+      }
+    }
+  },
+  "Semantics": {
+    "Color": {
+      "Background": {
+        "interactive": {
+          "disabled": {
+            "$type": "color",
+            "$value": "{Color.General.grey-200}"
+          }
+        }
+      },
+      "Text": {
+        "success": {
+          "$type": "color",
+          "$value": "{Color.General.green-500}"
+        },
+        "error": {
+          "$type": "color",
+          "$value": "{Color.General.red-500}"
+        },
+        "primary": {
+          "$type": "color",
+          "$value": "{Color.General.white}",
+          "$description": "Main app background, primary surface color"
+        },
+        "primary-inverse": {
+          "$type": "color",
+          "$value": "{Color.General.black}",
+          "$description": "Main app background, primary surface color"
+        },
+        "secondary": {
+          "$type": "color",
+          "$value": "{Color.General.grey-50}",
+          "$description": "Secondary surfaces, cards, sidebars"
+        },
+        "tertiary": {
+          "$type": "color",
+          "$value": "{Color.General.grey-100}"
+        },
+        "disabled": {
+          "$type": "color",
+          "$value": "{Color.General.grey-400}"
+        },
+        "on-disabled": {
+          "$type": "color",
+          "$value": "{Color.General.black}"
+        },
+        "brand": {
+          "$type": "color",
+          "$value": "{Color.JennAir.brand-primary}",
+          "$description": "Main app background, primary surface color"
+        }
+      },
+      "Brand_matches": {
+        "primary": {
+          "$type": "color",
+          "$value": "{Color.JennAir.brand-primary}"
+        },
+        "secondary": {
+          "$type": "color",
+          "$value": "{Color.JennAir.brand-secondary}"
+        },
+        "support-1": {
+          "$type": "color",
+          "$value": "{Color.JennAir.brand-brass-100}"
+        },
+        "support-2": {
+          "$type": "color",
+          "$value": "{Color.JennAir.brand-brass-200}"
+        },
+        "support-3": {
+          "$type": "color",
+          "$value": "{Color.JennAir.brand-brass-400}"
+        },
+        "support-4": {
+          "$type": "color",
+          "$value": "{Color.JennAir.brand-brass-500}"
+        }
+      },
+      "Basic_matches": {
+        "basic-background-color": {
+          "$type": "color",
+          "$value": "{Color.General.black}"
+        },
+        "basic-font-icon-color": {
+          "$type": "color",
+          "$value": "{Color.General.white}"
+        },
+        "basic-disabled-font-icon-color": {
+          "$type": "color",
+          "$value": "{Color.General.white}"
+        }
+      },
+      "Icon": {
+        "primary": {
+          "$type": "color",
+          "$value": "{Color.General.white}",
+          "$description": "Main app background, primary surface color"
+        },
+        "primary-inverse": {
+          "$type": "color",
+          "$value": "{Color.General.black}",
+          "$description": "Main app background, primary surface color"
+        },
+        "secondary": {
+          "$type": "color",
+          "$value": "{Color.General.grey-50}",
+          "$description": "Secondary surfaces, cards, sidebars"
+        },
+        "tertiary": {
+          "$type": "color",
+          "$value": "{Color.General.grey-100}"
+        },
+        "disabled": {
+          "$type": "color",
+          "$value": "{Color.General.grey-400}"
+        },
+        "disabled-subtle": {
+          "$type": "color",
+          "$value": "{Color.General.grey-200}"
+        },
+        "on-disabled": {
+          "$type": "color",
+          "$value": "{Color.General.black}"
+        },
+        "brand": {
+          "$type": "color",
+          "$value": "{Color.JennAir.brand-primary}",
+          "$description": "Main app background, primary surface color"
+        }
+      }
+    },
+    "Spacing": {
+      "spacing-none": {
+        "$type": "dimension",
+        "$value": "{Spacing.0}"
+      },
+      "spacing-xxs": {
+        "$type": "dimension",
+        "$value": "{Spacing.1}"
+      },
+      "spacing-xs": {
+        "$type": "dimension",
+        "$value": "{Spacing.2}"
+      },
+      "spacing-sm": {
+        "$type": "dimension",
+        "$value": "{Spacing.3}"
+      },
+      "spacing-md": {
+        "$type": "dimension",
+        "$value": "{Spacing.4}"
+      },
+      "spacing-lg": {
+        "$type": "dimension",
+        "$value": "{Spacing.5}"
+      },
+      "spacing-xl": {
+        "$type": "dimension",
+        "$value": "{Spacing.6}"
+      },
+      "spacing-xxl": {
+        "$type": "dimension",
+        "$value": "{Spacing.8}"
+      },
+      "spacing-3xl": {
+        "$type": "dimension",
+        "$value": "{Spacing.10}"
+      },
+      "spacing-4xl": {
+        "$type": "dimension",
+        "$value": "{Spacing.12}"
+      },
+      "radius-none": {
+        "$type": "dimension",
+        "$value": "{Spacing.0}"
+      },
+      "radius-sm": {
+        "$type": "dimension",
+        "$value": "{Spacing.1}"
+      },
+      "radius-md": {
+        "$type": "dimension",
+        "$value": "{Spacing.2}"
+      },
+      "radius-lg": {
+        "$type": "dimension",
+        "$value": "{Spacing.4}"
+      },
+      "radius-xl": {
+        "$type": "dimension",
+        "$value": "{Spacing.6}"
+      },
+      "radius-full": {
+        "$type": "dimension",
+        "$value": "999px"
+      }
+    },
+    "Typography": {
+      "font-family": {
+        "primary": {
+          "$type": "string",
+          "$value": "{Font.family.jennair.primary}"
+        },
+        "secondary": {
+          "$type": "string",
+          "$value": "{Font.family.jennair.primary}"
+        }
+      },
+      "font-weight": {
+        "Primary_font": {
+          "light": {
+            "$type": "string",
+            "$value": "{Font.weight.jennair.light}"
+          },
+          "regular": {
+            "$type": "string",
+            "$value": "{Font.weight.jennair.regular}"
+          },
+          "medium": {
+            "$type": "string",
+            "$value": "{Font.weight.jennair.medium}"
+          },
+          "semibold": {
+            "$type": "string",
+            "$value": "{Font.weight.jennair.semibold}"
+          },
+          "bold": {
+            "$type": "string",
+            "$value": "{Font.weight.jennair.bold}"
+          }
+        },
+        "Secondary_font": {
+          "light": {
+            "$type": "string",
+            "$value": "{Font.weight.jennair.light}"
+          },
+          "regular": {
+            "$type": "string",
+            "$value": "{Font.weight.jennair.regular}"
+          },
+          "medium": {
+            "$type": "string",
+            "$value": "{Font.weight.jennair.medium}"
+          },
+          "semibold": {
+            "$type": "string",
+            "$value": "{Font.weight.jennair.semibold}"
+          },
+          "bold": {
+            "$type": "string",
+            "$value": "{Font.weight.jennair.bold}"
+          }
+        }
+      }
+    },
+    "Border": {
+      "width": {
+        "none": {
+          "$type": "dimension",
+          "$value": "{border.width.0}"
+        },
+        "sm": {
+          "$type": "dimension",
+          "$value": "{border.width.1}"
+        },
+        "md": {
+          "$type": "dimension",
+          "$value": "{border.width.2}"
+        },
+        "lg": {
+          "$type": "dimension",
+          "$value": "{border.width.4}"
+        }
+      },
+      "radius": {
+        "brand": {
+          "$type": "dimension",
+          "$value": "{border.radius.0}"
+        },
+        "none": {
+          "$type": "dimension",
+          "$value": "{border.radius.0}"
+        },
+        "sm": {
+          "$type": "dimension",
+          "$value": "{border.radius.4}"
+        },
+        "md": {
+          "$type": "dimension",
+          "$value": "{border.radius.8}"
+        },
+        "lg": {
+          "$type": "dimension",
+          "$value": "{border.radius.16}"
+        },
+        "xl": {
+          "$type": "dimension",
+          "$value": "{border.radius.120}"
+        }
+      }
+    },
+    "Effects_System": {
+      "shadow": {
+        "color": {
+          "xs": {
+            "$type": "color",
+            "$value": "#00000000"
+          },
+          "sm": {
+            "$type": "color",
+            "$value": "#00000000"
+          },
+          "md": {
+            "$type": "color",
+            "$value": "#00000000"
+          },
+          "lg": {
+            "$type": "color",
+            "$value": "#00000000"
+          }
+        }
+      }
+    }
+  }
+}

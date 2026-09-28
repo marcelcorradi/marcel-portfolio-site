@@ -1,0 +1,246 @@
+{
+  "Typography": {
+    "Display": {
+      "Small": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Font.Family.Highlight}",
+          "fontSize": "{Display.Small}",
+          "fontWeight": "{Font.Weight.Bold}",
+          "letterSpacing": "-2%",
+          "lineHeight": "120%",
+          "textTransform": "none",
+          "textDecoration": "none"
+        }
+      },
+      "Medium": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Font.Family.Highlight}",
+          "fontSize": "{Display.Medium}",
+          "fontWeight": "{Font.Weight.Bold}",
+          "letterSpacing": "-2%",
+          "lineHeight": "100%",
+          "textTransform": "none",
+          "textDecoration": "none"
+        }
+      },
+      "Large": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Font.Family.Highlight}",
+          "fontSize": "{Display.Large}",
+          "fontWeight": "{Font.Weight.Bold}",
+          "letterSpacing": "-2%",
+          "lineHeight": "100%",
+          "textTransform": "none",
+          "textDecoration": "none"
+        }
+      },
+      "Extra Large": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Font.Family.Highlight}",
+          "fontSize": "{Display.Extra Large}",
+          "fontWeight": "{Font.Weight.Bold}",
+          "letterSpacing": "-2%",
+          "lineHeight": "100%",
+          "textTransform": "none",
+          "textDecoration": "none"
+        }
+      }
+    },
+    "Heading": {
+      "Page": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Font.Family.Base}",
+          "fontSize": "{Heading.Page}",
+          "fontWeight": "{Font.Weight.Bold}",
+          "letterSpacing": "0%",
+          "lineHeight": "120%",
+          "textTransform": "none",
+          "textDecoration": "none"
+        }
+      },
+      "Section": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Font.Family.Base}",
+          "fontSize": "{Heading.Section}",
+          "fontWeight": "{Font.Weight.Bold}",
+          "letterSpacing": "0%",
+          "lineHeight": "120%",
+          "textTransform": "none",
+          "textDecoration": "none"
+        }
+      },
+      "Subsection": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Font.Family.Base}",
+          "fontSize": "{Heading.Subsection}",
+          "fontWeight": "{Font.Weight.Bold}",
+          "letterSpacing": "0%",
+          "lineHeight": "133%",
+          "textTransform": "none",
+          "textDecoration": "none"
+        }
+      }
+    },
+    "Subheading": {
+      "Section": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Font.Family.Base}",
+          "fontSize": "{Subheading.Section}",
+          "fontWeight": "{Font.Weight.Medium}",
+          "letterSpacing": "0%",
+          "lineHeight": "133%",
+          "textTransform": "none",
+          "textDecoration": "none"
+        }
+      },
+      "Subsection": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Font.Family.Base}",
+          "fontSize": "{Subheading.Subsection}",
+          "fontWeight": "{Font.Weight.Regular}",
+          "letterSpacing": "0%",
+          "lineHeight": "133%",
+          "textTransform": "none",
+          "textDecoration": "none"
+        }
+      }
+    },
+    "Body": {
+      "Default": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Font.Family.Base}",
+          "fontSize": "{Body.Default}",
+          "fontWeight": "{Font.Weight.Regular}",
+          "letterSpacing": "0%",
+          "lineHeight": "150%",
+          "textTransform": "none",
+          "textDecoration": "none"
+        }
+      },
+      "Default Bold": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Font.Family.Base}",
+          "fontSize": "{Body.Default}",
+          "fontWeight": "{Font.Weight.Medium}",
+          "letterSpacing": "0%",
+          "lineHeight": "150%",
+          "textTransform": "none",
+          "textDecoration": "none"
+        }
+      },
+      "Large": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Font.Family.Base}",
+          "fontSize": "{Body.Large}",
+          "fontWeight": "{Font.Weight.Regular}",
+          "letterSpacing": "0%",
+          "lineHeight": "120%",
+          "textTransform": "none",
+          "textDecoration": "none"
+        }
+      },
+      "Large Bold": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Font.Family.Base}",
+          "fontSize": "{Body.Large}",
+          "fontWeight": "{Font.Weight.Medium}",
+          "letterSpacing": "0%",
+          "lineHeight": "120%",
+          "textTransform": "none",
+          "textDecoration": "none"
+        }
+      }
+    },
+    "Caption": {
+      "Small": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Font.Family.Base}",
+          "fontSize": "{Caption.Small}",
+          "fontWeight": "{Font.Weight.Regular}",
+          "letterSpacing": "0%",
+          "lineHeight": "133%",
+          "textTransform": "none",
+          "textDecoration": "none"
+        }
+      },
+      "Default": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Font.Family.Base}",
+          "fontSize": "{Caption.Default}",
+          "fontWeight": "{Font.Weight.Regular}",
+          "letterSpacing": "0%",
+          "lineHeight": "133%",
+          "textTransform": "none",
+          "textDecoration": "none"
+        }
+      }
+    },
+    "Label": {
+      "Small": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Font.Family.Base}",
+          "fontSize": "{Label.Small}",
+          "fontWeight": "{Font.Weight.Medium}",
+          "letterSpacing": "0%",
+          "lineHeight": "133%",
+          "textTransform": "none",
+          "textDecoration": "none"
+        }
+      },
+      "Default": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Font.Family.Base}",
+          "fontSize": "{Label.Default}",
+          "fontWeight": "{Font.Weight.Medium}",
+          "letterSpacing": "0%",
+          "lineHeight": "133%",
+          "textTransform": "none",
+          "textDecoration": "none"
+        }
+      }
+    },
+    "Placeholder": {
+      "Small": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Font.Family.Base}",
+          "fontSize": "{Placeholder.Small}",
+          "fontWeight": "{Font.Weight.Regular}",
+          "letterSpacing": "0%",
+          "lineHeight": "100%",
+          "textTransform": "none",
+          "textDecoration": "none"
+        }
+      },
+      "Default": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Font.Family.Base}",
+          "fontSize": "{Placeholder.Default}",
+          "fontWeight": "{Font.Weight.Regular}",
+          "letterSpacing": "0%",
+          "lineHeight": "100%",
+          "textTransform": "none",
+          "textDecoration": "none"
+        }
+      }
+    }
+  }
+}

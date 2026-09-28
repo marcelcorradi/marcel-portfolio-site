@@ -1,0 +1,84 @@
+{
+  "Display": {
+    "Small": {
+      "$type": "dimension",
+      "$value": "{Font.Size.MD}"
+    },
+    "Medium": {
+      "$type": "dimension",
+      "$value": "{Font.Size.2XL}"
+    },
+    "Large": {
+      "$type": "dimension",
+      "$value": "{Font.Size.5XL}"
+    },
+    "Extra_Large": {
+      "$type": "dimension",
+      "$value": "{Font.Size.6XL}"
+    }
+  },
+  "Heading": {
+    "Page": {
+      "$type": "dimension",
+      "$value": "{Font.Size.3XL}"
+    },
+    "Section": {
+      "$type": "dimension",
+      "$value": "{Font.Size.XL}"
+    },
+    "Subsection": {
+      "$type": "dimension",
+      "$value": "{Font.Size.LG}"
+    }
+  },
+  "Subheading": {
+    "Section": {
+      "$type": "dimension",
+      "$value": "{Font.Size.LG}"
+    },
+    "Subsection": {
+      "$type": "dimension",
+      "$value": "{Font.Size.MD}"
+    }
+  },
+  "Body": {
+    "Default": {
+      "$type": "dimension",
+      "$value": "{Font.Size.MD}"
+    },
+    "Large": {
+      "$type": "dimension",
+      "$value": "{Font.Size.LG}"
+    }
+  },
+  "Caption": {
+    "Small": {
+      "$type": "dimension",
+      "$value": "{Font.Size.XS}"
+    },
+    "Default": {
+      "$type": "dimension",
+      "$value": "{Font.Size.SM}"
+    }
+  },
+  "Label": {
+    "Small": {
+      "$type": "dimension",
+      "$value": "{Font.Size.SM}"
+    },
+    "Default": {
+      "$type": "dimension",
+      "$value": "{Font.Size.MD}"
+    }
+  },
+  "Placeholder": {
+    "Small": {
+      "$type": "dimension",
+      "$value": "{Font.Size.SM}"
+    },
+    "Default": {
+      "$type": "dimension",
+      "$value": "{Font.Size.MD}"
+    }
+  }
+}

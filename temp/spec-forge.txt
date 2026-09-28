@@ -1,0 +1,28 @@
+PROJECT TITLE
+Spec Forge: keeping design tokens alive in AI design-to-code
+(59 caracteres)
+
+YOUR ROLE
+Designer and developer, solo
+
+PROJECT DESCRIPTION
+AI coding tools turn a Figma frame into code, but they lose what makes a design system a system. A frame knows it is 16 pixels of padding. It does not carry the fact that 16 came from a semantic token, so the generated code arrives full of hardcoded values that look correct and are unmaintainable.
+
+Spec Forge is a Figma plugin that preserves that context. It extracts the token information behind a selection, so the spec handed to an AI tool describes intent rather than measurements and the code references the system instead of re-deriving it.
+
+Published on Figma Community.
+
+(571 caracteres)
+
+SKILLS (5 max)
+Figma
+Design Systems
+Design Token
+JavaScript
+UX & UI Design
+
+COVER IMAGE
+spec-forge-cover.png
+
+LINK
+https://marcelcorradi.com/cases/spec-forge

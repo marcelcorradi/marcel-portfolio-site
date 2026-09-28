@@ -1,0 +1,23 @@
+{
+  "name": "Design Tokens",
+  "collections": {
+    "Global Tokens": {
+      "modes": {
+        "Value": [
+          "Global Tokens.Value.tokens.json"
+        ]
+      }
+    },
+    "Scaling Tokens": {
+      "modes": {
+        "Desktop (1440)": [
+          "Scaling Tokens.Desktop (1440).tokens.json"
+        ],
+        "Mobile (375)": [
+          "Scaling Tokens.Mobile (375).tokens.json"
+        ]
+      }
+    }
+  },
+  "styles": {}
+}

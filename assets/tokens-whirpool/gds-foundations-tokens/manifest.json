@@ -1,0 +1,45 @@
+{
+  "name": "Design Tokens",
+  "collections": {
+    "Themes": {
+      "modes": {
+        "Aether": [
+          "Themes.Aether.tokens.json"
+        ],
+        "Amana": [
+          "Themes.Amana.tokens.json"
+        ],
+        "JennAir": [
+          "Themes.JennAir.tokens.json"
+        ],
+        "KitchenAid": [
+          "Themes.KitchenAid.tokens.json"
+        ],
+        "Maytag": [
+          "Themes.Maytag.tokens.json"
+        ],
+        "Whirlpool - Default": [
+          "Themes.Whirlpool - Default.tokens.json"
+        ],
+        "Whirlpool - B2B": [
+          "Themes.Whirlpool - B2B.tokens.json"
+        ]
+      }
+    },
+    "Globals": {
+      "modes": {
+        "Mode 1": [
+          "Globals.Mode 1.tokens.json"
+        ]
+      }
+    },
+    "Primitives": {
+      "modes": {
+        "Mode 1": [
+          "Primitives.Mode 1.tokens.json"
+        ]
+      }
+    }
+  },
+  "styles": {}
+}

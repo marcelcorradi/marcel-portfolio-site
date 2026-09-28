@@ -1,0 +1,166 @@
+{
+  "Fluid SM": {
+    "$type": "grid",
+    "$value": [
+      {
+        "pattern": "columns",
+        "visible": true,
+        "alignment": "stretch",
+        "color": "#ff477d14",
+        "gutterSize": "16px",
+        "count": 4,
+        "offset": "24px"
+      },
+      {
+        "pattern": "rows",
+        "visible": false,
+        "alignment": "max",
+        "color": "#ff00000a",
+        "gutterSize": "20px",
+        "count": 1,
+        "offset": "0px"
+      },
+      {
+        "pattern": "columns",
+        "visible": true,
+        "alignment": "min",
+        "color": "#ff477d52",
+        "gutterSize": "16px",
+        "count": 1,
+        "offset": "0px"
+      },
+      {
+        "pattern": "columns",
+        "visible": true,
+        "alignment": "max",
+        "color": "#ff477d52",
+        "gutterSize": "16px",
+        "count": 1,
+        "offset": "0px"
+      },
+      {
+        "pattern": "rows",
+        "visible": false,
+        "alignment": "min",
+        "color": "#ff477d14",
+        "gutterSize": "20px",
+        "count": 1,
+        "offset": "0px"
+      }
+    ]
+  },
+  "Fluid MD": {
+    "$type": "grid",
+    "$value": [
+      {
+        "pattern": "columns",
+        "visible": true,
+        "alignment": "stretch",
+        "color": "#ff477d14",
+        "gutterSize": "32px",
+        "count": 6,
+        "offset": "32px"
+      },
+      {
+        "pattern": "columns",
+        "visible": true,
+        "alignment": "min",
+        "color": "#ff477d52",
+        "gutterSize": "16px",
+        "count": 1,
+        "offset": "0px"
+      },
+      {
+        "pattern": "columns",
+        "visible": true,
+        "alignment": "max",
+        "color": "#ff477d52",
+        "gutterSize": "16px",
+        "count": 1,
+        "offset": "0px"
+      },
+      {
+        "pattern": "rows",
+        "visible": true,
+        "alignment": "min",
+        "color": "#ff477d14",
+        "gutterSize": "20px",
+        "count": 1,
+        "offset": "0px"
+      }
+    ]
+  },
+  "Fluid LG": {
+    "$type": "grid",
+    "$value": [
+      {
+        "pattern": "columns",
+        "visible": true,
+        "alignment": "min",
+        "color": "#ff477d52",
+        "gutterSize": "32px",
+        "count": 1,
+        "offset": "0px"
+      },
+      {
+        "pattern": "columns",
+        "visible": true,
+        "alignment": "max",
+        "color": "#ff477d52",
+        "gutterSize": "32px",
+        "count": 1,
+        "offset": "0px"
+      },
+      {
+        "pattern": "columns",
+        "visible": true,
+        "alignment": "stretch",
+        "color": "#ff477d14",
+        "gutterSize": "32px",
+        "count": 12,
+        "offset": "32px"
+      },
+      {
+        "pattern": "rows",
+        "visible": true,
+        "alignment": "min",
+        "color": "#ff477d14",
+        "gutterSize": "20px",
+        "count": 1,
+        "offset": "0px"
+      }
+    ]
+  },
+  "Fixed XL": {
+    "$type": "grid",
+    "$value": [
+      {
+        "pattern": "columns",
+        "visible": true,
+        "alignment": "center",
+        "color": "#ff477d14",
+        "gutterSize": "32px",
+        "count": 12,
+        "offset": "0px"
+      },
+      {
+        "pattern": "columns",
+        "visible": true,
+        "alignment": "stretch",
+        "color": "#ff477d52",
+        "gutterSize": "1216px",
+        "count": 2,
+        "offset": "0px"
+      },
+      {
+        "pattern": "rows",
+        "visible": true,
+        "alignment": "min",
+        "color": "#ff477d14",
+        "gutterSize": "20px",
+        "count": 1,
+        "offset": "0px"
+      }
+    ]
+  }
+}

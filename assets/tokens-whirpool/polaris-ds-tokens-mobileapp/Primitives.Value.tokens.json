@@ -1,0 +1,508 @@
+{
+  "Color": {
+    "General": {
+      "white": {
+        "$type": "color",
+        "$value": "#ffffff"
+      },
+      "black": {
+        "$type": "color",
+        "$value": "#000000"
+      },
+      "grey-50": {
+        "$type": "color",
+        "$value": "#f2f2f2"
+      },
+      "grey-100": {
+        "$type": "color",
+        "$value": "#d5d5d5"
+      },
+      "grey-200": {
+        "$type": "color",
+        "$value": "#989898"
+      },
+      "grey-300": {
+        "$type": "color",
+        "$value": "#656468"
+      },
+      "grey-400": {
+        "$type": "color",
+        "$value": "#5b5b5b"
+      },
+      "grey-500": {
+        "$type": "color",
+        "$value": "#475467"
+      },
+      "grey-600": {
+        "$type": "color",
+        "$value": "#423f3d"
+      },
+      "grey-700": {
+        "$type": "color",
+        "$value": "#31302e"
+      },
+      "grey-800": {
+        "$type": "color",
+        "$value": "#222222"
+      },
+      "blue-300": {
+        "$type": "color",
+        "$value": "#87baf0"
+      },
+      "blue-500": {
+        "$type": "color",
+        "$value": "#2f80ed"
+      },
+      "blue-700": {
+        "$type": "color",
+        "$value": "#083a70"
+      },
+      "green-300": {
+        "$type": "color",
+        "$value": "#80c3a3"
+      },
+      "green-500": {
+        "$type": "color",
+        "$value": "#048547"
+      },
+      "green-600": {
+        "$type": "color",
+        "$value": "#0f7e00"
+      },
+      "green-700": {
+        "$type": "color",
+        "$value": "#014424"
+      },
+      "red-300": {
+        "$type": "color",
+        "$value": "#e7a299"
+      },
+      "red-500": {
+        "$type": "color",
+        "$value": "#cf4632"
+      },
+      "red-600": {
+        "$type": "color",
+        "$value": "#b20d1d"
+      },
+      "red-700": {
+        "$type": "color",
+        "$value": "#672319"
+      },
+      "Modal_Overlay": {
+        "$type": "color",
+        "$value": "#00000099"
+      }
+    },
+    "KitchenAid": {
+      "brand-primary": {
+        "$type": "color",
+        "$value": "#c41239"
+      },
+      "brand-secondary": {
+        "$type": "color",
+        "$value": "#9b132b"
+      },
+      "brand-red-100": {
+        "$type": "color",
+        "$value": "#fdf6f7"
+      },
+      "brand-red-200": {
+        "$type": "color",
+        "$value": "#f0e7e9"
+      },
+      "brand-red-300": {
+        "$type": "color",
+        "$value": "#e6dddf"
+      },
+      "brand-red-400": {
+        "$type": "color",
+        "$value": "#27040b"
+      }
+    },
+    "Maytag": {
+      "brand-primary": {
+        "$type": "color",
+        "$value": "#005abb"
+      },
+      "brand-secondary": {
+        "$type": "color",
+        "$value": "#002e5f"
+      },
+      "brand-blue-100": {
+        "$type": "color",
+        "$value": "#f1f8ff"
+      },
+      "brand-blue-200": {
+        "$type": "color",
+        "$value": "#dae3ec"
+      },
+      "brand-blue-300": {
+        "$type": "color",
+        "$value": "#1d2a39"
+      },
+      "brand-blue-400": {
+        "$type": "color",
+        "$value": "#00172f"
+      }
+    },
+    "Whirlpool": {
+      "brand-primary": {
+        "$type": "color",
+        "$value": "#eeb111"
+      },
+      "brand-secondary": {
+        "$type": "color",
+        "$value": "#d99e02"
+      },
+      "brand-gold-100": {
+        "$type": "color",
+        "$value": "#fbfaf6"
+      },
+      "brand-gold-200": {
+        "$type": "color",
+        "$value": "#f2efe7"
+      },
+      "brand-gold-300": {
+        "$type": "color",
+        "$value": "#d6d3cb"
+      },
+      "brand-gold-400": {
+        "$type": "color",
+        "$value": "#2c2921"
+      }
+    },
+    "JennAir": {
+      "brand-secondary": {
+        "$type": "color",
+        "$value": "#caaf80"
+      },
+      "brand-primary": {
+        "$type": "color",
+        "$value": "#bd9b60"
+      },
+      "brand-brass-100": {
+        "$type": "color",
+        "$value": "#fcfbf9"
+      },
+      "brand-brass-200": {
+        "$type": "color",
+        "$value": "#e5d7bf"
+      },
+      "brand-brass-300": {
+        "$type": "color",
+        "$value": "#d1b990"
+      },
+      "brand-brass-400": {
+        "$type": "color",
+        "$value": "#4c3e26"
+      },
+      "brand-brass-500": {
+        "$type": "color",
+        "$value": "#261f13"
+      }
+    }
+  },
+  "Font": {
+    "family": {
+      "kitchenaid": {
+        "primary": {
+          "$type": "string",
+          "$value": "Avenir"
+        }
+      },
+      "maytag": {
+        "primary": {
+          "$type": "string",
+          "$value": "Berthold Akzidenz Grotesk"
+        },
+        "secondary": {
+          "$type": "string",
+          "$value": "Helvetica Neue"
+        }
+      },
+      "whirlpool": {
+        "primary": {
+          "$type": "string",
+          "$value": "Helvetica Neue"
+        }
+      },
+      "jennair": {
+        "primary": {
+          "$type": "string",
+          "$value": "Montserrat"
+        }
+      }
+    },
+    "weight": {
+      "kitchenaid": {
+        "Light": {
+          "$type": "string",
+          "$value": "Light"
+        },
+        "Book": {
+          "$type": "string",
+          "$value": "Book"
+        },
+        "Roman": {
+          "$type": "string",
+          "$value": "Roman"
+        },
+        "Medium": {
+          "$type": "string",
+          "$value": "Medium"
+        },
+        "Heavy": {
+          "$type": "string",
+          "$value": "Heavy"
+        },
+        "Black": {
+          "$type": "string",
+          "$value": "Black"
+        }
+      },
+      "maytag": {
+        "primary": {
+          "regular": {
+            "$type": "string",
+            "$value": "Medium Condensed"
+          },
+          "bold": {
+            "$type": "string",
+            "$value": "Bold Condensed"
+          }
+        },
+        "secondary": {
+          "Thin": {
+            "$type": "string",
+            "$value": "Thin"
+          },
+          "Light": {
+            "$type": "string",
+            "$value": "Light"
+          },
+          "Regular": {
+            "$type": "string",
+            "$value": "Regular"
+          },
+          "Medium": {
+            "$type": "string",
+            "$value": "Medium"
+          },
+          "SemiBold": {
+            "$type": "string",
+            "$value": "SemiBold"
+          },
+          "Bold": {
+            "$type": "string",
+            "$value": "Bold"
+          },
+          "Heavy": {
+            "$type": "string",
+            "$value": "Heavy"
+          },
+          "Black": {
+            "$type": "string",
+            "$value": "Black"
+          }
+        }
+      },
+      "whirlpool": {
+        "Thin": {
+          "$type": "string",
+          "$value": "Thin"
+        },
+        "Light": {
+          "$type": "string",
+          "$value": "Light"
+        },
+        "Regular": {
+          "$type": "string",
+          "$value": "Regular"
+        },
+        "Medium": {
+          "$type": "string",
+          "$value": "Medium"
+        },
+        "SemiBold": {
+          "$type": "string",
+          "$value": "SemiBold"
+        },
+        "Bold": {
+          "$type": "string",
+          "$value": "Bold"
+        },
+        "Heavy": {
+          "$type": "string",
+          "$value": "Heavy"
+        },
+        "Black": {
+          "$type": "string",
+          "$value": "Black"
+        }
+      },
+      "jennair": {
+        "light": {
+          "$type": "string",
+          "$value": "Light"
+        },
+        "regular": {
+          "$type": "string",
+          "$value": "Regular"
+        },
+        "medium": {
+          "$type": "string",
+          "$value": "Medium"
+        },
+        "semibold": {
+          "$type": "string",
+          "$value": "Semibold"
+        },
+        "bold": {
+          "$type": "string",
+          "$value": "Bold"
+        }
+      }
+    },
+    "size": {
+      "xs": {
+        "$type": "dimension",
+        "$value": "12px"
+      },
+      "sm": {
+        "$type": "dimension",
+        "$value": "14px"
+      },
+      "md": {
+        "$type": "dimension",
+        "$value": "16px"
+      },
+      "lg": {
+        "$type": "dimension",
+        "$value": "20px"
+      },
+      "xl": {
+        "$type": "dimension",
+        "$value": "24px"
+      },
+      "xxl": {
+        "$type": "dimension",
+        "$value": "28px"
+      },
+      "3xl": {
+        "$type": "dimension",
+        "$value": "32px"
+      },
+      "4xl": {
+        "$type": "dimension",
+        "$value": "40px"
+      },
+      "5xl": {
+        "$type": "dimension",
+        "$value": "48px"
+      }
+    },
+    "letter-spacing": {
+      "none": {
+        "$type": "dimension",
+        "$value": "0px"
+      },
+      "sm": {
+        "$type": "dimension",
+        "$value": "0.5px"
+      },
+      "md": {
+        "$type": "dimension",
+        "$value": "1px"
+      },
+      "lg": {
+        "$type": "dimension",
+        "$value": "2.5px"
+      }
+    }
+  },
+  "Spacing": {
+    "0": {
+      "$type": "dimension",
+      "$value": "0px"
+    },
+    "1": {
+      "$type": "dimension",
+      "$value": "4px"
+    },
+    "2": {
+      "$type": "dimension",
+      "$value": "8px"
+    },
+    "3": {
+      "$type": "dimension",
+      "$value": "12px"
+    },
+    "4": {
+      "$type": "dimension",
+      "$value": "16px"
+    },
+    "5": {
+      "$type": "dimension",
+      "$value": "20px"
+    },
+    "6": {
+      "$type": "dimension",
+      "$value": "24px"
+    },
+    "8": {
+      "$type": "dimension",
+      "$value": "32px"
+    },
+    "10": {
+      "$type": "dimension",
+      "$value": "40px"
+    },
+    "12": {
+      "$type": "dimension",
+      "$value": "48px"
+    }
+  },
+  "border": {
+    "radius": {
+      "0": {
+        "$type": "dimension",
+        "$value": "0px"
+      },
+      "4": {
+        "$type": "dimension",
+        "$value": "4px"
+      },
+      "8": {
+        "$type": "dimension",
+        "$value": "8px"
+      },
+      "16": {
+        "$type": "dimension",
+        "$value": "16px"
+      },
+      "120": {
+        "$type": "dimension",
+        "$value": "120px"
+      }
+    },
+    "width": {
+      "0": {
+        "$type": "dimension",
+        "$value": "0px"
+      },
+      "1": {
+        "$type": "dimension",
+        "$value": "1px"
+      },
+      "2": {
+        "$type": "dimension",
+        "$value": "2px"
+      },
+      "4": {
+        "$type": "dimension",
+        "$value": "4px"
+      }
+    }
+  }
+}

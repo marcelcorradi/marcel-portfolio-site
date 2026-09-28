@@ -1,0 +1,30 @@
+PROJECT TITLE
+Design Audit: a design system read out of any website
+(52 caracteres)
+
+YOUR ROLE
+Designer and developer, solo
+
+PROJECT DESCRIPTION
+Auditing a product by hand takes days and is out of date the moment you finish. I know because I was doing it, one screen at a time, while rebuilding a design system.
+
+So I built something that reads the interface instead. Six audits run while you browse: colours, typography, icons, spacing, grid and a WCAG pass through axe-core. Click through a product, a checkout and a settings page, and you are holding that site's visual language.
+
+Exports an SVG per audit for Figma, or one consolidated HTML report.
+
+Built end to end. Live on the Chrome Web Store.
+
+(551 caracteres)
+
+SKILLS (5 max)
+Accessibility
+Design Systems
+UX & UI Design
+JavaScript
+Product Design
+
+COVER IMAGE
+design-audit-cover.png
+
+LINK
+https://marcelcorradi.com/cases/design-audit

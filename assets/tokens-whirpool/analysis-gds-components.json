@@ -1,0 +1,797 @@
+{
+  "totalComponents": 55,
+  "componentSets": 33,
+  "totalVariants": 240,
+  "variantBreakdown": [
+    {
+      "id": "2106:3767",
+      "name": "Button",
+      "variantCount": 99,
+      "variantProperties": [
+        "Label text#506:1",
+        "Show Trailing Icon#2398:0",
+        "Show Leading Icon#2398:100",
+        "Trailing Icon#2502:0",
+        "Leading Icon#2502:100",
+        "Type",
+        "Style",
+        "State",
+        "Height"
+      ]
+    },
+    {
+      "id": "2401:6327",
+      "name": "_Base Components / Product Card / Prices / Promo Item",
+      "variantCount": 12,
+      "variantProperties": [
+        "Show Chevron#2425:200",
+        "Type",
+        "State"
+      ]
+    },
+    {
+      "id": "2529:2868",
+      "name": "_Base Components / Product Card / Prices / Promo Item",
+      "variantCount": 12,
+      "variantProperties": [
+        "Show Chevron#2425:200",
+        "Type",
+        "State"
+      ]
+    },
+    {
+      "id": "2621:3749",
+      "name": "Switch",
+      "variantCount": 9,
+      "variantProperties": [
+        "Size",
+        "State"
+      ]
+    },
+    {
+      "id": "2973:117",
+      "name": "Link",
+      "variantCount": 8,
+      "variantProperties": [
+        "has Trailing Icon#2983:0",
+        "has Leading Icon#2995:0",
+        "Leading Icon#2995:5",
+        "Trailing Icon#2995:10",
+        "Label#2995:15",
+        "Size",
+        "State",
+        "Inverse"
+      ]
+    },
+    {
+      "id": "2995:2260",
+      "name": "Skeleton",
+      "variantCount": 8,
+      "variantProperties": [
+        "Position",
+        "Theme",
+        "Animation"
+      ]
+    },
+    {
+      "id": "2434:9786",
+      "name": "_Base Components / Product Card / B2B / Skeleton",
+      "variantCount": 8,
+      "variantProperties": [
+        "Position",
+        "Theme",
+        "Animation"
+      ]
+    },
+    {
+      "id": "2947:416",
+      "name": ".Checkbox Item",
+      "variantCount": 6,
+      "variantProperties": [
+        "Active",
+        "Intermediate",
+        "State"
+      ]
+    },
+    {
+      "id": "2947:451",
+      "name": "Checkbox ",
+      "variantCount": 6,
+      "variantProperties": [
+        "Show label#710:10",
+        "Show hint#710:15",
+        "Label#710:20",
+        "Hint#710:25",
+        "State",
+        "Disabled"
+      ]
+    },
+    {
+      "id": "2033:251",
+      "name": "Input field",
+      "variantCount": 6,
+      "variantProperties": [
+        "Input title#2021:2",
+        "Show helper text #2021:3",
+        "Title text#2021:4",
+        "Content#2021:5",
+        "Helper text#2021:6",
+        "Input icon#2021:7",
+        "Show input icon#2021:8",
+        "Area icon#2021:9",
+        "Active state#2021:10",
+        "Show title#2022:0",
+        "State",
+        "has Success",
+        "has Error"
+      ]
+    }
+  ],
+  "mostUsed": [],
+  "unused": [
+    {
+      "id": "2944:439",
+      "name": "Breadcrumbs",
+      "instanceCount": 0
+    },
+    {
+      "id": "3082:571",
+      "name": "_Base / Header / Meganav",
+      "instanceCount": 0
+    },
+    {
+      "id": "2401:6375",
+      "name": "_Base Components / Product Card / B2B / Header",
+      "instanceCount": 0
+    },
+    {
+      "id": "2401:6378",
+      "name": "_Base Components / Product Card / D2C / Header",
+      "instanceCount": 0
+    },
+    {
+      "id": "2401:6383",
+      "name": "_Base Components / Product Card / B2B / Product Description",
+      "instanceCount": 0
+    },
+    {
+      "id": "2401:6389",
+      "name": "_Base Components / Product Card / D2C / Product Description",
+      "instanceCount": 0
+    },
+    {
+      "id": "2401:6454",
+      "name": "_Base Components / Product Card / D2C/ Prices",
+      "instanceCount": 0
+    },
+    {
+      "id": "2401:6502",
+      "name": "_Base Components / Product Card / D2C / Product Image",
+      "instanceCount": 0
+    },
+    {
+      "id": "2401:6506",
+      "name": "_Base Components / Product Card / B2B / Product Image",
+      "instanceCount": 0
+    },
+    {
+      "id": "2511:5807",
+      "name": "_Base Components / Product Container / Image Gallery",
+      "instanceCount": 0
+    },
+    {
+      "id": "2511:5823",
+      "name": "_Base Components / Product Container / Image Gallery /  Thumbnail",
+      "instanceCount": 0
+    },
+    {
+      "id": "2529:3244",
+      "name": "Product Contanier",
+      "instanceCount": 0
+    },
+    {
+      "id": "2501:4904",
+      "name": "_Base Components / Product Container / Header /  Product Info",
+      "instanceCount": 0
+    },
+    {
+      "id": "2525:2736",
+      "name": "_Base Components / Product Container / Header",
+      "instanceCount": 0
+    },
+    {
+      "id": "2529:3165",
+      "name": "_Base Componentes / Product Container / Price Info",
+      "instanceCount": 0
+    },
+    {
+      "id": "2178:2091",
+      "name": "_Page Header",
+      "instanceCount": 0
+    },
+    {
+      "id": "2178:2094",
+      "name": "_Button",
+      "instanceCount": 0
+    },
+    {
+      "id": "2178:2096",
+      "name": "_Group Header",
+      "instanceCount": 0
+    },
+    {
+      "id": "2178:2098",
+      "name": "_Variable",
+      "instanceCount": 0
+    },
+    {
+      "id": "2178:2106",
+      "name": "_Variable Layer",
+      "instanceCount": 0
+    },
+    {
+      "id": "2178:2116",
+      "name": "_Property Row",
+      "instanceCount": 0
+    },
+    {
+      "id": "2178:2119",
+      "name": "_Grid Variable",
+      "instanceCount": 0
+    },
+    {
+      "id": "2948:2671",
+      "name": ".Component Doc",
+      "instanceCount": 0
+    },
+    {
+      "id": "2106:3767",
+      "name": "Button",
+      "instanceCount": 0
+    },
+    {
+      "id": "2947:416",
+      "name": ".Checkbox Item",
+      "instanceCount": 0
+    },
+    {
+      "id": "2947:451",
+      "name": "Checkbox ",
+      "instanceCount": 0
+    },
+    {
+      "id": "3090:5284",
+      "name": "Filter Controls",
+      "instanceCount": 0
+    },
+    {
+      "id": "2033:251",
+      "name": "Input field",
+      "instanceCount": 0
+    },
+    {
+      "id": "2973:117",
+      "name": "Link",
+      "instanceCount": 0
+    },
+    {
+      "id": "2948:2856",
+      "name": ". Radio Item",
+      "instanceCount": 0
+    },
+    {
+      "id": "2948:2872",
+      "name": "Radio Button",
+      "instanceCount": 0
+    },
+    {
+      "id": "2995:2260",
+      "name": "Skeleton",
+      "instanceCount": 0
+    },
+    {
+      "id": "2621:3749",
+      "name": "Switch",
+      "instanceCount": 0
+    },
+    {
+      "id": "2745:611",
+      "name": "Toggle Icon",
+      "instanceCount": 0
+    },
+    {
+      "id": "3018:1535",
+      "name": "Footer",
+      "instanceCount": 0
+    },
+    {
+      "id": "2273:9304",
+      "name": "Header",
+      "instanceCount": 0
+    },
+    {
+      "id": "3093:5596",
+      "name": "PLP Filter",
+      "instanceCount": 0
+    },
+    {
+      "id": "2401:6298",
+      "name": "_Base Components / Product Card / Global / Product Color Options",
+      "instanceCount": 0
+    },
+    {
+      "id": "2401:6318",
+      "name": "_Base Components / Product Card / Global / Prices",
+      "instanceCount": 0
+    },
+    {
+      "id": "2401:6327",
+      "name": "_Base Components / Product Card / Prices / Promo Item",
+      "instanceCount": 0
+    },
+    {
+      "id": "2425:8811",
+      "name": "_Base Components / Product Card / Global / Product Color Options / Color Item",
+      "instanceCount": 0
+    },
+    {
+      "id": "2474:1011",
+      "name": "_Base Components / Product Card / Icon and Text",
+      "instanceCount": 0
+    },
+    {
+      "id": "2401:6357",
+      "name": "_Base Components / Product Card / B2B / Badge",
+      "instanceCount": 0
+    },
+    {
+      "id": "2401:6511",
+      "name": "_Base Components / Product Card / B2B / Amount Field",
+      "instanceCount": 0
+    },
+    {
+      "id": "2440:9965",
+      "name": "_Base Components / Product Card / B2B / Promo Items",
+      "instanceCount": 0
+    },
+    {
+      "id": "2434:9786",
+      "name": "_Base Components / Product Card / B2B / Skeleton",
+      "instanceCount": 0
+    },
+    {
+      "id": "2401:6405",
+      "name": "_Base Components / Product Card / D2C / Product Features",
+      "instanceCount": 0
+    },
+    {
+      "id": "2401:6469",
+      "name": "_Base Components / Product Card / B2B / Prices",
+      "instanceCount": 0
+    },
+    {
+      "id": "2401:6236",
+      "name": "Product Card",
+      "instanceCount": 0
+    },
+    {
+      "id": "2425:9123",
+      "name": "_Base Components / Product Card / D2C / Badge - Flag Style",
+      "instanceCount": 0
+    },
+    {
+      "id": "2501:4782",
+      "name": "_Base Components / Product Container / Product Info / Prices",
+      "instanceCount": 0
+    },
+    {
+      "id": "2501:4875",
+      "name": "_Base Components / Product Container / Global / Prices",
+      "instanceCount": 0
+    },
+    {
+      "id": "2525:3218",
+      "name": "_Base Components / Product Container / Amount Field",
+      "instanceCount": 0
+    },
+    {
+      "id": "2525:3262",
+      "name": "_Base Components / Product Card / Global / Product Color Options / Color Item",
+      "instanceCount": 0
+    },
+    {
+      "id": "2529:2868",
+      "name": "_Base Components / Product Card / Prices / Promo Item",
+      "instanceCount": 0
+    }
+  ],
+  "pageAnalysis": [
+    {
+      "id": "13:6",
+      "name": "Cover",
+      "components": 0,
+      "componentSets": 0,
+      "variants": 0
+    },
+    {
+      "id": "13:7",
+      "name": "------------------------",
+      "components": 0,
+      "componentSets": 0,
+      "variants": 0
+    },
+    {
+      "id": "13:4",
+      "name": "✅ Getting Started",
+      "components": 0,
+      "componentSets": 0,
+      "variants": 0
+    },
+    {
+      "id": "13:5",
+      "name": "-----------------------",
+      "components": 0,
+      "componentSets": 0,
+      "variants": 0
+    },
+    {
+      "id": "2403:7315",
+      "name": "❖ Work in progress",
+      "components": 0,
+      "componentSets": 0,
+      "variants": 0
+    },
+    {
+      "id": "13:9",
+      "name": "      ↳ Avatars",
+      "components": 0,
+      "componentSets": 0,
+      "variants": 0
+    },
+    {
+      "id": "2403:7314",
+      "name": "---",
+      "components": 0,
+      "componentSets": 0,
+      "variants": 0
+    },
+    {
+      "id": "2938:4141",
+      "name": "❖ Base Components (Internal only)",
+      "components": 0,
+      "componentSets": 0,
+      "variants": 0
+    },
+    {
+      "id": "2797:1594",
+      "name": "      ↳ Component Doc",
+      "components": 0,
+      "componentSets": 1,
+      "variants": 2
+    },
+    {
+      "id": "13:8",
+      "name": "❖ Simple components (Atoms)",
+      "components": 0,
+      "componentSets": 0,
+      "variants": 0
+    },
+    {
+      "id": "2943:4160",
+      "name": "      ↳ Breadcrumbs",
+      "components": 1,
+      "componentSets": 0,
+      "variants": 0
+    },
+    {
+      "id": "13:10",
+      "name": "      ↳ Buttons",
+      "components": 0,
+      "componentSets": 1,
+      "variants": 99
+    },
+    {
+      "id": "2703:5864",
+      "name": "      ↳ Checkbox",
+      "components": 0,
+      "componentSets": 2,
+      "variants": 12
+    },
+    {
+      "id": "3093:5491",
+      "name": "      ↳ Filter Controls",
+      "components": 0,
+      "componentSets": 1,
+      "variants": 3
+    },
+    {
+      "id": "2020:149",
+      "name": "      ↳ Icons",
+      "components": 0,
+      "componentSets": 0,
+      "variants": 0
+    },
+    {
+      "id": "2019:9610",
+      "name": "      ↳ Input",
+      "components": 0,
+      "componentSets": 1,
+      "variants": 6
+    },
+    {
+      "id": "2973:77",
+      "name": "      ↳ Link Button",
+      "components": 0,
+      "componentSets": 1,
+      "variants": 8
+    },
+    {
+      "id": "2703:5865",
+      "name": "      ↳ Radio Button",
+      "components": 0,
+      "componentSets": 2,
+      "variants": 8
+    },
+    {
+      "id": "2995:2259",
+      "name": "      ↳ Skeleton",
+      "components": 0,
+      "componentSets": 1,
+      "variants": 8
+    },
+    {
+      "id": "2703:5861",
+      "name": "      ↳ Switch",
+      "components": 0,
+      "componentSets": 1,
+      "variants": 9
+    },
+    {
+      "id": "2745:3",
+      "name": "      ↳ Toggle Icon",
+      "components": 0,
+      "componentSets": 1,
+      "variants": 5
+    },
+    {
+      "id": "2125:1593",
+      "name": "❖ Compositions (Molecules)",
+      "components": 0,
+      "componentSets": 0,
+      "variants": 0
+    },
+    {
+      "id": "3010:345",
+      "name": "      ↳ Footer",
+      "components": 0,
+      "componentSets": 1,
+      "variants": 1
+    },
+    {
+      "id": "2125:1594",
+      "name": "      ↳ Header",
+      "components": 1,
+      "componentSets": 1,
+      "variants": 2
+    },
+    {
+      "id": "3084:3786",
+      "name": "      ↳ PLP Filter",
+      "components": 0,
+      "componentSets": 1,
+      "variants": 1
+    },
+    {
+      "id": "2278:226",
+      "name": "      ↳ Product Card",
+      "components": 7,
+      "componentSets": 13,
+      "variants": 52
+    },
+    {
+      "id": "2403:7313",
+      "name": "      ↳ Product Container",
+      "components": 6,
+      "componentSets": 5,
+      "variants": 24
+    },
+    {
+      "id": "2938:4140",
+      "name": "❖ Complex Components (Organisms)",
+      "components": 0,
+      "componentSets": 0,
+      "variants": 0
+    },
+    {
+      "id": "2178:2088",
+      "name": "🖍️ Style Guide",
+      "components": 7,
+      "componentSets": 0,
+      "variants": 0
+    }
+  ],
+  "issues": [
+    {
+      "type": "single-variant",
+      "nodeId": "3018:1535",
+      "name": "Footer",
+      "detail": "Only 1 variant"
+    },
+    {
+      "type": "single-variant",
+      "nodeId": "3093:5596",
+      "name": "PLP Filter",
+      "detail": "Only 1 variant"
+    },
+    {
+      "type": "single-variant",
+      "nodeId": "2425:9123",
+      "name": "_Base Components / Product Card / D2C / Badge - Flag Style",
+      "detail": "Only 1 variant"
+    },
+    {
+      "type": "naming",
+      "nodeId": "2944:439",
+      "name": "Breadcrumbs",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "2529:3244",
+      "name": "Product Contanier",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "2178:2091",
+      "name": "_Page Header",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "2178:2094",
+      "name": "_Button",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "2178:2096",
+      "name": "_Group Header",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "2178:2098",
+      "name": "_Variable",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "2178:2106",
+      "name": "_Variable Layer",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "2178:2116",
+      "name": "_Property Row",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "2178:2119",
+      "name": "_Grid Variable",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "2948:2671",
+      "name": ".Component Doc",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "2106:3767",
+      "name": "Button",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "2947:416",
+      "name": ".Checkbox Item",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "2947:451",
+      "name": "Checkbox ",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "3090:5284",
+      "name": "Filter Controls",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "2033:251",
+      "name": "Input field",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "2973:117",
+      "name": "Link",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "2948:2856",
+      "name": ". Radio Item",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "2948:2872",
+      "name": "Radio Button",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "2995:2260",
+      "name": "Skeleton",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "2621:3749",
+      "name": "Switch",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "2745:611",
+      "name": "Toggle Icon",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "3018:1535",
+      "name": "Footer",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "2273:9304",
+      "name": "Header",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "3093:5596",
+      "name": "PLP Filter",
+      "detail": "No / separator"
+    },
+    {
+      "type": "naming",
+      "nodeId": "2401:6236",
+      "name": "Product Card",
+      "detail": "No / separator"
+    },
+    {
+      "type": "duplicate",
+      "nodeId": "2401:6327",
+      "name": "_Base Components / Product Card / Prices / Promo Item",
+      "detail": "Found 2 with this name"
+    },
+    {
+      "type": "duplicate",
+      "nodeId": "2425:8811",
+      "name": "_Base Components / Product Card / Global / Product Color Options / Color Item",
+      "detail": "Found 2 with this name"
+    }
+  ],
+  "scannedPages": 29,
+  "scope": "all"
+}

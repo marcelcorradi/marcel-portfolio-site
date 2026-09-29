@@ -61,7 +61,7 @@ const builtWithAI: CaseCardData[] = [
     name: "Design Audit",
     role: "Chrome Web Store",
     description:
-      "A browser extension that audits any website's design: color, typography, grid, spacing, and WCAG accessibility. Conceived, designed, and built end to end.",
+      "A browser extension that audits any website's design: design tokens, color, typography, grid, spacing, and WCAG accessibility. Conceived, designed, and built end to end.",
     tags: ["Accessibility", "Design Tokens", "Chrome Extension"],
     slug: "design-audit",
   },

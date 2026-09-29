@@ -33,7 +33,7 @@ export const tools: Tool[] = [
     name: "Design Audit",
     kind: "Chrome extension",
     description:
-      "Reads a website's colours, type, icons, spacing and layout while you browse it, and audits the pages against WCAG.",
+      "Reads a website's design tokens, colours, type, icons, spacing and layout while you browse it, and audits the pages against WCAG.",
     action: { label: "Add to Chrome", href: DESIGN_AUDIT_URL },
     slug: "design-audit",
   },

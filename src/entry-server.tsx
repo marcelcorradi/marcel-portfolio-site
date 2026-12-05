@@ -13,7 +13,9 @@ import {
 } from "./lib/use-page-meta"
 import { siteSchema } from "./lib/structured-data"
 import { tools } from "./content/tools"
-import { services } from "./content/services"
+import { getServices, services } from "./content/services"
+import { localeOfPath, type Locale } from "./i18n/locale"
+import { hasPtVersion, localizePath } from "./i18n/paths"
 
 /**
  * Build-time server render. `vite build --ssr` bundles this file, and
@@ -22,6 +24,7 @@ import { services } from "./content/services"
  */
 
 export interface PrerenderRoute {
+  /** The URL path, in its own language ("/pt/servicos/..."). */
   path: string
   /** Legal pages ship as HTML but stay out of the sitemap. */
   sitemap: boolean
@@ -37,7 +40,21 @@ export interface PrerenderRoute {
 /** When the services copy last changed. Bump it with any edit to services.ts. */
 const SERVICES_UPDATED = "2026-12-05"
 
+/**
+ * Each English route, then its Portuguese twin (decided 2026-12-05). The twin
+ * keeps the English route's sitemap flag, priority and lastmod, and gets the
+ * Portuguese path from src/i18n/paths.ts. A route with no twin (the privacy
+ * policy) stays English only.
+ */
 export function listRoutes(): PrerenderRoute[] {
+  const en = listEnglishRoutes()
+  const pt = en
+    .filter((route) => hasPtVersion(route.path))
+    .map((route) => ({ ...route, path: localizePath(route.path, "pt") }))
+  return [...en, ...pt]
+}
+
+function listEnglishRoutes(): PrerenderRoute[] {
   const cases = getAllCases() // newest first
   const newest = cases[0]?.date
   return [
@@ -72,6 +89,7 @@ export interface RenderedPage {
 const { query, dataRoutes } = createStaticHandler(routes)
 
 export async function render(path: string): Promise<RenderedPage> {
+  const locale: Locale = localeOfPath(path)
   const context = await query(new Request(SITE_URL + path))
   if (context instanceof Response) {
     throw new Error(`prerender: ${path} answered a redirect`)
@@ -96,7 +114,7 @@ export async function render(path: string): Promise<RenderedPage> {
     meta: collector.meta,
     schema: {
       "@context": "https://schema.org",
-      "@graph": [...siteSchema, ...collector.meta.schema],
+      "@graph": [...siteSchema(locale), ...collector.meta.schema],
     },
   }
 }
@@ -146,6 +164,17 @@ export function llmsTxt(): string {
     `- [Home and contact](${SITE_URL}/#contact)`,
     "- [LinkedIn](https://www.linkedin.com/in/marcel-c-84b26931/)",
     "- [GitHub](https://github.com/marcelcorradi)",
+    "",
+    "## Em português",
+    "",
+    "The whole site also exists in Brazilian Portuguese, under /pt.",
+    "",
+    line("Início", localizePath("/", "pt"), "a versão em português do portfólio"),
+    line("Serviços", localizePath("/services", "pt"), "como ele trabalha com times"),
+    ...getServices("pt").map((s) =>
+      line(s.seoTitle, localizePath(`/services/${s.slug}`, "pt"), s.summary),
+    ),
+    line("Ferramentas", localizePath("/tools", "pt"), "as ferramentas gratuitas"),
     "",
   ].join("\n")
 }

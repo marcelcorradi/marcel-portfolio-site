@@ -8,6 +8,7 @@ import {
   DialogTrigger,
 } from "@/components/ui/dialog"
 import { cn } from "@/lib/utils"
+import { useMessages } from "@/i18n/messages"
 
 interface CaseImageProps {
   src: string
@@ -73,6 +74,7 @@ export function CaseImage({
   mobileScale,
   scrolled = false,
 }: CaseImageProps) {
+  const t = useMessages().case
   return (
     <Dialog>
       <DialogTrigger
@@ -102,7 +104,7 @@ export function CaseImage({
           overflowScale && "sm:w-(--overflow-scale) sm:max-w-none",
           "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
         )}
-        aria-label={`Enlarge: ${title ?? alt}`}
+        aria-label={t.enlarge(title ?? alt)}
       >
         <img
           src={src}

@@ -73,6 +73,34 @@ description contains a dash, `og:image` isn't an absolute raster file that exist
 share a title. Don't weaken these checks to get a build through. Each one is a way the site
 used to ship wrong with a green build.
 
+## Two languages (2026-12-05)
+
+The site exists in English and Brazilian Portuguese. English is the source and the key of
+everything; Portuguese lives under `/pt/` with translated slugs.
+
+- **`src/i18n/slugs.ts` is the one table of Portuguese URL segments** (`/pt/`, `/pt/servicos/...`,
+  `/pt/ferramentas`, `/pt/cases/...`). Frozen once live, like the English slugs. Rationale and
+  approval status: `content-drafts/pt-slugs.md`.
+- **Code always writes English paths.** `localizePath()` / `useLocalePath()` in
+  `src/i18n/paths.ts` turn them into the current language's path, and `ArrowLink` does it
+  on its own. A raw `<Link to="/services">` on a Portuguese page sends the reader to English.
+- **`listRoutes()` adds the twins itself**: every English route with a Portuguese version
+  gets its `/pt` copy, with the same sitemap flag, priority and lastmod. A new page only has
+  to exist in `slugs.ts` / `paths.ts` to get one.
+- **`usePageMeta({ path })` takes the English path.** It localizes the canonical, and builds
+  `hreflang` `en` / `pt-BR` / `x-default` (English) for pages with a twin. The prerender
+  writes them into the `<head>` and into `sitemap.xml` (`xhtml:link`), sets
+  `<html lang>`, `og:locale` and `og:locale:alternate`, and **fails the build** when a page's
+  `lang` does not match its path or an hreflang pair does not point back.
+- **The Portuguese home is `/pt/` with a trailing slash**, written as `dist/pt/index.html`.
+  A `pt.html` next to the `pt/` folder would make GitHub Pages redirect `/pt` to `/pt/` and
+  404. Any future top-level folder with a page of the same name has the same trap.
+- **Portuguese titles target Portuguese searches**, not a literal translation (query-map →
+  "Portuguese"). The no-dash and unique-title checks apply to both languages.
+- **No automatic language redirect.** A crawler or a recruiter lands on the language the URL
+  says; the EN | PT switch in the nav is the only way across.
+- The Design Audit privacy policy stays English only (no twin, no hreflang).
+
 ## Traps that still fail silently
 
 ### 1. Anything that only exists after an effect is invisible to crawlers
@@ -92,6 +120,9 @@ today, so this holds by construction. Never add crawler-only text to the static 
 A route in `routes.tsx` that isn't in `listRoutes()` gets no HTML file: its deep link goes
 through `public/404.html` (a real 404 status) and it's missing from the sitemap. Add it in
 both places, and give the page a `usePageMeta` call (the prerender throws without one).
+For the Portuguese twin: a `/pt/...` route in `routes.tsx`, its segment in
+`src/i18n/slugs.ts` (and `paths.ts` if it is a new kind of path), and a Portuguese title
+in the query map. `listRoutes()` then adds the twin on its own.
 
 ### 4. Pages that must stay out of search, or stay put
 

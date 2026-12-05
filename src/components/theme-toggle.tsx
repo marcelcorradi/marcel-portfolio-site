@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react"
 import { Moon, Sun } from "lucide-react"
+import { useMessages } from "@/i18n/messages"
 
 type Theme = "light" | "dark"
 
@@ -16,6 +17,7 @@ function getInitialTheme(): Theme {
 
 export function ThemeToggle() {
   const [theme, setTheme] = useState<Theme>(getInitialTheme)
+  const t = useMessages().nav
 
   useEffect(() => {
     const root = document.documentElement
@@ -29,7 +31,7 @@ export function ThemeToggle() {
     <button
       type="button"
       onClick={() => setTheme(isDark ? "light" : "dark")}
-      aria-label={isDark ? "Switch to light theme" : "Switch to dark theme"}
+      aria-label={isDark ? t.toLight : t.toDark}
       className="flex size-8 items-center justify-center rounded-full text-muted-foreground transition-colors hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
     >
       {isDark ? (

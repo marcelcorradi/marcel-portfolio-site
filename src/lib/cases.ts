@@ -1,3 +1,5 @@
+import type { Locale } from "@/i18n/locale"
+
 export type CaseType = "design-system" | "product-ai"
 
 export interface CaseFrontmatter {
@@ -28,6 +30,7 @@ export interface CaseFrontmatter {
 }
 
 export interface CaseStudy extends CaseFrontmatter {
+  /** The English slug: the case's key in every language. */
   slug: string
   /** Raw Markdown body (frontmatter stripped), ready for react-markdown. */
   body: string
@@ -40,6 +43,36 @@ const modules = import.meta.glob("../content/cases/*.md", {
   query: "?raw",
   import: "default",
 }) as Record<string, string>
+
+/**
+ * The Portuguese twins, one per case, named after the English file
+ * (src/content/cases/pt/<english-slug>.md). Their URL slug is in
+ * src/i18n/slugs.ts. scripts/check-i18n.mjs fails the build when one is missing
+ * or older than the English it translates.
+ */
+const ptModules = import.meta.glob("../content/cases/pt/*.md", {
+  eager: true,
+  query: "?raw",
+  import: "default",
+}) as Record<string, string>
+
+/**
+ * What a twin may say in its own language. Everything else (type, date,
+ * cover) comes from the English file, so the two cannot disagree. `company`
+ * is translatable for the product cases, where it is a phrase ("Free on
+ * GitHub"); a design-system twin leaves it out and keeps the client's name.
+ */
+const TRANSLATED_FIELDS = [
+  "title",
+  "company",
+  "summary",
+  "role",
+  "timeframe",
+  "outcome",
+  "seoTitle",
+  "seoDescription",
+  "tags",
+] as const
 
 function slugFromPath(path: string): string {
   return path.split("/").pop()!.replace(/\.md$/, "")
@@ -94,12 +127,34 @@ const allCases: CaseStudy[] = Object.entries(modules)
   // Newest first.
   .sort((a, b) => (a.date < b.date ? 1 : -1))
 
-export function getAllCases(): CaseStudy[] {
-  return allCases
+const ptTwins = new Map(
+  Object.entries(ptModules).map(([path, raw]) => [slugFromPath(path), parseFrontmatter(raw)]),
+)
+
+/**
+ * The cases in Portuguese: the English case with the twin's text on top. A
+ * case with no twin yet stays in English rather than disappearing (the build
+ * check is what keeps that from shipping).
+ */
+const allCasesPt: CaseStudy[] = allCases.map((study) => {
+  const twin = ptTwins.get(study.slug)
+  if (!twin) return study
+  const translated: Partial<CaseFrontmatter> = {}
+  for (const field of TRANSLATED_FIELDS) {
+    if (twin.data[field] !== undefined) {
+      ;(translated as Record<string, unknown>)[field] = twin.data[field]
+    }
+  }
+  return { ...study, ...translated, body: twin.content }
+})
+
+export function getAllCases(locale: Locale = "en"): CaseStudy[] {
+  return locale === "pt" ? allCasesPt : allCases
 }
 
-export function getCaseBySlug(slug: string): CaseStudy | undefined {
-  return allCases.find((c) => c.slug === slug)
+/** By English slug. */
+export function getCaseBySlug(slug: string, locale: Locale = "en"): CaseStudy | undefined {
+  return getAllCases(locale).find((c) => c.slug === slug)
 }
 
 export interface CaseSection {
@@ -121,6 +176,10 @@ export interface CaseSection {
  */
 export function slugifyHeading(text: string): string {
   return text
+    // Accents off first ("Introdução" → "introducao"): \w below is ASCII only,
+    // and would otherwise drop the letter. English headings are unaffected.
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
     .toLowerCase()
     .replace(/[^\w\s-]/g, "")
     .trim()

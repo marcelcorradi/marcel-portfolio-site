@@ -3,6 +3,10 @@ import { Link, NavLink, useLocation } from "react-router"
 import { Menu, X } from "lucide-react"
 import { scrollToSection } from "@/lib/scroll-to-section"
 import { ThemeToggle } from "@/components/theme-toggle"
+import { LanguageSwitch } from "@/components/language-switch"
+import { useLocale } from "@/i18n/locale"
+import { homePath, localizePath } from "@/i18n/paths"
+import { useMessages, type Messages } from "@/i18n/messages"
 import {
   Sheet,
   SheetClose,
@@ -16,14 +20,23 @@ import { cn } from "@/lib/utils"
 // the router: a plain <a href="/#work"> would trigger a full page load, and the
 // browser would drop the hash before React had rendered the section to scroll
 // to. ScrollToTop does the scrolling.
-const navItems = [
-  { label: "Home", to: "/", type: "route" as const, end: true },
-  { label: "Work", to: "/#work", type: "hash" as const, hash: "#work" },
-  { label: "Services", to: "/services", type: "route" as const },
-  { label: "My tools", to: "/tools", type: "route" as const },
-  { label: "About", to: "/#about", type: "hash" as const, hash: "#about" },
-  { label: "Contact", to: "/#contact", type: "hash" as const, hash: "#contact" },
-]
+// Paths are English and localized by useNavItems, like every link on the site.
+function navItemsFor(t: Messages["nav"]) {
+  return [
+    { key: "home", label: t.home, to: "/", type: "route" as const, end: true },
+    { key: "work", label: t.work, to: "/#work", type: "hash" as const, hash: "#work" },
+    { key: "services", label: t.services, to: "/services", type: "route" as const },
+    { key: "tools", label: t.tools, to: "/tools", type: "route" as const },
+    { key: "about", label: t.about, to: "/#about", type: "hash" as const, hash: "#about" },
+    { key: "contact", label: t.contact, to: "/#contact", type: "hash" as const, hash: "#contact" },
+  ]
+}
+
+function useNavItems() {
+  const locale = useLocale()
+  const t = useMessages().nav
+  return navItemsFor(t).map((item) => ({ ...item, to: localizePath(item.to, locale) }))
+}
 
 const pillLinkBase =
   "rounded-full px-3.5 py-1.5 text-sm transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
@@ -36,10 +49,11 @@ const pillLinkInactive = "text-muted-foreground hover:text-foreground"
  */
 function useHashClick(hash: string) {
   const location = useLocation()
+  const home = homePath(useLocale())
   const scroll = scrollToSection(hash)
 
   return (event: MouseEvent) => {
-    if (location.pathname !== "/" || location.hash !== hash) return
+    if (location.pathname !== home || location.hash !== hash) return
     scroll(event)
   }
 }
@@ -56,12 +70,13 @@ function DesktopHashLink({ to, hash, label }: { to: string; hash: string; label:
 
 /** Desktop nav links (rendered inside the unified pill). */
 function DesktopLinks() {
+  const navItems = useNavItems()
   return (
     <div className="hidden items-center gap-1 sm:flex">
       {navItems.map((item) =>
         item.type === "route" ? (
           <NavLink
-            key={item.label}
+            key={item.key}
             to={item.to}
             end={item.end}
             className={({ isActive }) =>
@@ -75,7 +90,7 @@ function DesktopLinks() {
           </NavLink>
         ) : (
           <DesktopHashLink
-            key={item.label}
+            key={item.key}
             to={item.to}
             hash={item.hash}
             label={item.label}
@@ -120,12 +135,14 @@ function MobileHashLink({
 function MobileMenu() {
   const [open, setOpen] = useState(false)
   const close = () => setOpen(false)
+  const navItems = useNavItems()
+  const t = useMessages().nav
 
   return (
     <Sheet open={open} onOpenChange={setOpen}>
       <SheetTrigger
         className="flex size-11 items-center justify-center rounded-full border border-border bg-card/70 text-foreground shadow-sm backdrop-blur-md transition-colors hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:hidden"
-        aria-label="Open menu"
+        aria-label={t.openMenu}
       >
         <Menu className="size-5" />
       </SheetTrigger>
@@ -135,11 +152,11 @@ function MobileMenu() {
         showCloseButton={false}
         className="w-72 gap-0 p-6"
       >
-        <SheetTitle className="sr-only">Menu</SheetTitle>
+        <SheetTitle className="sr-only">{t.menu}</SheetTitle>
 
         {/* Custom close with a 44px touch target (accessible minimum) */}
         <SheetClose
-          aria-label="Close menu"
+          aria-label={t.closeMenu}
           className="absolute right-3 top-3 flex size-11 items-center justify-center rounded-full text-muted-foreground transition-colors hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
         >
           <X className="size-5" />
@@ -149,7 +166,7 @@ function MobileMenu() {
           {navItems.map((item) =>
             item.type === "route" ? (
               <NavLink
-                key={item.label}
+                key={item.key}
                 to={item.to}
                 end={item.end}
                 onClick={close}
@@ -166,7 +183,7 @@ function MobileMenu() {
               </NavLink>
             ) : (
               <MobileHashLink
-                key={item.label}
+                key={item.key}
                 to={item.to}
                 hash={item.hash}
                 label={item.label}
@@ -176,9 +193,15 @@ function MobileMenu() {
           )}
         </nav>
 
-        <div className="mt-auto flex items-center justify-between rounded-lg border border-border px-3 py-2">
-          <span className="text-sm text-muted-foreground">Theme</span>
-          <ThemeToggle />
+        <div className="mt-auto space-y-2">
+          <div className="flex items-center justify-between rounded-lg border border-border px-3 py-2">
+            <span className="text-sm text-muted-foreground">{t.language}</span>
+            <LanguageSwitch onNavigate={close} showName />
+          </div>
+          <div className="flex items-center justify-between rounded-lg border border-border px-3 py-2">
+            <span className="text-sm text-muted-foreground">{t.theme}</span>
+            <ThemeToggle />
+          </div>
         </div>
       </SheetContent>
     </Sheet>
@@ -191,7 +214,8 @@ export function SiteNav() {
       {/* Desktop: a centered floating pill with the links + toggle. */}
       <nav className="pointer-events-auto mx-auto hidden w-fit items-center gap-1 rounded-full border border-border bg-card/70 p-1.5 shadow-sm backdrop-blur-md sm:flex">
         <DesktopLinks />
-        <span className="inline-flex">
+        <span className="inline-flex items-center">
+          <LanguageSwitch />
           <ThemeToggle />
         </span>
       </nav>

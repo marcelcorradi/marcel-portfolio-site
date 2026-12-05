@@ -1,5 +1,6 @@
 import { Check, X } from "lucide-react"
 import { CaseImage } from "@/components/case-image"
+import { useMessages } from "@/i18n/messages"
 
 export interface Violation {
   /** WCAG success criterion, e.g. "1.4.3 AA". */
@@ -32,6 +33,7 @@ export function CaseViolation({
   fix,
   fixIsCode = false,
 }: Violation) {
+  const t = useMessages().case
   return (
     <div className="my-10">
       <p className="font-mono text-xs uppercase tracking-wide text-muted-foreground">
@@ -53,7 +55,7 @@ export function CaseViolation({
         <div className="flex gap-3">
           <dt className="mt-0.5 shrink-0">
             <X className="size-4 text-destructive" aria-hidden />
-            <span className="sr-only">Problem</span>
+            <span className="sr-only">{t.problem}</span>
           </dt>
           <dd className="leading-relaxed text-muted-foreground">{problem}</dd>
         </div>
@@ -61,7 +63,7 @@ export function CaseViolation({
         <div className="flex gap-3">
           <dt className="mt-0.5 shrink-0">
             <Check className="size-4 text-primary" aria-hidden />
-            <span className="sr-only">Fix</span>
+            <span className="sr-only">{t.fix}</span>
           </dt>
           <dd className="leading-relaxed text-muted-foreground">
             {fixIsCode ? (

@@ -1,5 +1,6 @@
 import type { ComponentType, SVGProps } from "react"
 import { Separator } from "@/components/ui/separator"
+import { useMessages } from "@/i18n/messages"
 
 interface CaseHeaderProps {
   title: string
@@ -25,13 +26,14 @@ export function CaseHeader({
   company,
   facts,
 }: CaseHeaderProps) {
+  const t = useMessages().case
   return (
     <header>
       {Logo ? (
         <Logo
           className={`${logoClassName} w-auto text-muted-foreground`}
           role="img"
-          aria-label={company ? `${company} logo` : undefined}
+          aria-label={company ? t.logoOf(company) : undefined}
         />
       ) : (
         company && (

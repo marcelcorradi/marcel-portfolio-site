@@ -1,6 +1,7 @@
 import { useState } from "react"
 import { CaseImage } from "@/components/case-image"
 import { cn } from "@/lib/utils"
+import { useMessages } from "@/i18n/messages"
 
 export interface SwitchOption {
   /** Control label, e.g. "Light". */
@@ -34,11 +35,12 @@ export function CaseImageSwitch({
   const [index, setIndex] = useState(0)
   const active = options[index]
 
+  const t = useMessages().case
   return (
     <figure className="my-10">
       <div
         role="tablist"
-        aria-label="Variant"
+        aria-label={t.variant}
         className="mb-4 inline-flex rounded-full border border-border p-0.5"
       >
         {options.map((option, i) => (

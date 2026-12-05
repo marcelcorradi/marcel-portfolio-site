@@ -3,6 +3,8 @@ import { ArrowRight, ArrowUpRight, Download } from "lucide-react"
 import { Badge } from "@/components/ui/badge"
 import { Button } from "@/components/ui/button"
 import type { Tool } from "@/content/tools"
+import { useLocalePath } from "@/i18n/paths"
+import { useMessages } from "@/i18n/messages"
 
 /**
  * One tool on /tools, laid out as a spec line rather than a card: identity on
@@ -15,6 +17,8 @@ import type { Tool } from "@/content/tools"
  */
 export function ToolRow({ name, kind, description, action, slug }: Tool) {
   const ActionIcon = action.download ? Download : ArrowUpRight
+  const t = useMessages().tools
+  const path = useLocalePath()
 
   return (
     <li className="grid gap-4 py-8 sm:grid-cols-[11rem_1fr] sm:gap-x-8 lg:grid-cols-[11rem_1fr_auto] lg:items-start">
@@ -26,7 +30,7 @@ export function ToolRow({ name, kind, description, action, slug }: Tool) {
           <span className="font-mono text-xs uppercase tracking-wide text-muted-foreground">
             {kind}
           </span>
-          <Badge variant="secondary">Free</Badge>
+          <Badge variant="secondary">{t.free}</Badge>
         </div>
       </div>
 
@@ -42,10 +46,10 @@ export function ToolRow({ name, kind, description, action, slug }: Tool) {
           </a>
         </Button>
         <Link
-          to={`/cases/${slug}`}
+          to={path(`/cases/${slug}`)}
           className="group inline-flex items-center gap-1 rounded-sm text-sm font-medium text-muted-foreground transition-colors hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
         >
-          How I built it
+          {t.howBuilt}
           <ArrowRight className="size-4 transition-transform group-hover:translate-x-0.5" />
         </Link>
       </div>

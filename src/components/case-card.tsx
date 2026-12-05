@@ -2,6 +2,8 @@ import type { ComponentType, SVGProps } from "react"
 import { Link } from "react-router"
 import { ArrowRight } from "lucide-react"
 import { ProjectLogo } from "@/components/project-logo"
+import { useLocalePath } from "@/i18n/paths"
+import { useMessages } from "@/i18n/messages"
 
 export interface CaseCardData {
   name: string
@@ -25,9 +27,11 @@ export function CaseCard({
   logo,
   logoClassName,
 }: CaseCardData) {
+  const path = useLocalePath()
+  const t = useMessages().work
   return (
     <Link
-      to={`/cases/${slug}`}
+      to={path(`/cases/${slug}`)}
       className="group flex h-full flex-col rounded-xl border border-border bg-card p-5 transition-colors hover:border-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
     >
       {/* Logo on top, on its own — works for wide wordmarks and square marks.
@@ -60,7 +64,7 @@ export function CaseCard({
           from sm up, where cards share a row and the misalignment shows; stacked
           on mobile it would strand the link at the bottom of a tall card. */}
       <span className="mt-5 inline-flex items-center gap-1 text-sm font-medium text-muted-foreground transition-colors group-hover:text-primary sm:mt-auto sm:pt-5">
-        View case
+        {t.viewCase}
         <ArrowRight className="size-4 transition-transform group-hover:translate-x-0.5" />
       </span>
     </Link>

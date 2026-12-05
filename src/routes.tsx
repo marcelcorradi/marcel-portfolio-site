@@ -36,6 +36,20 @@ export const routes: RouteObject[] = [
         path: "/design-audit/privacy",
         lazy: page(() => import("./pages/DesignAuditPrivacy")),
       },
+
+      // Portuguese (decided 2026-12-05). The same pages: RootLayout reads the
+      // language from the /pt prefix, and the pages resolve the Portuguese
+      // slugs back to the English keys (src/i18n/paths.ts). The segment names
+      // here must match src/i18n/slugs.ts.
+      { path: "/pt", element: <Home /> },
+      { path: "/pt/cases/:slug", lazy: page(() => import("./pages/CasePage")) },
+      { path: "/pt/ferramentas", lazy: page(() => import("./pages/Tools")) },
+      { path: "/pt/servicos", lazy: page(() => import("./pages/Services")) },
+      {
+        path: "/pt/servicos/:slug",
+        lazy: page(() => import("./pages/ServicePage")),
+      },
+
       // Anything else: a typo, a stale link, or a deep link to a case that
       // no longer exists. Must stay last.
       { path: "*", lazy: page(() => import("./pages/NotFound")) },

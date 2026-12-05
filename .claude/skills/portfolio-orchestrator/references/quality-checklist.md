@@ -25,6 +25,12 @@ For each item, either confirm it passes or flag it. If it fails, fix it or route
 - [ ] **Accessible** — Sufficient color contrast, visible keyboard focus, semantic structure, reduced-motion respected. (Marcel specializes in accessibility audits — the site must practice what he preaches.)
 - [ ] **Navigation clarity** — A visitor can find cases and contact without hunting. No dead ends.
 
+## Both languages (since 2026-12-05)
+
+- [ ] **The Portuguese says the same thing** — Every English change on the page has its Portuguese, in Marcel's voice (pt-br-guide.md), not a literal translation. `npm run build` passes, which means `check-i18n`, `check-anchors` (both languages) and the typed dictionary all agree.
+- [ ] **Links stay in the language** — On a `/pt/` page, every internal link lands on another `/pt/` page (code writes English paths and localizes them; see portfolio-seo → "Two languages").
+- [ ] **The switch works** — EN | PT in the nav leads to the same page in the other language.
+
 ## Home-specific
 
 - [ ] **Hook in the first screen** — Name, what he does, and why he's worth reading, above the fold.

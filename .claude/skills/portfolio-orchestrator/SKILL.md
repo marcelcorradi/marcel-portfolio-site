@@ -23,7 +23,10 @@ Read the request and decide which specialist skill handles it. Many real tasks n
 | Building/styling a page or component, layout, visual design, shadcn setup, tokens, colors | **portfolio-design** |
 | A full page from scratch (e.g. "build the home") | **portfolio-content** first (what it says), then **portfolio-design** (how it looks) |
 | Search visibility: ranking, indexing, Search Console, page titles/descriptions, share cards, schema, sitemap, robots, an SEO audit, **or adding any new route** | **portfolio-seo** (it proposes; titles and descriptions are then written by portfolio-content) |
+| Translating or updating the Portuguese version, or any English copy change (which needs its Portuguese in the same commit) | **portfolio-content**, with its [PT-BR guide](../portfolio-content/references/pt-br-guide.md); new Portuguese titles or slugs through **portfolio-seo** |
 | Site setup, Vite/build config, GitHub Pages deploy | Handle directly per project-decisions.md (no specialist skill yet) |
+
+**The site is bilingual (2026-12-05).** English is the source; Brazilian Portuguese lives under `/pt/` and Claude keeps it current. Any change to English words a visitor reads (a case, a service, a card, an interface string, a caption) ships with its Portuguese **in the same commit**, then `node scripts/check-i18n.mjs --stamp <file>`. The build fails otherwise. Never stamp a file whose Portuguese was not updated.
 
 Invoke the specialist skill via the Skill tool. Give it the project context it needs (which page, which case, the relevant decisions) so it doesn't re-derive everything.
 

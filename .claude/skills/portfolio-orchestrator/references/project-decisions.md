@@ -14,7 +14,11 @@ Neither audience replaces the other.
 
 **Core differentiator (must come through everywhere):** a Product Designer who owns the technical foundation of design systems (design tokens, component architecture, governance) *and* builds real products/tools with AI coding independently (CS background). He bridges design and engineering.
 
-**Language: English** (decided 2026-07-24). Site is in English even for Brazilian roles — signals reach and fits distributed/product teams. May add PT later; start EN-only.
+**Languages: English + Brazilian Portuguese** (EN decided 2026-07-24; PT added 2026-12-05).
+English stays the source and the default (`x-default`): it signals reach and fits
+distributed/product teams. The Portuguese version serves Brazilian companies hiring the
+services, and Marcel asked for it to cover the whole site at once rather than after measuring
+in Search Console. Claude translates and keeps it current. See "Languages" below.
 
 **Positioning / recruiter target:** lead with **Design Systems** (his metric-rich strength) while making clear he also operates as a full **Product Designer**. The CS + builds-with-AI angle is the tempering differentiator, not the headline.
 
@@ -42,16 +46,47 @@ Neither audience replaces the other.
   `content-drafts/services.md`. Every service page
   offers two formats (advisory and hands-on) and uses the published cases as proof. Content is
   in `src/content/services.ts` (typed, like `tools.ts`: the pages are structured and the
-  case frontmatter parser only reads flat fields). **English now, Portuguese in a
-  second phase** (`/pt/...` with hreflang, after measuring in Search Console). Generic hiring
+  case frontmatter parser only reads flat fields). Portuguese went live with the rest
+  of the site's PT version (2026-12-05, see "Languages"), not as a separate later phase. Generic hiring
   searches belong to marketplaces, so the realistic SEO targets are the new niches (AI-ready
   design systems, Figma tokens to code, skills/MCP for a DS) plus converting visitors sent from
   LinkedIn and referrals.
   **Contact on service pages is email only**, with a subject naming the service. **No WhatsApp
   number anywhere on the site**: Marcel chose this to avoid spam from scraped numbers, and he
-  hands WhatsApp over by email to real leads. Revisit with a separate WhatsApp Business number
-  in the PT phase. Plan of record: phases SEO proposal → content (section by section, AI-ready
+  hands WhatsApp over by email to real leads. A separate WhatsApp Business number for the PT
+  version is still open: not added on 2026-12-05, Marcel decides. Plan of record: phases SEO proposal → content (section by section, AI-ready
   page first) → design → SEO wiring (`listRoutes()`, schema) → off-site.
+
+## Languages (decided 2026-12-05)
+
+The whole site exists in English and Brazilian Portuguese, except the Design Audit privacy
+policy (English only). Decisions, all Marcel's on 2026-12-05:
+
+- **URLs: `/pt/` prefix with translated slugs**, in one table (`src/i18n/slugs.ts`): `/pt/`,
+  `/pt/ferramentas`, `/pt/servicos/<slug-pt>`, `/pt/cases/<slug>` (case slugs are names, so
+  they stay). Frozen once live. Proposal and reasons: `content-drafts/pt-slugs.md`.
+- **Everything at once**: Home, services, tools and all eight cases.
+- **Jargon as the Brazilian market says it**: design system, tokens, handoff, Design Ops and
+  the like stay in English (glossary in portfolio-content's `pt-br-guide.md`).
+- **Review**: Marcel reviews the whole translation in one PR (`feat/pt-br`), commit by commit
+  if he wants.
+
+How it is built (no i18n library): the URL decides the language (`localeOfPath`), English
+paths are localized on the way out (`src/i18n/paths.ts`), interface strings live in a typed
+dictionary (`src/i18n/messages/en.ts` → `pt.ts`, a missing key fails `tsc`), structured
+content has a Portuguese twin with the same type (`services.pt.ts`, `case-cards.pt.ts`,
+`toolsPt` in `tools.ts`), cases have `src/content/cases/pt/<slug>.md`, and the case visuals
+write every caption and anchor as `tr(en, pt)`. hreflang, `<html lang>`, `og:locale` and the
+sitemap alternates come from the prerender.
+
+**Keeping it current is enforced, not remembered.** `scripts/check-i18n.mjs` (first step of
+`npm run build`) fails when an English source changed since its Portuguese was last stamped,
+when a case has no twin, or when PT slugs collide; `check-anchors.mjs` checks both languages.
+So an English edit without its Portuguese blocks the deploy. That is accepted on purpose:
+it is the guarantee that the two never drift. Rule for every skill: English and Portuguese
+change in the same commit, then `--stamp`.
+
+No automatic redirect by browser language; the EN | PT switch in the nav is the way across.
 
 ## Two types of case study
 
@@ -129,6 +164,10 @@ indigo tokens in `src/index.css`. Routing via react-router v7. Cases load from
 - **Case visuals are data-driven** — one file per case in `src/content/case-visuals/<slug>.tsx` +
   a line in `index.ts`. A case with no entry renders as prose, which is a valid state.
 - Contrast verified WCAG AA in both themes.
+
+- **Portuguese version (2026-12-05, branch `feat/pt-br`, awaiting Marcel's review).** Whole
+  site in PT-BR under `/pt/`, plus the build checks that keep it in step. To approve: the
+  slugs and titles in `content-drafts/pt-slugs.md`, and the tone of each case.
 
 **OPEN, roughly in priority order:**
 1. **SEO (2026-09-25).** Owned by the `portfolio-seo` skill; the audit and its status are

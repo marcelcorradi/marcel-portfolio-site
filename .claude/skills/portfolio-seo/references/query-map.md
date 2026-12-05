@@ -37,7 +37,7 @@ before editing this table. Marcel can still revise any of them.
 Google truncates by pixel width (~600 px), so on the longer titles the suffix is what gets
 cut, and the query terms up front survive.
 
-## Services (APPROVED by Marcel 2026-12-05, built, not deployed yet)
+## Services (APPROVED by Marcel 2026-12-05, live since 2026-12-05)
 
 The live values are in `src/content/services.ts` (`seoTitle`, `seoDescription`, and
 `servicesHub`). Check there before editing this table.

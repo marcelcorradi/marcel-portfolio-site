@@ -22,7 +22,7 @@ famílias de busca: cargo/serviço, cliente + tema, nome das ferramentas.
 | M2 Imagens grandes | **Aberto, de propósito.** A resolução cheia serve à ampliação no clique e às matrizes a 160%. `srcset` custa variantes das 81 imagens pra ganhar num indicador que já passa |
 | M3 JS num chunk só | **Feito.** Páginas fora da Home viraram chunks. Principal: 707 KB → 195 KB |
 | M4 Case de protótipos | **Decisão sua** (a página de Product Design usa Atomic Colors e Radar do Scoop como prova) |
-| M5 "Work with me" | **Feito (2026-12-05), falta deploy.** `/services` + 4 páginas de serviço |
+| M5 "Work with me" | **Feito e no ar (2026-12-05).** `/services` + 4 páginas de serviço |
 | M6 Descrições | **Feito**, junto com A1 |
 | M7 Prioridade da foto do hero | **Feito** (`fetchPriority="high"`) |
 | M8 Comentário errado | **Resolvido.** O script foi substituído |

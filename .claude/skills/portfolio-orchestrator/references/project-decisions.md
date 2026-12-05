@@ -34,7 +34,7 @@ Neither audience replaces the other.
   six published cases carry the differentiator better than a page about himself, so a full
   About is reinforcement rather than foundation. The Home's short About now owns `#about`
   and the nav points there. Reopen this if that copy starts feeling thin.
-- **Services (decided 2026-12-05, in progress).** A hub plus one page per service, so each
+- **Services (decided 2026-12-05, live the same day).** A hub plus one page per service, so each
   service has its own URL to rank:
   `/services` (hub), `/services/design-system-consulting`, `/services/design-tokens-component-libraries`,
   `/services/ai-ready-design-systems`, `/services/product-design-ai-prototyping`. Slugs and titles
@@ -155,7 +155,7 @@ it ships. **Atomic Colors is free but NOT open source**, and **Figma Make does n
 anymore** (Claude Code + its own repo, deployed on Cloudflare). Facts and Marcel's own words:
 `content-drafts/free-tools.md`.
 
-- **Services built (2026-12-05), not deployed until Marcel reviews.** `/services` hub +
+- **Services live (2026-12-05).** `/services` hub +
   four pages (`src/pages/Services.tsx`, `ServicePage.tsx`, blocks in
   `src/components/service-blocks.tsx`, copy in `src/content/services.ts`). "Services" in the
   nav; the Home's "What I do" and Contact link to them; every case ends with a "Need this for

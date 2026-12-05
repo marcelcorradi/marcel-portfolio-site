@@ -41,7 +41,7 @@ English only for now.
 - Price shown or not (default: not shown, invite a conversation).
 - Contact email for projects: the current `marcelcorradi@hotmail.com` or another one.
 
-## Review before deploy (written 2026-12-05 without Marcel's input, by his request)
+## Written without Marcel's input (2026-12-05); he reviewed the site and approved the push
 
 Marcel asked to run every phase and review on the site at the end. These lines are not
 from a case or from him, so confirm or change them in `src/content/services.ts`:

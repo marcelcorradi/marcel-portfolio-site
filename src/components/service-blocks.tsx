@@ -5,6 +5,9 @@ import { ContactButtons } from "@/components/contact-buttons"
 import { CaseCard } from "@/components/case-card"
 import { getCaseCard } from "@/content/case-cards"
 import { projectMailto } from "@/content/contact"
+import { useLocale } from "@/i18n/locale"
+import { localizePath } from "@/i18n/paths"
+import { useMessages } from "@/i18n/messages"
 import type {
   ServiceFaq as Faq,
   ServiceFormat,
@@ -122,10 +125,11 @@ export function ServiceFormats({
 
 /** Published cases as proof, on the same card the Home uses. */
 export function ServiceProofGrid({ items }: { items: ServiceProof[] }) {
+  const locale = useLocale()
   return (
     <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
       {items.map(({ slug, fact }) => {
-        const card = getCaseCard(slug)
+        const card = getCaseCard(slug, locale)
         if (!card) return null
         return <CaseCard key={slug} {...card} description={fact} tags={[]} />
       })}
@@ -177,6 +181,8 @@ export function ServiceFaqList({ items }: { items: Faq[] }) {
  * (see src/content/contact.ts).
  */
 export function ServiceCta({ subject }: { subject: string }) {
+  const locale = useLocale()
+  const t = useMessages().services
   return (
     <section
       id="start"
@@ -188,32 +194,34 @@ export function ServiceCta({ subject }: { subject: string }) {
           id="start-heading"
           className="text-2xl font-semibold tracking-tight text-foreground"
         >
-          Tell me about your project
+          {t.ctaHeading}
         </h2>
         <span className="inline-flex items-center gap-2 rounded-full border border-border px-3 py-1 text-xs font-medium text-muted-foreground">
           <span className="size-2 rounded-full bg-emerald-500" aria-hidden="true" />
-          Taking new projects
+          {t.ctaBadge}
         </span>
       </div>
       <p className="mt-4 max-w-xl leading-relaxed text-muted-foreground">
-        Email works best. Tell me what you are building, what is not working
-        today, and when you need it. The email opens with those questions
-        already in it.
+        {t.ctaText}
       </p>
 
       <ContactButtons
-        emailHref={projectMailto(subject)}
-        emailLabel="Email me about a project"
+        emailHref={projectMailto(subject, locale)}
+        emailLabel={t.ctaEmail}
       />
     </section>
   )
 }
 
-/** A quiet text link with the arrow the rest of the site uses. */
+/**
+ * A quiet text link with the arrow the rest of the site uses. `to` is an
+ * English path: it is localized here, for the page's language.
+ */
 export function ArrowLink({ to, children }: { to: string; children: ReactNode }) {
+  const locale = useLocale()
   return (
     <Link
-      to={to}
+      to={localizePath(to, locale)}
       className="group inline-flex items-center gap-1 rounded-sm text-sm font-medium text-muted-foreground transition-colors hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
     >
       {children}

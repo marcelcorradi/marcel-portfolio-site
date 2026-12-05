@@ -1,5 +1,7 @@
 import type { CaseCardData } from "@/components/case-card"
 import { OnflyLogo, WhirlpoolLogo, EsferaLogo } from "@/components/brand-logos"
+import type { Locale } from "@/i18n/locale"
+import { caseCardsPt } from "./case-cards.pt"
 
 /**
  * Card tags follow the course's two-kind split, and nothing else goes in:
@@ -21,6 +23,8 @@ import { OnflyLogo, WhirlpoolLogo, EsferaLogo } from "@/components/brand-logos"
  *
  * Keep the vocabulary closed: the same capability uses the same words on every
  * card, so "Design Tokens" is never "Design Systems" one card over.
+ *
+ * Portuguese: case-cards.pt.ts, by slug. Edit both in the same commit.
  */
 
 export const designSystems: CaseCardData[] = [
@@ -99,10 +103,26 @@ export const builtWithAI: CaseCardData[] = [
   },
 ]
 
+function translate(card: CaseCardData, locale: Locale): CaseCardData {
+  if (locale === "en") return card
+  const pt = caseCardsPt[card.slug]
+  if (!pt) throw new Error(`case-cards.pt.ts has no card for ${card.slug}`)
+  return { ...card, ...pt }
+}
+
+/** The Home's two groups, in the page's language. */
+export function getCaseCards(locale: Locale = "en") {
+  return {
+    designSystems: designSystems.map((c) => translate(c, locale)),
+    builtWithAI: builtWithAI.map((c) => translate(c, locale)),
+  }
+}
+
 /**
  * The Home's card for a case, by slug. The services pages show the same card
  * as proof, so a case's logo and context line live in one place.
  */
-export function getCaseCard(slug: string): CaseCardData | undefined {
-  return [...designSystems, ...builtWithAI].find((c) => c.slug === slug)
+export function getCaseCard(slug: string, locale: Locale = "en"): CaseCardData | undefined {
+  const card = [...designSystems, ...builtWithAI].find((c) => c.slug === slug)
+  return card && translate(card, locale)
 }

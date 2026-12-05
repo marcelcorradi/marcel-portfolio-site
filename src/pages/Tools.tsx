@@ -5,7 +5,9 @@ import { SiteFooter } from "@/components/site-footer"
 import { ToolRow } from "@/components/tool-row"
 import { Button } from "@/components/ui/button"
 import { usePageMeta } from "@/lib/use-page-meta"
-import { SUPPORT_EMAIL, tools } from "@/content/tools"
+import { SUPPORT_EMAIL, getTools } from "@/content/tools"
+import { useLocale } from "@/i18n/locale"
+import { useMessages } from "@/i18n/messages"
 import { toolsSchema } from "@/lib/structured-data"
 
 /**
@@ -16,12 +18,14 @@ import { toolsSchema } from "@/lib/structured-data"
  * in Portuguese, not a design tool, and it lives on the Home as a case.
  */
 export default function Tools() {
+  const locale = useLocale()
+  const { meta, tools: t } = useMessages()
+  const tools = getTools(locale)
   usePageMeta({
-    title: "Free design system tools",
-    description:
-      "Free tools for design systems work: a Chrome extension that audits a UI against WCAG, a semantic colour palette generator, a Figma spec plugin and a portfolio kit.",
+    title: meta.toolsTitle,
+    description: meta.toolsDescription,
     path: "/tools",
-    schema: toolsSchema(),
+    schema: toolsSchema(locale),
   })
 
   return (
@@ -32,16 +36,12 @@ export default function Tools() {
       <main className="mx-auto max-w-5xl px-6 pb-24 pt-28 sm:pt-32">
         <header className="max-w-2xl">
           <p className="font-mono text-xs uppercase tracking-wide text-muted-foreground">
-            My tools
+            {t.eyebrow}
           </p>
           <h1 className="mt-3 text-3xl font-semibold tracking-tight text-foreground sm:text-4xl">
-            Tools I built, free to use
+            {t.title}
           </h1>
-          <p className="mt-4 leading-relaxed text-muted-foreground">
-            I would rather show what my tools are worth by giving them away. These
-            are the ones I built for design work, each with the case that explains
-            how.
-          </p>
+          <p className="mt-4 leading-relaxed text-muted-foreground">{t.intro}</p>
         </header>
 
         <ul className="mt-12 divide-y divide-border border-y border-border">
@@ -62,6 +62,7 @@ function SupportBlock() {
   const [copied, setCopied] = useState(false)
   const [failed, setFailed] = useState(false)
   const timer = useRef<number | undefined>(undefined)
+  const t = useMessages().tools
 
   useEffect(() => () => window.clearTimeout(timer.current), [])
 
@@ -86,27 +87,25 @@ function SupportBlock() {
         id="support-heading"
         className="text-lg font-semibold tracking-tight text-foreground"
       >
-        Support the tools
+        {t.supportHeading}
       </h2>
       <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-        They are free, with nothing locked behind a payment. If one of them helps
-        your work, you can support it by sending any amount via PayPal to this
-        email:
+        {t.supportText}
       </p>
       <p className="mt-4 break-all font-mono text-sm text-foreground">
         {SUPPORT_EMAIL}
       </p>
       <Button variant="outline" size="sm" className="mt-4" onClick={copy}>
-        {copied ? "Copied" : "Copy PayPal email"}
+        {copied ? t.copied : t.copy}
         {copied ? <Check data-icon="inline-end" /> : <Copy data-icon="inline-end" />}
       </Button>
       {/* Announces the result to screen readers; the button label alone changes
           silently. */}
       <p aria-live="polite" className="mt-2 text-xs text-muted-foreground">
         {failed
-          ? "Could not copy the email. Please copy it manually."
+          ? t.copyFailed
           : copied
-            ? "PayPal email copied to the clipboard."
+            ? t.copiedAnnounce
             : ""}
       </p>
     </section>

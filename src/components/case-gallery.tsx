@@ -9,6 +9,7 @@ import {
 } from "@/components/ui/carousel"
 import { CaseImage } from "@/components/case-image"
 import { cn } from "@/lib/utils"
+import { useMessages } from "@/i18n/messages"
 
 export interface GalleryItem {
   src: string
@@ -79,6 +80,7 @@ export function CaseGallery({
   /** Caps the image width for narrow exports, e.g. "mx-auto max-w-md". */
   className?: string
 }) {
+  const t = useMessages().case
   const [api, setApi] = useState<CarouselApi>()
   const [current, setCurrent] = useState(0)
   const [height, setHeight] = useState<number>()
@@ -127,7 +129,7 @@ export function CaseGallery({
       {variants && variants.length > 1 && (
         <div
           role="tablist"
-          aria-label="Viewport"
+          aria-label={t.viewport}
           className="mb-4 inline-flex rounded-full border border-border p-0.5"
         >
           {variants.map((v, index) => (
@@ -228,7 +230,7 @@ export function CaseGallery({
           <CarouselPrevious className="static translate-y-0" />
           <CarouselNext className="static translate-y-0" />
 
-          <div className="flex gap-1.5" role="tablist" aria-label="Steps">
+          <div className="flex gap-1.5" role="tablist" aria-label={t.steps}>
             {slides.map((item, index) => (
               <button
                 key={item.src}

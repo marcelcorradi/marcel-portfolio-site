@@ -12,7 +12,14 @@
  *
  * The slug is the URL. It is frozen once live: renaming one loses what it has
  * earned in search (see the portfolio-seo skill).
+ *
+ * Portuguese: services.pt.ts, same shape and the same English slugs as keys.
+ * Every edit here goes there too, in the same commit (scripts/check-i18n.mjs
+ * fails the build otherwise). Read the copy through the getters at the bottom.
  */
+
+import type { Locale } from "@/i18n/locale"
+import { engagementStepsPt, servicesHubPt, servicesPt } from "./services.pt"
 
 export interface ServiceItem {
   title: string
@@ -20,7 +27,8 @@ export interface ServiceItem {
 }
 
 export interface ServiceFormat {
-  label: "Advisory" | "Hands-on"
+  /** "Advisory" or "Hands-on", in the page's language. */
+  label: string
   summary: string
   items: string[]
 }
@@ -468,8 +476,18 @@ export const services: Service[] = [
   },
 ]
 
+export interface ServicesHub {
+  seoTitle: string
+  seoDescription: string
+  eyebrow: string
+  title: string
+  intro: string
+  formats: [ServiceFormat, ServiceFormat]
+  credentials: string
+}
+
 /** The hub page, /services. */
-export const servicesHub = {
+export const servicesHub: ServicesHub = {
   seoTitle: "Design system and product design services",
   seoDescription:
     "Design system consulting and hands-on work: AI-ready design systems, design tokens and component libraries, audits, and product design with prototypes in code.",
@@ -498,10 +516,10 @@ export const servicesHub = {
         "Flows, interfaces and prototypes in code",
       ],
     },
-  ] as [ServiceFormat, ServiceFormat],
+  ],
   credentials:
     "13+ years in tech, a Computer Science degree, and design systems for Whirlpool, Onfly and Santander's Esfera.",
-} as const
+}
 
 /** The same four steps on every services page: a real sequence, so numbered. */
 export const engagementSteps: ServiceItem[] = [
@@ -527,8 +545,39 @@ export const engagementSteps: ServiceItem[] = [
   },
 ]
 
-export function getService(slug: string): Service | undefined {
-  return services.find((s) => s.slug === slug)
+/**
+ * The Portuguese list must mirror this one: same services, same order, same
+ * proof and related slugs. Checked when the module loads, so the build's server
+ * render fails on a mismatch instead of shipping a half-translated page.
+ */
+function assertMirrors(en: Service[], pt: Service[]) {
+  const shape = (list: Service[]) =>
+    JSON.stringify(
+      list.map((s) => [s.slug, s.related, s.proof.items.map((p) => p.slug), s.faq.length]),
+    )
+  if (shape(en) !== shape(pt)) {
+    throw new Error(
+      "services.pt.ts does not mirror services.ts (slugs, order, proof, related or FAQ count). Translate the change.",
+    )
+  }
+}
+assertMirrors(services, servicesPt)
+
+export function getServices(locale: Locale = "en"): Service[] {
+  return locale === "pt" ? servicesPt : services
+}
+
+export function getServicesHub(locale: Locale = "en"): ServicesHub {
+  return locale === "pt" ? servicesHubPt : servicesHub
+}
+
+export function getEngagementSteps(locale: Locale = "en"): ServiceItem[] {
+  return locale === "pt" ? engagementStepsPt : engagementSteps
+}
+
+/** By English slug. */
+export function getService(slug: string, locale: Locale = "en"): Service | undefined {
+  return getServices(locale).find((s) => s.slug === slug)
 }
 
 /**
@@ -547,7 +596,10 @@ const CASE_SERVICE: Record<string, string> = {
   "radar-do-scoop": "product-design-ai-prototyping",
 }
 
-export function getServiceForCase(caseSlug: string): Service | undefined {
+export function getServiceForCase(
+  caseSlug: string,
+  locale: Locale = "en",
+): Service | undefined {
   const slug = CASE_SERVICE[caseSlug]
-  return slug ? getService(slug) : undefined
+  return slug ? getService(slug, locale) : undefined
 }

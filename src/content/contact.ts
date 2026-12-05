@@ -7,6 +7,9 @@
  * Marcel hands WhatsApp over by email to real leads.
  */
 
+import { messages } from "@/i18n/messages"
+import type { Locale } from "@/i18n/locale"
+
 export const EMAIL = "marcelcorradi@hotmail.com"
 export const LINKEDIN = "https://www.linkedin.com/in/marcel-c-84b26931/"
 
@@ -15,15 +18,7 @@ export const LINKEDIN = "https://www.linkedin.com/in/marcel-c-84b26931/"
  * Marcel can tell where a lead came from, and the body is the short brief the
  * page asks for, ready to fill in.
  */
-export function projectMailto(subject: string): string {
-  const body = [
-    "Hi Marcel,",
-    "",
-    "Company:",
-    "What we are building:",
-    "What is not working today:",
-    "Timeline:",
-    "",
-  ].join("\n")
+export function projectMailto(subject: string, locale: Locale = "en"): string {
+  const body = messages[locale].contact.mailtoBody.join("\n")
   return `mailto:${EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`
 }

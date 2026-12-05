@@ -1,17 +1,18 @@
 import { createContext, useContext, useEffect } from "react"
+import { HTML_LANG, OG_LOCALE, useLocale, type Locale } from "@/i18n/locale"
+import { hasPtVersion, localizePath } from "@/i18n/paths"
+import { messages } from "@/i18n/messages"
 
 /** Canonical origin. Absolute URLs are required by Open Graph. */
 export const SITE_URL = "https://marcelcorradi.com"
 export const SITE_NAME = "Marcel Corradi"
 
-/**
+/*
  * Titles end in "· Marcel Corradi". A middle dot, never a dash: dashes joining
  * text are banned in anything the site ships, and the prerender fails the build
- * if one appears in a title.
+ * if one appears in a title. The default title and description, in both
+ * languages, are in src/i18n/messages.
  */
-const DEFAULT_TITLE = `Product Designer for Design Systems · ${SITE_NAME}`
-const DEFAULT_DESCRIPTION =
-  "Product Designer specialized in Design Systems, with a Computer Science degree. Design systems for Onfly, Whirlpool and Esfera, plus five products built end to end."
 /** 1200×630 raster card. Unfurlers ignore SVG, so this is never the favicon. */
 export const DEFAULT_IMAGE = `${SITE_URL}/og-default.png`
 
@@ -40,7 +41,11 @@ export interface PageMeta {
   description?: string
   /** Absolute URL, already resolved via resolveCoverUrl. */
   image?: string
-  /** Path only, e.g. "/cases/design-audit". Becomes the canonical + og:url. */
+  /**
+   * The English path, e.g. "/cases/design-audit", whatever the page's language.
+   * Localized here into the canonical and og:url, and used to find the page's
+   * twin in the other language for hreflang.
+   */
   path?: string
   /** Cases are articles; everything else is a website. */
   type?: "website" | "article"
@@ -55,6 +60,12 @@ export interface PageMeta {
 }
 
 /** Every tag value a page needs, computed once for the browser and the build. */
+export interface Alternate {
+  /** "en", "pt-BR" or "x-default". */
+  hreflang: string
+  href: string
+}
+
 export interface ResolvedMeta {
   title: string
   description: string
@@ -63,17 +74,43 @@ export interface ResolvedMeta {
   type: "website" | "article"
   noIndex: boolean
   schema: object[]
+  /** The html lang attribute. */
+  lang: string
+  ogLocale: string
+  ogLocaleAlternate: string
+  /** hreflang links, empty for a page with no twin or one kept out of search. */
+  alternates: Alternate[]
 }
 
-export function resolveMeta(meta: PageMeta): ResolvedMeta {
+export function resolveMeta(meta: PageMeta, locale: Locale = "en"): ResolvedMeta {
+  const strings = messages[locale].meta
+  const enPath = meta.path ?? "/"
+  const noIndex = meta.noIndex ?? false
+  const other: Locale = locale === "en" ? "pt" : "en"
+
+  // Both versions point at each other and at the English as the default. Only
+  // for indexable pages that exist in both languages.
+  const alternates: Alternate[] =
+    !noIndex && hasPtVersion(enPath)
+      ? [
+          { hreflang: HTML_LANG.en, href: SITE_URL + enPath },
+          { hreflang: HTML_LANG.pt, href: SITE_URL + localizePath(enPath, "pt") },
+          { hreflang: "x-default", href: SITE_URL + enPath },
+        ]
+      : []
+
   return {
-    title: meta.title ? `${meta.title} · ${SITE_NAME}` : DEFAULT_TITLE,
-    description: meta.description ?? DEFAULT_DESCRIPTION,
-    url: SITE_URL + (meta.path ?? "/"),
+    title: `${meta.title ?? strings.defaultTitle} · ${SITE_NAME}`,
+    description: meta.description ?? strings.defaultDescription,
+    url: SITE_URL + localizePath(enPath, locale),
     image: meta.image ?? DEFAULT_IMAGE,
     type: meta.type ?? "website",
-    noIndex: meta.noIndex ?? false,
+    noIndex,
     schema: meta.schema ?? [],
+    lang: HTML_LANG[locale],
+    ogLocale: OG_LOCALE[locale],
+    ogLocaleAlternate: OG_LOCALE[other],
+    alternates,
   }
 }
 
@@ -112,6 +149,28 @@ function setTag(
   }
 }
 
+/** Replace the hreflang links, and put the old ones back on cleanup. */
+function setAlternates(alternates: Alternate[]): () => void {
+  const previous = [
+    ...document.head.querySelectorAll<HTMLLinkElement>('link[rel="alternate"][hreflang]'),
+  ]
+  previous.forEach((link) => link.remove())
+
+  const created = alternates.map(({ hreflang, href }) => {
+    const link = document.createElement("link")
+    link.rel = "alternate"
+    link.hreflang = hreflang
+    link.href = href
+    document.head.appendChild(link)
+    return link
+  })
+
+  return () => {
+    created.forEach((link) => link.remove())
+    previous.forEach((link) => document.head.appendChild(link))
+  }
+}
+
 function setCanonical(href: string): () => void {
   const existing = document.head.querySelector<HTMLLinkElement>(
     'link[rel="canonical"]',
@@ -144,12 +203,16 @@ function setCanonical(href: string): () => void {
  * one page's title or noindex behind on the next.
  */
 export function usePageMeta(meta: PageMeta) {
-  const resolved = resolveMeta(meta)
+  const locale = useLocale()
+  const resolved = resolveMeta(meta, locale)
   const collector = useContext(MetaCollectorContext)
   // Server render only: hand the values to the prerender.
   if (collector) collector.meta = resolved
 
-  const { title, description, url, image, type, noIndex } = resolved
+  const { title, description, url, image, type, noIndex, ogLocale, ogLocaleAlternate } =
+    resolved
+  // A string, so the effect below only reruns when the links actually change.
+  const alternatesKey = JSON.stringify(resolved.alternates)
 
   useEffect(() => {
     const previousTitle = document.title
@@ -164,6 +227,9 @@ export function usePageMeta(meta: PageMeta) {
       setTag("property", "og:type", type),
       setTag("property", "og:site_name", SITE_NAME),
       setTag("property", "og:image", image),
+      setTag("property", "og:locale", ogLocale),
+      setTag("property", "og:locale:alternate", ogLocaleAlternate),
+      setAlternates(JSON.parse(alternatesKey) as Alternate[]),
       setTag("name", "twitter:card", "summary_large_image"),
       setTag("name", "twitter:title", title),
       setTag("name", "twitter:description", description),
@@ -176,5 +242,5 @@ export function usePageMeta(meta: PageMeta) {
       document.title = previousTitle
       for (const undo of cleanups) undo()
     }
-  }, [title, description, url, image, type, noIndex])
+  }, [title, description, url, image, type, noIndex, ogLocale, ogLocaleAlternate, alternatesKey])
 }

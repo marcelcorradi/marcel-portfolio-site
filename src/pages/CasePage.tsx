@@ -13,6 +13,9 @@ import { CaseFooterNav } from "@/components/case-footer-nav"
 import { usePageMeta, resolveCoverUrl } from "@/lib/use-page-meta"
 import { caseSchema } from "@/lib/structured-data"
 import { getServiceForCase } from "@/content/services"
+import { useLocale } from "@/i18n/locale"
+import { caseKeyFromParam, useLocalePath } from "@/i18n/paths"
+import { useMessages } from "@/i18n/messages"
 
 /**
  * Split a body into segments at each anchor sentence, so components can sit
@@ -41,20 +44,25 @@ function splitByAnchors(body: string, anchors: string[]): string[] {
 
 export default function CasePage() {
   const { slug } = useParams<{ slug: string }>()
-  const study = slug ? getCaseBySlug(slug) : undefined
+  const locale = useLocale()
+  const t = useMessages().case
+  const path = useLocalePath()
+  // The URL may carry the Portuguese slug: the English one is the key.
+  const key = slug ? caseKeyFromParam(slug, locale) : undefined
+  const study = key ? getCaseBySlug(key, locale) : undefined
 
   // Called before the not-found return: hooks cannot sit behind a branch. An
   // unknown slug gets the site defaults plus noindex, so a bad case URL is
   // never indexed as if it were a real page.
   const image = resolveCoverUrl(study?.cover)
   usePageMeta({
-    title: study ? (study.seoTitle ?? study.title) : "Case not found",
+    title: study ? (study.seoTitle ?? study.title) : t.notFound,
     description: study && (study.seoDescription ?? study.summary),
     image,
     path: study && `/cases/${study.slug}`,
     type: "article",
     noIndex: !study,
-    schema: study && caseSchema(study, image),
+    schema: study && caseSchema(study, image, locale),
   })
 
   if (!study) {
@@ -63,13 +71,13 @@ export default function CasePage() {
         <SiteNav />
         <main className="mx-auto max-w-2xl px-6 py-32 text-center">
           <h1 className="text-2xl font-semibold text-foreground">
-            Case not found
+            {t.notFound}
           </h1>
           {/* Sends people to the work on the Home, not to /cases: that route is
               an unstyled stub nothing links to. */}
           <p className="mt-4">
-            <Link to="/#work" className="text-primary hover:underline">
-              See the work
+            <Link to={path("/#work")} className="text-primary hover:underline">
+              {t.seeWork}
             </Link>
           </p>
         </main>
@@ -80,16 +88,16 @@ export default function CasePage() {
 
   // Logo, metrics and figures live per case in src/content/case-visuals.
   // A case with no entry there renders as prose, which is a valid state.
-  const visuals = getCaseVisuals(slug)
+  const visuals = getCaseVisuals(study.slug, locale)
   const inserts = visuals.inserts ?? []
 
   // The scannable TL;DR. A recruiter who reads nothing else should still leave
   // knowing the role, the period, and the outcome.
   const facts = [
-    study.role && { label: "Role", value: study.role },
-    study.timeframe && { label: "When", value: study.timeframe },
-    { label: "Scope", value: study.tags.join(", ") },
-    study.outcome && { label: "Outcome", value: study.outcome },
+    study.role && { label: t.role, value: study.role },
+    study.timeframe && { label: t.when, value: study.timeframe },
+    { label: t.scope, value: study.tags.join(", ") },
+    study.outcome && { label: t.outcome, value: study.outcome },
   ].filter(Boolean) as { label: string; value: string }[]
 
   const sections = getCaseSections(study.body)
@@ -129,7 +137,7 @@ export default function CasePage() {
           ))}
         </article>
 
-        <CaseFooterNav service={getServiceForCase(study.slug)} />
+        <CaseFooterNav service={getServiceForCase(study.slug, locale)} />
       </main>
 
       <SiteFooter />

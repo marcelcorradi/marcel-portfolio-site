@@ -9,7 +9,10 @@ import {
   ServiceSection,
   ServiceSteps,
 } from "@/components/service-blocks"
-import { engagementSteps, services, servicesHub } from "@/content/services"
+import { getEngagementSteps, getServices, getServicesHub } from "@/content/services"
+import { useLocale } from "@/i18n/locale"
+import { useLocalePath } from "@/i18n/paths"
+import { useMessages } from "@/i18n/messages"
 import { usePageMeta } from "@/lib/use-page-meta"
 import { servicesHubSchema } from "@/lib/structured-data"
 
@@ -28,11 +31,16 @@ const clients = [
 ]
 
 export default function Services() {
+  const locale = useLocale()
+  const t = useMessages()
+  const path = useLocalePath()
+  const servicesHub = getServicesHub(locale)
+  const services = getServices(locale)
   usePageMeta({
     title: servicesHub.seoTitle,
     description: servicesHub.seoDescription,
     path: "/services",
-    schema: servicesHubSchema(),
+    schema: servicesHubSchema(locale),
   })
 
   return (
@@ -62,17 +70,17 @@ export default function Services() {
             {clients.map(({ name, logo: Logo, className, slug }) => (
               <li key={slug}>
                 <Link
-                  to={`/cases/${slug}`}
+                  to={path(`/cases/${slug}`)}
                   className="flex h-10 items-center rounded-sm text-muted-foreground transition-colors hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
                 >
-                  <Logo className={`w-auto max-w-[220px] ${className}`} aria-label={`${name} case`} />
+                  <Logo className={`w-auto max-w-[220px] ${className}`} aria-label={t.case.caseOf(name)} />
                 </Link>
               </li>
             ))}
           </ul>
         </div>
 
-        <ServiceSection id="services" title="What I can do for your team">
+        <ServiceSection id="services" title={t.services.whatICanDo}>
           <ul className="mt-8 divide-y divide-border border-y border-border">
             {services.map((service) => (
               <li
@@ -81,7 +89,7 @@ export default function Services() {
               >
                 <h3 className="text-lg font-semibold tracking-tight text-foreground">
                   <Link
-                    to={`/services/${service.slug}`}
+                    to={path(`/services/${service.slug}`)}
                     className="rounded-sm transition-colors hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
                   >
                     {service.name}
@@ -91,22 +99,22 @@ export default function Services() {
                   {service.summary}
                 </p>
                 <div className="sm:col-start-2 lg:col-start-auto lg:pt-1">
-                  <ArrowLink to={`/services/${service.slug}`}>See the service</ArrowLink>
+                  <ArrowLink to={`/services/${service.slug}`}>{t.services.seeService}</ArrowLink>
                 </div>
               </li>
             ))}
           </ul>
         </ServiceSection>
 
-        <ServiceSection id="formats" title="Two ways to work">
+        <ServiceSection id="formats" title={t.services.twoWays}>
           <ServiceFormats formats={servicesHub.formats} />
         </ServiceSection>
 
-        <ServiceSection id="how-it-works" title="How it works">
-          <ServiceSteps steps={engagementSteps} />
+        <ServiceSection id="how-it-works" title={t.services.howItWorks}>
+          <ServiceSteps steps={getEngagementSteps(locale)} />
         </ServiceSection>
 
-        <ServiceCta subject="Project inquiry" />
+        <ServiceCta subject={t.services.inquirySubject} />
       </main>
 
       <SiteFooter />

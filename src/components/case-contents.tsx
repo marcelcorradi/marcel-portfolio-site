@@ -8,6 +8,7 @@ import {
 } from "@/components/ui/sheet"
 import type { CaseSection } from "@/lib/cases"
 import { cn } from "@/lib/utils"
+import { useMessages } from "@/i18n/messages"
 
 /** Track which section is currently in the reading band of the viewport. */
 function useActiveSection(sections: CaseSection[]) {
@@ -58,15 +59,16 @@ function DesktopContents({
   sections: CaseSection[]
   activeId?: string
 }) {
+  const t = useMessages().case
   return (
     <nav
-      aria-label="On this page"
+      aria-label={t.onThisPage}
       className="group pointer-events-none fixed inset-y-0 left-0 z-40 hidden items-center pl-8 xl:flex 2xl:pl-12"
     >
       <div className="pointer-events-auto py-4">
         {/* Named, always: without this the ticks are a puzzle, not a control. */}
         <p className="mb-3 font-mono text-xs uppercase tracking-wide text-muted-foreground">
-          On this page
+          {t.onThisPage}
         </p>
 
         <ul className="flex flex-col">
@@ -126,6 +128,7 @@ function MobileContents({
   activeId?: string
 }) {
   const [open, setOpen] = useState(false)
+  const t = useMessages().case
   const activeIndex = sections.findIndex((s) => s.id === activeId)
   const current = activeIndex >= 0 ? sections[activeIndex] : undefined
 
@@ -151,7 +154,7 @@ function MobileContents({
         {/* The control: labelled, 44px tall, and visibly a button. */}
         <SheetTrigger className="pointer-events-auto flex h-11 max-w-full items-center gap-2 rounded-full border border-border bg-card/90 px-4 text-sm shadow-sm backdrop-blur-md transition-colors hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring">
           <span className="truncate text-foreground">
-            {current?.title ?? "On this page"}
+            {current?.title ?? t.onThisPage}
           </span>
           {activeIndex >= 0 && (
             <span className="shrink-0 font-mono text-xs text-muted-foreground">
@@ -164,7 +167,7 @@ function MobileContents({
 
       <SheetContent side="bottom" className="max-h-[70vh] gap-0 p-6">
         <SheetTitle className="font-mono text-xs font-normal uppercase tracking-wide text-muted-foreground">
-          On this page
+          {t.onThisPage}
         </SheetTitle>
 
         <ul className="mt-4 space-y-1 overflow-y-auto">

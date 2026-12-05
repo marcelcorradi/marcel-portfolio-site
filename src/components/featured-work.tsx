@@ -1,5 +1,7 @@
 import { CaseCard, type CaseCardData } from "@/components/case-card"
-import { designSystems, builtWithAI } from "@/content/case-cards"
+import { getCaseCards } from "@/content/case-cards"
+import { useLocale } from "@/i18n/locale"
+import { useMessages } from "@/i18n/messages"
 
 function Group({ label, cases }: { label: string; cases: CaseCardData[] }) {
   return (
@@ -17,15 +19,17 @@ function Group({ label, cases }: { label: string; cases: CaseCardData[] }) {
 }
 
 export function FeaturedWork() {
+  const { designSystems, builtWithAI } = getCaseCards(useLocale())
+  const t = useMessages().work
   return (
     <section id="work" className="mx-auto max-w-5xl scroll-mt-24 px-6 pt-12 sm:pt-20">
       <h2 className="text-2xl font-semibold tracking-tight text-foreground">
-        Selected work
+        {t.heading}
       </h2>
 
       <div className="mt-10 space-y-12">
-        <Group label="Design Systems" cases={designSystems} />
-        <Group label="Built with AI" cases={builtWithAI} />
+        <Group label={t.designSystems} cases={designSystems} />
+        <Group label={t.builtWithAI} cases={builtWithAI} />
       </div>
     </section>
   )

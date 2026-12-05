@@ -3,6 +3,8 @@ import { ArrowLeft, ArrowRight } from "lucide-react"
 import { SiteNav } from "@/components/site-nav"
 import { SiteFooter } from "@/components/site-footer"
 import { usePageMeta } from "@/lib/use-page-meta"
+import { useLocalePath } from "@/i18n/paths"
+import { useMessages } from "@/i18n/messages"
 
 /**
  * Catch-all for any URL the router doesn't own: a stale link, a typo, or a
@@ -19,8 +21,10 @@ import { usePageMeta } from "@/lib/use-page-meta"
  * for the crawl that never runs the JS.
  */
 export default function NotFound() {
+  const { meta, notFound: t } = useMessages()
+  const path = useLocalePath()
   usePageMeta({
-    title: "Page not found",
+    title: meta.pageNotFound,
     noIndex: true,
   })
 
@@ -32,27 +36,26 @@ export default function NotFound() {
           404
         </p>
         <h1 className="mt-3 text-3xl font-semibold tracking-tight text-foreground">
-          This page doesn't exist
+          {t.title}
         </h1>
         <p className="mt-4 text-lg leading-relaxed text-muted-foreground">
-          The link may be out of date, or the address slightly off. The work is
-          all on the home page.
+          {t.text}
         </p>
 
         <div className="mt-8 flex flex-col gap-3 sm:flex-row">
           <Link
-            to="/#work"
+            to={path("/#work")}
             className="inline-flex items-center justify-center gap-2 rounded-full bg-primary px-5 py-3 text-sm font-medium text-primary-foreground transition-opacity hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:py-2.5"
           >
-            See the work
+            {t.seeWork}
             <ArrowRight className="size-4" />
           </Link>
           <Link
-            to="/"
+            to={path("/")}
             className="inline-flex items-center justify-center gap-2 rounded-full border border-border px-5 py-3 text-sm font-medium text-foreground transition-colors hover:bg-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:py-2.5"
           >
             <ArrowLeft className="size-4" />
-            Back home
+            {t.backHome}
           </Link>
         </div>
       </main>

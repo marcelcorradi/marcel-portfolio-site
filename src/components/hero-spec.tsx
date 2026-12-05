@@ -1,6 +1,8 @@
 import { Link } from "react-router"
 import { ProfileAvatar } from "@/components/profile-avatar"
 import { scrollToSection } from "@/lib/scroll-to-section"
+import { useLocalePath } from "@/i18n/paths"
+import { useMessages } from "@/i18n/messages"
 
 /**
  * Hero — "spec ring" over a section-wide dot grid.
@@ -13,6 +15,8 @@ export function HeroSpec() {
   // these can scroll directly instead of routing and waiting for an effect.
   const scrollToWork = scrollToSection("#work")
   const scrollToContact = scrollToSection("#contact")
+  const t = useMessages().hero
+  const path = useLocalePath()
 
   return (
     <section className="relative overflow-hidden">
@@ -29,30 +33,24 @@ export function HeroSpec() {
           <h1 className="text-4xl font-semibold leading-[1.05] tracking-tight text-foreground sm:text-5xl">
             Marcel Corradi
           </h1>
-          <p className="mt-3 text-xl text-foreground/80">
-            Product Designer specializing in Design Systems
-          </p>
-          <p className="mt-5 max-w-md text-muted-foreground">
-            I own design systems end to end, from design tokens and component
-            architecture to governance. I also build the tools that ship them,
-            with code and AI.
-          </p>
+          <p className="mt-3 text-xl text-foreground/80">{t.role}</p>
+          <p className="mt-5 max-w-md text-muted-foreground">{t.intro}</p>
           {/* Routed rather than plain anchors, so the hero buttons behave like
               the nav: no full page load, and the same smooth scroll. */}
           <div className="mt-8 flex flex-wrap gap-3">
             <Link
-              to="/#work"
+              to={path("/#work")}
               onClick={scrollToWork}
               className="rounded-full bg-primary px-5 py-2.5 text-sm font-medium text-primary-foreground transition-opacity hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
             >
-              See work
+              {t.seeWork}
             </Link>
             <Link
-              to="/#contact"
+              to={path("/#contact")}
               onClick={scrollToContact}
               className="rounded-full border border-border bg-background/60 px-5 py-2.5 text-sm font-medium text-foreground backdrop-blur-sm transition-colors hover:bg-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
             >
-              Get in touch
+              {t.getInTouch}
             </Link>
           </div>
         </div>

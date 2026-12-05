@@ -16,6 +16,10 @@
 //
 // The checks at the bottom fail the build on the mistakes that would
 // otherwise ship silently. The portfolio-seo skill explains each one.
+//
+// Two languages (2026-12-05): listRoutes() returns every English route and its
+// Portuguese twin under /pt. Each file gets its own <html lang>, and the twins
+// point at each other with hreflang, in the head and in the sitemap.
 
 import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs"
 import { dirname, join } from "node:path"
@@ -35,8 +39,9 @@ const template = readFileSync(join(dist, "index.html"), "utf8")
 
 const HEAD_BLOCK = /<!-- page-meta:start[\s\S]*?<!-- page-meta:end -->/
 const ROOT = '<div id="root"></div>'
-if (!HEAD_BLOCK.test(template) || !template.includes(ROOT)) {
-  throw new Error("prerender: index.html lost its page-meta markers or #root")
+const HTML_LANG = '<html lang="en">'
+if (!HEAD_BLOCK.test(template) || !template.includes(ROOT) || !template.includes(HTML_LANG)) {
+  throw new Error("prerender: index.html lost its page-meta markers, #root or <html lang>")
 }
 
 /**
@@ -78,10 +83,16 @@ function headTags(meta, schema) {
     tag("property", "og:title", meta.title),
     tag("property", "og:description", meta.description),
     tag("property", "og:image", meta.image),
+    tag("property", "og:locale", meta.ogLocale),
+    tag("property", "og:locale:alternate", meta.ogLocaleAlternate),
     tag("name", "twitter:card", "summary_large_image"),
     tag("name", "twitter:title", meta.title),
     tag("name", "twitter:description", meta.description),
     tag("name", "twitter:image", meta.image),
+    ...meta.alternates.map(
+      ({ hreflang, href }) =>
+        `    <link rel="alternate" hreflang="${hreflang}" href="${escapeAttr(href)}" />`,
+    ),
     `    <script type="application/ld+json">${jsonLd}</script>`,
   ].join("\n")
 }
@@ -89,6 +100,8 @@ function headTags(meta, schema) {
 const routes = listRoutes()
 const problems = []
 const seenTitles = new Map()
+/** url → hreflang alternates, for the reciprocity check and the sitemap. */
+const alternatesByUrl = new Map()
 
 for (const route of routes) {
   const { html, meta, schema } = await render(route.path)
@@ -114,28 +127,57 @@ for (const route of routes) {
   if (seenTitles.has(meta.title))
     problems.push(`${route.path}: same title as ${seenTitles.get(meta.title)}`)
   seenTitles.set(meta.title, route.path)
+  const expectedLang = route.path === "/pt" || route.path.startsWith("/pt/") ? "pt-BR" : "en"
+  if (meta.lang !== expectedLang)
+    problems.push(`${route.path}: lang is ${meta.lang}, expected ${expectedLang}`)
+  alternatesByUrl.set(meta.url, meta.alternates)
 
   const page = template
+    .replace(HTML_LANG, `<html lang="${meta.lang}">`)
     .replace(HEAD_BLOCK, headTags(meta, schema).trimStart())
     .replace(ROOT, `<div id="root">${html}</div>`)
 
   const file =
-    route.path === "/" ? join(dist, "index.html") : join(dist, `${route.path.slice(1)}.html`)
+    // A path ending in a slash ("/", "/pt/") is a folder's index.html.
+    route.path.endsWith("/")
+      ? join(dist, route.path.slice(1), "index.html")
+      : join(dist, `${route.path.slice(1)}.html`)
   mkdirSync(dirname(file), { recursive: true })
   writeFileSync(file, page)
+}
+
+// hreflang only counts when both pages name each other: every alternate must
+// be a page this build wrote, listing this page back.
+for (const [url, alternates] of alternatesByUrl) {
+  for (const { hreflang, href } of alternates) {
+    if (hreflang === "x-default") continue
+    const back = alternatesByUrl.get(href)
+    if (!back) problems.push(`${url}: hreflang ${hreflang} points at ${href}, which was not built`)
+    else if (!back.some((a) => a.href === url))
+      problems.push(`${url}: ${href} does not point back with hreflang`)
+  }
 }
 
 if (problems.length) {
   throw new Error(`prerender found problems:\n  ${problems.join("\n  ")}`)
 }
 
+// Each URL lists its language twins, the way Google reads hreflang in a sitemap.
+const sitemapAlternates = (path) =>
+  (alternatesByUrl.get(SITE_URL + path) ?? [])
+    .map(
+      ({ hreflang, href }) =>
+        `    <xhtml:link rel="alternate" hreflang="${hreflang}" href="${href}" />\n`,
+    )
+    .join("")
+
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 ${routes
   .filter((r) => r.sitemap)
   .map(
     ({ path, priority, lastmod }) =>
-      `  <url>\n    <loc>${SITE_URL}${path}</loc>\n${
+      `  <url>\n    <loc>${SITE_URL}${path}</loc>\n${sitemapAlternates(path)}${
         lastmod ? `    <lastmod>${lastmod}</lastmod>\n` : ""
       }${priority ? `    <priority>${priority}</priority>\n` : ""}  </url>`,
   )

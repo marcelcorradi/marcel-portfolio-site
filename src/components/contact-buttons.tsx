@@ -1,5 +1,6 @@
 import { Mail } from "lucide-react"
 import { EMAIL, LINKEDIN } from "@/content/contact"
+import { useMessages } from "@/i18n/messages"
 
 // Lucide dropped brand icons, so LinkedIn is an inline SVG.
 function LinkedInIcon({ className }: { className?: string }) {
@@ -22,11 +23,12 @@ function LinkedInIcon({ className }: { className?: string }) {
  */
 export function ContactButtons({
   emailHref = `mailto:${EMAIL}`,
-  emailLabel = "Email",
+  emailLabel,
 }: {
   emailHref?: string
   emailLabel?: string
 }) {
+  const t = useMessages().contact
   return (
     <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
       <a
@@ -34,7 +36,7 @@ export function ContactButtons({
         className="inline-flex items-center justify-center gap-2 rounded-full bg-primary px-5 py-3 text-sm font-medium text-primary-foreground transition-opacity hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background sm:py-2.5"
       >
         <Mail className="size-4" aria-hidden="true" />
-        {emailLabel}
+        {emailLabel ?? t.email}
       </a>
       <a
         href={LINKEDIN}

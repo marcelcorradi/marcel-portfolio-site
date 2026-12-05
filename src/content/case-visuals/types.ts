@@ -1,5 +1,20 @@
 import type { ComponentType, ReactNode, SVGProps } from "react"
 import type { Metric } from "@/components/case-metrics"
+import type { Locale } from "@/i18n/locale"
+
+/**
+ * The visuals' words in both languages, side by side, so an English edit sits
+ * next to the Portuguese it has to update:
+ *
+ *   const tr = translator(locale)
+ *   caption: tr("Every brand, one set of names.", "Todas as marcas, um só conjunto de nomes."),
+ *
+ * scripts/check-anchors.mjs reads `anchor: tr("…", "…")` this way: keep both
+ * strings as plain double-quoted literals on that call.
+ */
+export function translator(locale: Locale) {
+  return <T,>(en: T, pt: T): T => (locale === "pt" ? pt : en)
+}
 
 /**
  * A visual anchored to a sentence in the case's Markdown.

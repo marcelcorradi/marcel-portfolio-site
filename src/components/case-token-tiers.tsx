@@ -1,3 +1,5 @@
+import { useMessages } from "@/i18n/messages"
+
 export interface TokenTier {
   /** Tier name, e.g. "Theme". */
   name: string
@@ -40,6 +42,7 @@ export function CaseTokenTiers({
   // reader.
   const ordered = [...tiers].reverse()
 
+  const t = useMessages().case
   return (
     <figure className="my-10">
       {/* pt clears the stacked edges fanning above the top tier. */}
@@ -89,7 +92,7 @@ export function CaseTokenTiers({
                 </span>
                 {tier.instances && tier.instances > 1 && (
                   <span className="font-mono text-xs text-muted-foreground">
-                    &times; {tier.instances} brands
+                    &times; {tier.instances} {t.brands}
                   </span>
                 )}
               </div>

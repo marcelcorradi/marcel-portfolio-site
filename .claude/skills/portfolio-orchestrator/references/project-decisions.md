@@ -6,6 +6,12 @@ Living record of the portfolio project's locked decisions. Keep this updated whe
 
 **Marcel Corradi** — Product Designer specialized in Design Systems, with a Computer Science degree. 13+ years in tech, 5+ as Product Designer, 4+ specialized in Design Systems. Goal of the site: attract recruiters and land his dream job.
 
+**Two audiences, side by side (decided 2026-12-05).** Applying to jobs was yielding too
+little, so the site now also sells Marcel's services to companies (consulting and hands-on
+work). Recruiters and clients are served side by side: the Home stays a portfolio, services
+get their own entry (nav + `/services`), and Contact speaks to both a role and a project.
+Neither audience replaces the other.
+
 **Core differentiator (must come through everywhere):** a Product Designer who owns the technical foundation of design systems (design tokens, component architecture, governance) *and* builds real products/tools with AI coding independently (CS background). He bridges design and engineering.
 
 **Language: English** (decided 2026-07-24). Site is in English even for Brazilian roles — signals reach and fits distributed/product teams. May add PT later; start EN-only.
@@ -28,6 +34,24 @@ Living record of the portfolio project's locked decisions. Keep this updated whe
   six published cases carry the differentiator better than a page about himself, so a full
   About is reinforcement rather than foundation. The Home's short About now owns `#about`
   and the nav points there. Reopen this if that copy starts feeling thin.
+- **Services (decided 2026-12-05, in progress).** A hub plus one page per service, so each
+  service has its own URL to rank:
+  `/services` (hub), `/services/design-system-consulting`, `/services/design-tokens-component-libraries`,
+  `/services/ai-ready-design-systems`, `/services/product-design-ai-prototyping`. Slugs and titles
+  approved 2026-12-05 (`portfolio-seo` query-map); frozen once live. Facts in
+  `content-drafts/services.md`. Every service page
+  offers two formats (advisory and hands-on) and uses the published cases as proof. Content is
+  in `src/content/services.ts` (typed, like `tools.ts`: the pages are structured and the
+  case frontmatter parser only reads flat fields). **English now, Portuguese in a
+  second phase** (`/pt/...` with hreflang, after measuring in Search Console). Generic hiring
+  searches belong to marketplaces, so the realistic SEO targets are the new niches (AI-ready
+  design systems, Figma tokens to code, skills/MCP for a DS) plus converting visitors sent from
+  LinkedIn and referrals.
+  **Contact on service pages is email only**, with a subject naming the service. **No WhatsApp
+  number anywhere on the site**: Marcel chose this to avoid spam from scraped numbers, and he
+  hands WhatsApp over by email to real leads. Revisit with a separate WhatsApp Business number
+  in the PT phase. Plan of record: phases SEO proposal → content (section by section, AI-ready
+  page first) → design → SEO wiring (`listRoutes()`, schema) → off-site.
 
 ## Two types of case study
 
@@ -130,6 +154,16 @@ PayPal email; Atomic Colors has no support option yet, so its case must not ment
 it ships. **Atomic Colors is free but NOT open source**, and **Figma Make does nothing for it
 anymore** (Claude Code + its own repo, deployed on Cloudflare). Facts and Marcel's own words:
 `content-drafts/free-tools.md`.
+
+- **Services built (2026-12-05), not deployed until Marcel reviews.** `/services` hub +
+  four pages (`src/pages/Services.tsx`, `ServicePage.tsx`, blocks in
+  `src/components/service-blocks.tsx`, copy in `src/content/services.ts`). "Services" in the
+  nav; the Home's "What I do" and Contact link to them; every case ends with a "Need this for
+  your team?" card pointing at its service (`getServiceForCase` in `services.ts`). Contact data
+  lives in `src/content/contact.ts`, buttons in `contact-buttons.tsx`, shared with the Home.
+  Home card data moved to `src/content/case-cards.ts` so the services pages reuse the cards as
+  proof. Schema: `Service` + visible `FAQPage` per page, `ItemList` on the hub. Copy Marcel
+  still has to confirm: see `content-drafts/services.md` → "Review before deploy".
 
 **Settled, do not reopen without a reason:**
 - **`/cases` stays an unstyled stub (2026-07-27).** Marcel decided a dedicated cases page

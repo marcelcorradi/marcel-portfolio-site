@@ -13,6 +13,7 @@ import {
 } from "./lib/use-page-meta"
 import { siteSchema } from "./lib/structured-data"
 import { tools } from "./content/tools"
+import { services } from "./content/services"
 
 /**
  * Build-time server render. `vite build --ssr` bundles this file, and
@@ -33,12 +34,23 @@ export interface PrerenderRoute {
  * sitemap and llms.txt are built from it too. Cases register themselves from
  * src/content/cases. A new page is added here, once.
  */
+/** When the services copy last changed. Bump it with any edit to services.ts. */
+const SERVICES_UPDATED = "2026-12-05"
+
 export function listRoutes(): PrerenderRoute[] {
   const cases = getAllCases() // newest first
   const newest = cases[0]?.date
   return [
     { path: "/", sitemap: true, priority: "1.0", lastmod: newest },
     { path: "/tools", sitemap: true, priority: "0.9", lastmod: newest },
+    // Services: the hub and one page per service, from src/content/services.ts.
+    { path: "/services", sitemap: true, priority: "0.9", lastmod: SERVICES_UPDATED },
+    ...services.map((s) => ({
+      path: `/services/${s.slug}`,
+      sitemap: true,
+      priority: "0.9",
+      lastmod: SERVICES_UPDATED,
+    })),
     ...cases.map((c) => ({
       path: `/cases/${c.slug}`,
       sitemap: true,
@@ -117,6 +129,13 @@ export function llmsTxt(): string {
     "## Products he designed and built",
     "",
     ...byType("product-ai"),
+    "",
+    "## Services",
+    "",
+    "He takes projects as an advisor or hands-on, alongside full-time roles.",
+    "",
+    line("Services", "/services", "how he works with teams, and the four services"),
+    ...services.map((s) => line(s.seoTitle, `/services/${s.slug}`, s.summary)),
     "",
     "## Free tools",
     "",

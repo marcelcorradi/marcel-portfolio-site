@@ -12,6 +12,7 @@ import { getCaseVisuals } from "@/content/case-visuals"
 import { CaseFooterNav } from "@/components/case-footer-nav"
 import { usePageMeta, resolveCoverUrl } from "@/lib/use-page-meta"
 import { caseSchema } from "@/lib/structured-data"
+import { getServiceForCase } from "@/content/services"
 
 /**
  * Split a body into segments at each anchor sentence, so components can sit
@@ -128,7 +129,7 @@ export default function CasePage() {
           ))}
         </article>
 
-        <CaseFooterNav />
+        <CaseFooterNav service={getServiceForCase(study.slug)} />
       </main>
 
       <SiteFooter />

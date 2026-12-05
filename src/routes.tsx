@@ -25,6 +25,12 @@ export const routes: RouteObject[] = [
       { path: "/cases", lazy: page(() => import("./pages/CasesList")) },
       { path: "/cases/:slug", lazy: page(() => import("./pages/CasePage")) },
       { path: "/tools", lazy: page(() => import("./pages/Tools")) },
+      { path: "/services", lazy: page(() => import("./pages/Services")) },
+      // The slug is the URL: frozen once live (see src/content/services.ts).
+      {
+        path: "/services/:slug",
+        lazy: page(() => import("./pages/ServicePage")),
+      },
       // Linked from the Chrome Web Store listing: the path must stay stable.
       {
         path: "/design-audit/privacy",

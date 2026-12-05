@@ -39,16 +39,20 @@ export function CaseCard({
         {description}
       </p>
 
-      <div className="mt-4 flex flex-wrap gap-1.5">
-        {tags.map((tag) => (
-          <span
-            key={tag}
-            className="rounded-full bg-secondary px-2.5 py-0.5 text-xs text-secondary-foreground"
-          >
-            {tag}
-          </span>
-        ))}
-      </div>
+      {/* The services pages reuse the card as proof, with the fact in place of
+          the description and no tags. */}
+      {tags.length > 0 && (
+        <div className="mt-4 flex flex-wrap gap-1.5">
+          {tags.map((tag) => (
+            <span
+              key={tag}
+              className="rounded-full bg-secondary px-2.5 py-0.5 text-xs text-secondary-foreground"
+            >
+              {tag}
+            </span>
+          ))}
+        </div>
+      )}
 
       {/* sm:mt-auto drops the link alone to the bottom edge, so "View case" sits
           on one line across a row of cards with descriptions of different

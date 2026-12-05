@@ -1,6 +1,7 @@
 import type { CaseStudy } from "@/lib/cases"
 import { SITE_NAME, SITE_URL } from "@/lib/use-page-meta"
 import { tools, type Tool } from "@/content/tools"
+import { services, type Service } from "@/content/services"
 
 /**
  * JSON-LD for search engines and AI systems. It says what each page is (a
@@ -120,6 +121,54 @@ export function toolsSchema(): object[] {
         "@type": "ListItem",
         position: i + 1,
         item: softwareFor(tool),
+      })),
+    },
+  ]
+}
+
+/** `description` must be text the page shows: the intro on a service page, the summary on the hub. */
+function serviceNode(service: Service, description: string): object {
+  const url = `${SITE_URL}/services/${service.slug}`
+  return {
+    "@type": "Service",
+    "@id": `${url}#service`,
+    name: service.name,
+    serviceType: service.name,
+    description,
+    url,
+    provider: { "@id": PERSON_ID },
+  }
+}
+
+/**
+ * A service page: the service Marcel provides, and its FAQ. The FAQ is always
+ * open on the page (service-blocks.tsx), which is what lets the schema claim it.
+ * No price and no area served: the page states neither.
+ */
+export function serviceSchema(service: Service): object[] {
+  return [
+    serviceNode(service, service.intro),
+    {
+      "@type": "FAQPage",
+      "@id": `${SITE_URL}/services/${service.slug}#faq`,
+      mainEntity: service.faq.map((item) => ({
+        "@type": "Question",
+        name: item.question,
+        acceptedAnswer: { "@type": "Answer", text: item.answer },
+      })),
+    },
+  ]
+}
+
+/** /services lists the same service entities the service pages describe. */
+export function servicesHubSchema(): object[] {
+  return [
+    {
+      "@type": "ItemList",
+      itemListElement: services.map((service, i) => ({
+        "@type": "ListItem",
+        position: i + 1,
+        item: serviceNode(service, service.summary),
       })),
     },
   ]

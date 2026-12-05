@@ -37,6 +37,39 @@ before editing this table. Marcel can still revise any of them.
 Google truncates by pixel width (~600 px), so on the longer titles the suffix is what gets
 cut, and the query terms up front survive.
 
+## Services (APPROVED by Marcel 2026-12-05, built, not deployed yet)
+
+The live values are in `src/content/services.ts` (`seoTitle`, `seoDescription`, and
+`servicesHub`). Check there before editing this table.
+
+Facts Marcel confirmed for these pages (MCP configured but never built, Storybook not done,
+VS Code environments with DS skills that build prototypes) are in
+`content-drafts/services.md`. Read it before using any term from the "not supported" list.
+
+Decided in `project-decisions.md` → "Services": a hub plus four pages, English first.
+Family = **role/service** (hiring intent). Generic hiring queries go to marketplaces, so
+each page targets the narrower query where its proof is strongest. The titles below are
+proposals. `portfolio-content` writes the final title and description once a row is approved.
+
+**Supported by the cases (checked 2026-12-05):** Figma Variables → JSON → SCSS conversion,
+skills, a design agent measured from 44% to 98% conformance (Onfly); specs for coding
+agents (Spec Forge); Claude Code skills (Portfolio Kit); multi-brand tokens (Whirlpool);
+governance and adoption (Esfera, Whirlpool, Onfly); audit (Design Audit, Onfly).
+**Not supported anywhere yet:** "MCP", "Cursor", "Storybook", "Tokens Studio", "Style
+Dictionary", "prototype". None of these goes in a title or description until a page or case
+supports it with something Marcel confirms.
+
+| URL (slug proposal) | Queries | Intent | Proposed `<title>` (page part) | Description direction | Status |
+|---|---|---|---|---|---|
+| `/services` | "design system consultant", "design system services", "freelance design system designer" | Shortlist someone to hire | Design system and product design services | The four services in one line each, the two formats (advisory or hands-on), and the proof names (Whirlpool, Onfly, Santander's Esfera) | approved |
+| `/services/ai-ready-design-systems` | "AI-ready design system", "design system for AI coding agents", "design system Claude Code", "Figma to code with AI agents" | Hire someone to make the system usable by agents | AI-ready design systems for coding agents | Tokens that export from Figma to code, skills and agents that respect the system; the measured 44% → 98% conformance at Onfly | approved. **Priority page**: the term exists, consultancies use it, and no personal site shows up |
+| `/services/design-tokens-component-libraries` (was `design-tokens-components`) | "design token architecture", "design tokens Figma variables to code", "multi-brand design tokens", "component library design system" | Hire someone to build the foundation | Design tokens and component libraries | Token architecture (primitive, semantic, component), multi-brand with one shared set, libraries in Figma and code; Whirlpool 7 brands, Onfly 611 tokens and 143 components | approved. Slug changed to say "component libraries", the term people search |
+| `/services/design-system-consulting` | "design system audit", "design system consulting", "design system strategy", "design system adoption" | Diagnose a system, or decide whether to build one | Design system consulting and audit | Audit, roadmap, governance, adoption, and making the internal case; Esfera (sold internally first), Onfly (24 stakeholder interviews), the Design Audit extension | approved. These results are almost all Contra and Dribbble listings, so a Contra listing pointing here does more than the page alone |
+| `/services/product-design-ai-prototyping` | "product designer who codes", "AI prototyping in code", "product designer for startups" | Hire a designer who can ship working prototypes | Product design and AI prototyping in code | Flows and interfaces in Figma, then working prototypes built with AI in the team's own stack | approved. No case mentions prototyping, so the proof is **Marcel's own products built with AI** (Atomic Colors, Radar do Scoop), decided 2026-12-05 |
+
+Title lengths with the ` · Marcel Corradi` suffix: 58, 58, 54, 51, 59 characters.
+No title repeats an existing one.
+
 Spelling: the site writes British "colour", and the titles follow it. Google treats
 colour/color as the same query. Switch to "color" only if Marcel asks.
 
@@ -51,7 +84,7 @@ point, but most summaries open with a narrative line that makes a weak snippet.
 | Query family | Why nothing ranks | Options (Marcel decides) |
 |---|---|---|
 | "product designer for prototypes / MVP" | No case mentions prototyping. The word appears only in the Home's "What I do" line | A case that shows prototyping work, if one exists and can be published. Otherwise, rank for it through the marketplaces |
-| "design system consultant / hire" | Marketplace SERPs, and no page on the site states the service | A services or "Work with me" section that states what he offers, if he wants to be hired that way (a positioning decision, not an SEO one) |
+| "design system consultant / hire" | Marketplace SERPs, and no page on the site states the service | **Decided 2026-12-05:** `/services` hub + four service pages (see "Services" above). Still realistic only alongside a marketplace listing pointing here |
 
 ## How to add a row
 

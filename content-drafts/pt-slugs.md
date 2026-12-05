@@ -1,8 +1,8 @@
 # Versão PT-BR: slugs, SEO e decisões para revisar
 
 Feito em 2026-12-05, numa sessão sem perguntas (Marcel pediu para eu fazer tudo e ele
-revisar depois). **Tudo aqui é proposta até o Marcel aprovar no PR.** Os slugs viram URLs
-congeladas assim que forem ao ar, então são o item mais importante desta revisão.
+revisar depois). **Aprovado pelo Marcel em 2026-12-05 e no ar desde então.** Os slugs agora
+são URLs congeladas; o tom dos textos ele refina com o tempo.
 
 ## 1. URLs (src/i18n/slugs.ts)
 

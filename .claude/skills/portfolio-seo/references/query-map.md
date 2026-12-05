@@ -73,7 +73,7 @@ No title repeats an existing one.
 Spelling: the site writes British "colour", and the titles follow it. Google treats
 colour/color as the same query. Switch to "color" only if Marcel asks.
 
-## Portuguese (proposed 2026-12-05, live on approval)
+## Portuguese (APPROVED by Marcel 2026-12-05, live since 2026-12-05)
 
 Every page above has a Portuguese twin under `/pt/` (decided 2026-12-05). Its title and
 description target what Brazilian teams search, not a translation of the English: "design
@@ -83,7 +83,7 @@ system para IA", "consultoria de design system", "design tokens", "design system
 The live values are in the code: cases in `src/content/cases/pt/*.md` (`seoTitle`,
 `seoDescription`), services in `src/content/services.pt.ts`, Home and Tools in
 `src/i18n/messages/pt.ts` (`meta`). The URL slugs, the full title list and the reasoning
-are in `content-drafts/pt-slugs.md`, which is what Marcel approves.
+are in `content-drafts/pt-slugs.md`. The `/pt/` slugs are frozen now that they are live.
 
 Same rules as the English: ~60 characters with the suffix, 140 to 160 for descriptions,
 no dash, no title repeated across the two languages (the prerender checks this).

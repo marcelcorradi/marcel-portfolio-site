@@ -64,12 +64,13 @@ policy (English only). Decisions, all Marcel's on 2026-12-05:
 
 - **URLs: `/pt/` prefix with translated slugs**, in one table (`src/i18n/slugs.ts`): `/pt/`,
   `/pt/ferramentas`, `/pt/servicos/<slug-pt>`, `/pt/cases/<slug>` (case slugs are names, so
-  they stay). Frozen once live. Proposal and reasons: `content-drafts/pt-slugs.md`.
+  they stay). Approved by Marcel 2026-12-05 and live: frozen. Reasons: `content-drafts/pt-slugs.md`.
 - **Everything at once**: Home, services, tools and all eight cases.
 - **Jargon as the Brazilian market says it**: design system, tokens, handoff, Design Ops and
   the like stay in English (glossary in portfolio-content's `pt-br-guide.md`).
-- **Review**: Marcel reviews the whole translation in one PR (`feat/pt-br`), commit by commit
-  if he wants.
+- **Review**: Marcel reviewed the whole translation in one PR (`feat/pt-br`) and approved it
+  on 2026-12-05 to go live as is ("a tradução ficou boa, com tempo vamos refinando"). Refinements
+  come later, page by page, as he reads the live site.
 
 How it is built (no i18n library): the URL decides the language (`localeOfPath`), English
 paths are localized on the way out (`src/i18n/paths.ts`), interface strings live in a typed
@@ -165,9 +166,8 @@ indigo tokens in `src/index.css`. Routing via react-router v7. Cases load from
   a line in `index.ts`. A case with no entry renders as prose, which is a valid state.
 - Contrast verified WCAG AA in both themes.
 
-- **Portuguese version (2026-12-05, branch `feat/pt-br`, awaiting Marcel's review).** Whole
-  site in PT-BR under `/pt/`, plus the build checks that keep it in step. To approve: the
-  slugs and titles in `content-drafts/pt-slugs.md`, and the tone of each case.
+- **Portuguese version (live 2026-12-05).** Whole site in PT-BR under `/pt/`, plus the build
+  checks that keep it in step. Slugs and titles approved; Marcel refines the tone over time.
 
 **OPEN, roughly in priority order:**
 1. **SEO (2026-09-25).** Owned by the `portfolio-seo` skill; the audit and its status are

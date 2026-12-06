@@ -97,8 +97,11 @@ everything; Portuguese lives under `/pt/` with translated slugs.
   404. Any future top-level folder with a page of the same name has the same trap.
 - **Portuguese titles target Portuguese searches**, not a literal translation (query-map →
   "Portuguese"). The no-dash and unique-title checks apply to both languages.
-- **No automatic language redirect.** A crawler or a recruiter lands on the language the URL
-  says; the EN | PT switch in the nav is the only way across.
+- **Language redirect is one way only: English → Portuguese.** A browser set to Portuguese
+  is sent from an English page to its twin (script in `index.html`, decided by Marcel
+  2026-12-06). Never redirect a `/pt/` page to English, and never by country or IP:
+  Googlebot browses in English, so a PT → EN redirect would hide every Portuguese page from
+  it. The script reads the page's own hreflang link, so a new page needs nothing extra.
 - The Design Audit privacy policy stays English only (no twin, no hreflang).
 
 ## Traps that still fail silently

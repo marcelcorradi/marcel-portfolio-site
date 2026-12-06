@@ -53,7 +53,7 @@ Miram o que times brasileiros buscam, não a tradução literal. Formato: `<tít
 
 **Design** (para o portfolio-design revisar)
 - O seletor de idioma é um link "PT" (ou "EN") na pílula da nav, ao lado do botão de tema, em fonte mono como os rótulos técnicos. No mobile, uma linha "Idioma" acima de "Tema", no Sheet.
-- Sem redirecionamento automático pelo idioma do navegador: atrapalha crawler e recrutador. O visitante cai no idioma que a URL diz.
+- **Atualizado em 2026-12-06, a pedido do Marcel:** quem tem o navegador em português e cai numa página em inglês vai direto para a versão em português. Só nesse sentido: uma página `/pt/` nunca manda ninguém para o inglês, para o Google (que navega em inglês) continuar lendo as duas versões. Escolher EN ou PT no seletor desliga o redirecionamento para aquela pessoa.
 
 **SEO**
 - hreflang `en`, `pt-BR` e `x-default` (inglês) em cada par, no `<head>` e no sitemap.

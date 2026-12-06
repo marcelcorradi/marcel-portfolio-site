@@ -87,7 +87,13 @@ So an English edit without its Portuguese blocks the deploy. That is accepted on
 it is the guarantee that the two never drift. Rule for every skill: English and Portuguese
 change in the same commit, then `--stamp`.
 
-No automatic redirect by browser language; the EN | PT switch in the nav is the way across.
+**Automatic redirect, one way (Marcel, 2026-12-06):** a browser whose first language is
+Portuguese, landing on an English page that has a Portuguese twin, goes to the twin before
+first paint (inline script in `index.html`, reading the page's own hreflang link). Never the
+reverse: a `/pt/` page sends nobody to English, so crawlers, which browse in English, still
+read both. Browser language, not country: GitHub Pages has no server to look up an IP, and
+language is the better signal anyway. Choosing EN or PT in the nav switch stores `lang` in
+localStorage and turns the redirect off for that visitor.
 
 ## Two types of case study
 

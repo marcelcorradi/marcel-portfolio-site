@@ -5,8 +5,9 @@ import { useMessages } from "@/i18n/messages"
 import { cn } from "@/lib/utils"
 
 /**
- * EN | PT: the same page in the other language. Never automatic: a visitor (or
- * a crawler) lands on the language the URL says, and switching is a choice.
+ * EN | PT: the same page in the other language. Clicking it stores the choice
+ * as "lang", which turns off the redirect in index.html that sends a browser
+ * set to Portuguese from an English page to its Portuguese twin.
  *
  * It shows the language you would switch to, written in that language, with
  * hreflang and lang on the link so a screen reader pronounces it right. A
@@ -34,7 +35,14 @@ export function LanguageSwitch({
   return (
     <Link
       to={to + hash}
-      onClick={onNavigate}
+      onClick={() => {
+        try {
+          localStorage.setItem("lang", other)
+        } catch {
+          // Storage blocked: the switch still works, the redirect just stays on.
+        }
+        onNavigate?.()
+      }}
       hrefLang={other === "pt" ? "pt-BR" : "en"}
       lang={other === "pt" ? "pt-BR" : "en"}
       aria-label={t.otherLanguageLabel}

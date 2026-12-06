@@ -34,6 +34,33 @@
     <link rel="canonical" href="https://marcelcorradi.com/" />
     <!-- page-meta:end -->
     <script type="text/javascript">
+      // Sends a visitor whose browser is set to Portuguese from an English
+      // page to its Portuguese twin, before first paint. One way only: a /pt/
+      // page never sends anyone to English, so crawlers (which browse in
+      // English) still read both languages. A choice made with the EN | PT
+      // switch is stored as "lang" and wins. The twin comes from this page's
+      // own hreflang link, written by scripts/prerender.mjs, so there is no
+      // second slug table; under `vite dev` there is none and nothing happens.
+      (function () {
+        try {
+          if (document.documentElement.lang !== "en") return;
+          if (localStorage.getItem("lang")) return;
+          var langs = navigator.languages && navigator.languages.length
+            ? navigator.languages
+            : [navigator.language || ""];
+          if (!/^pt(-|$)/i.test(langs[0])) return;
+          var en = document.querySelector('link[rel="alternate"][hreflang="en"]');
+          var pt = document.querySelector('link[rel="alternate"][hreflang="pt-BR"]');
+          if (!en || !pt) return;
+          // The 404 fallback serves the home's HTML for other paths: only act
+          // when this HTML is the page in the address bar.
+          var trim = function (p) { return p.length > 1 ? p.replace(/\/$/, "") : p; };
+          if (trim(new URL(en.href).pathname) !== trim(location.pathname)) return;
+          location.replace(new URL(pt.href).pathname + location.search + location.hash);
+        } catch (e) {}
+      })();
+    </script>
+    <script type="text/javascript">
       // Restores the deep link that 404.html encoded as a query, so the SPA
       // router sees the real path. Pairs with public/404.html.
       (function () {

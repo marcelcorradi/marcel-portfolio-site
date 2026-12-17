@@ -19,7 +19,7 @@ import { toolsSchema } from "@/lib/structured-data"
  */
 export default function Tools() {
   const locale = useLocale()
-  const { meta, tools: t } = useMessages()
+  const { meta, tools: t, wcag } = useMessages()
   const tools = getTools(locale)
   usePageMeta({
     title: meta.toolsTitle,
@@ -48,6 +48,14 @@ export default function Tools() {
           {tools.map((tool) => (
             <ToolRow key={tool.slug} {...tool} />
           ))}
+          {/* A reference, not software: kept out of tools.ts so the tools'
+              SoftwareApplication schema does not claim it. */}
+          <ToolRow
+            name={wcag.toolName}
+            kind={wcag.toolKind}
+            description={wcag.toolDescription}
+            action={{ label: wcag.toolAction, href: "/tools/wcag", internal: true }}
+          />
         </ul>
 
         <SupportBlock />

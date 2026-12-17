@@ -37,6 +37,8 @@ const SOURCES = [
   { file: "src/content/case-cards.ts", pt: "src/content/case-cards.pt.ts" },
   { file: "src/content/tools.ts", pt: "src/content/tools.ts (toolsPt)" },
   { file: "src/i18n/messages/en.ts", pt: "src/i18n/messages/pt.ts" },
+  // WCAG 2.2 reference (2026-12-17): one file per principle, same name in pt/.
+  ...list("src/content/wcag/copy/en", ".ts").map((f) => ({ file: f, pt: f.replace("/en/", "/pt/") })),
   // Captions, alt text and anchors, both languages side by side.
   ...list("src/content/case-visuals", ".tsx").map((f) => ({ file: f, pt: `${f} (tr)` })),
 ]
@@ -103,7 +105,7 @@ for (const f of ptCases) {
 
 // 4. Portuguese slugs are URLs: no two pages may share one.
 const slugsTs = readFileSync(path.join(root, "src/i18n/slugs.ts"), "utf8")
-for (const table of ["SERVICE_SLUG_PT", "CASE_SLUG_PT"]) {
+for (const table of ["SERVICE_SLUG_PT", "CASE_SLUG_PT", "WCAG_SLUG_PT"]) {
   const body = new RegExp(`${table}[^=]*=\\s*\\{([\\s\\S]*?)\\n\\}`).exec(slugsTs)?.[1] ?? ""
   const values = [...body.matchAll(/:\s*"([^"]+)"/g)].map((m) => m[1])
   const dupes = values.filter((v, i) => values.indexOf(v) !== i)

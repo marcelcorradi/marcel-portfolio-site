@@ -25,6 +25,9 @@ export const routes: RouteObject[] = [
       { path: "/cases", lazy: page(() => import("./pages/CasesList")) },
       { path: "/cases/:slug", lazy: page(() => import("./pages/CasePage")) },
       { path: "/tools", lazy: page(() => import("./pages/Tools")) },
+      // WCAG 2.2 reference (2026-12-17). The slugs are URLs: frozen once live.
+      { path: "/tools/wcag", lazy: page(() => import("./pages/WcagHub")) },
+      { path: "/tools/wcag/:slug", lazy: page(() => import("./pages/WcagCriterion")) },
       { path: "/services", lazy: page(() => import("./pages/Services")) },
       // The slug is the URL: frozen once live (see src/content/services.ts).
       {
@@ -44,6 +47,11 @@ export const routes: RouteObject[] = [
       { path: "/pt", element: <Home /> },
       { path: "/pt/cases/:slug", lazy: page(() => import("./pages/CasePage")) },
       { path: "/pt/ferramentas", lazy: page(() => import("./pages/Tools")) },
+      { path: "/pt/ferramentas/wcag", lazy: page(() => import("./pages/WcagHub")) },
+      {
+        path: "/pt/ferramentas/wcag/:slug",
+        lazy: page(() => import("./pages/WcagCriterion")),
+      },
       { path: "/pt/servicos", lazy: page(() => import("./pages/Services")) },
       {
         path: "/pt/servicos/:slug",

@@ -180,3 +180,85 @@ export function servicesHubSchema(locale: Locale = "en"): object[] {
     },
   ]
 }
+
+/**
+ * WCAG 2.2 reference (2026-12-17). Both pages show a breadcrumb, which is what
+ * lets them carry a BreadcrumbList. `isBasedOn` points at WCAG 2.2, named in
+ * the visible credit line.
+ */
+const WCAG_SPEC = "https://www.w3.org/TR/WCAG22/"
+
+function wcagBreadcrumb(locale: Locale, current?: { name: string; enPath: string }): object {
+  const t = messages[locale].wcag
+  const items = [
+    { name: t.tools, enPath: "/tools" },
+    { name: t.hubCrumb, enPath: "/tools/wcag" },
+    ...(current ? [current] : []),
+  ]
+  return {
+    "@type": "BreadcrumbList",
+    itemListElement: items.map((item, i) => ({
+      "@type": "ListItem",
+      position: i + 1,
+      name: item.name,
+      item: urlFor(item.enPath, locale),
+    })),
+  }
+}
+
+/** The hub: a collection of the criterion pages that exist. */
+export function wcagHubSchema(
+  locale: Locale,
+  items: { name: string; enPath: string }[],
+): object[] {
+  const t = messages[locale].wcag
+  const url = urlFor("/tools/wcag", locale)
+  return [
+    {
+      "@type": "CollectionPage",
+      "@id": `${url}#page`,
+      name: t.title,
+      description: t.seoDescription,
+      url,
+      inLanguage: HTML_LANG[locale],
+      isPartOf: { "@id": WEBSITE_ID },
+      isBasedOn: WCAG_SPEC,
+      author: { "@id": PERSON_ID },
+      mainEntity: {
+        "@type": "ItemList",
+        numberOfItems: items.length,
+        itemListElement: items.map((item, i) => ({
+          "@type": "ListItem",
+          position: i + 1,
+          name: item.name,
+          url: urlFor(item.enPath, locale),
+        })),
+      },
+    },
+    wcagBreadcrumb(locale),
+  ]
+}
+
+/** One criterion page: a technical article by Marcel, based on WCAG 2.2. */
+export function wcagCriterionSchema(
+  locale: Locale,
+  page: { headline: string; description: string; enPath: string; dateModified: string },
+): object[] {
+  const url = urlFor(page.enPath, locale)
+  return [
+    {
+      "@type": "TechArticle",
+      "@id": `${url}#article`,
+      headline: page.headline,
+      description: page.description,
+      inLanguage: HTML_LANG[locale],
+      dateModified: page.dateModified,
+      author: { "@id": PERSON_ID },
+      publisher: { "@id": PERSON_ID },
+      mainEntityOfPage: url,
+      isPartOf: { "@id": `${urlFor("/tools/wcag", locale)}#page` },
+      isBasedOn: WCAG_SPEC,
+    },
+    wcagBreadcrumb(locale, { name: page.headline, enPath: page.enPath }),
+  ]
+}

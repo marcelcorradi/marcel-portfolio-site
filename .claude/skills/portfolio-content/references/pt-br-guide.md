@@ -57,7 +57,10 @@ Translate these:
 | deadline / timeline | prazo |
 
 WCAG criteria keep their English names when quoted ("1.4.3 Contrast (Minimum)") but
-the sentence around them is Portuguese.
+the sentence around them is Portuguese. **Exception: the WCAG reference** (`/pt/ferramentas/wcag`,
+2026-12-17) uses the official names of W3C's authorized pt-BR translation ("1.4.3 Contraste
+(Mínimo)"), because those are its titles and slugs (approved for SEO). Its copy lives in
+`src/content/wcag/copy/pt/`, one file per principle, next to the English in `copy/en/`.
 
 Product and brand names never change: Onfly, Whirlpool, Esfera, Santander, Môre,
 Rethink, Design Audit, Atomic Colors, Spec Forge, Radar do Scoop, Portfolio Kit, Figma,

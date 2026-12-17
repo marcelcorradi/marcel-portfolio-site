@@ -18,5 +18,9 @@
   "src/content/cases/whirlpool-design-system.md": "1420117eb8b5014d",
   "src/content/services.ts": "f998400e82dc7d6f",
   "src/content/tools.ts": "b74f842a04cd7ce9",
-  "src/i18n/messages/en.ts": "008b50e9fd611c2a"
+  "src/content/wcag/copy/en/operable.ts": "8ab66099638e91cb",
+  "src/content/wcag/copy/en/perceivable.ts": "f2d92ace5dacf9de",
+  "src/content/wcag/copy/en/robust.ts": "54d5af1a33830ca7",
+  "src/content/wcag/copy/en/understandable.ts": "1936e42a4c04840f",
+  "src/i18n/messages/en.ts": "da023742aa0154bc"
 }

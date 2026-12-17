@@ -88,6 +88,29 @@ are in `content-drafts/pt-slugs.md`. The `/pt/` slugs are frozen now that they a
 Same rules as the English: ~60 characters with the suffix, 140 to 160 for descriptions,
 no dash, no title repeated across the two languages (the prerender checks this).
 
+## WCAG 2.2 reference (approved by Marcel and live, 2026-12-17)
+
+Full proposal, all 87 slugs (EN + PT) and the reasoning: `content-drafts/wcag-seo.md`.
+Decided by Marcel 2026-12-17: a hub in `/tools` plus one page per criterion, all 86 criteria
+plus 4.1.1, original text (nothing from guia-wcag.com, which appears to be CC BY-NC-SA).
+
+**A new target family: reference.** These searchers consult WCAG (designers, devs, QA); they
+are not hiring. The value is indirect: accessibility authority, backlinks, a funnel to Design
+Audit. English results are held by w3.org, WebAIM and universities, so EN plays for the long
+tail. **Portuguese is the main bet**: no WCAG 2.2 checklist in Portuguese showed up
+(2026-12-17), and W3C's authorized pt-BR translation (March 2025) gives the official names
+that PT titles and slugs use. **Never target "guia wcag"** (the competitor's name).
+
+| URL | Queries | Intent | Proposed `<title>` (page part) | Status |
+|---|---|---|---|---|
+| `/tools/wcag` | "WCAG 2.2 checklist", "WCAG quick reference" | Look up / check a product | WCAG 2.2 checklist and quick reference | live |
+| `/pt/ferramentas/wcag` | "checklist WCAG 2.2", "WCAG em português", "critérios WCAG 2.2" | Same | Checklist WCAG 2.2 em português | live |
+| `/tools/wcag/<n-n-n>-<w3c-slug>` | "wcag 1.4.3", "<official name> wcag", "how to test <name>" | Understand and test one criterion | `WCAG <n> <official name>: how to meet and test it` | live |
+| `/pt/ferramentas/wcag/<n-n-n>-<nome-oficial>` | "wcag 1.4.3", "<nome oficial> wcag", "como testar <nome>" | Same | `WCAG <n> <nome oficial>: como atender e testar` | live |
+
+A criterion page enters the sitemap only once its copy exists in both languages (no thin
+pages). Cards without a page link to W3C.
+
 ## Descriptions
 
 Written by `portfolio-content` once the titles are approved: 140 to 160 characters, saying

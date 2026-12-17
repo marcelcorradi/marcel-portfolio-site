@@ -15,7 +15,17 @@ import { useMessages } from "@/i18n/messages"
  * Stacks on mobile. From sm up the three columns share a grid, so names,
  * descriptions and buttons line up down the list.
  */
-export function ToolRow({ name, kind, description, action, slug }: Tool) {
+/**
+ * A tool, or a page of the site used like one (the WCAG checklist): an
+ * internal action is a router link in the same tab, and a row with no case
+ * has no "How I built it" link.
+ */
+export type ToolRowProps = Omit<Tool, "slug" | "action"> & {
+  slug?: string
+  action: Tool["action"] & { internal?: boolean }
+}
+
+export function ToolRow({ name, kind, description, action, slug }: ToolRowProps) {
   const ActionIcon = action.download ? Download : ArrowUpRight
   const t = useMessages().tools
   const path = useLocalePath()
@@ -40,11 +50,19 @@ export function ToolRow({ name, kind, description, action, slug }: Tool) {
 
       <div className="flex flex-wrap items-center gap-x-5 gap-y-3 sm:col-start-2 lg:col-start-auto lg:flex-col lg:items-end">
         <Button asChild size="sm">
-          <a href={action.href} target="_blank" rel="noopener noreferrer">
-            {action.label}
-            <ActionIcon data-icon="inline-end" />
-          </a>
+          {action.internal ? (
+            <Link to={path(action.href)}>
+              {action.label}
+              <ArrowRight data-icon="inline-end" />
+            </Link>
+          ) : (
+            <a href={action.href} target="_blank" rel="noopener noreferrer">
+              {action.label}
+              <ActionIcon data-icon="inline-end" />
+            </a>
+          )}
         </Button>
+        {slug && (
         <Link
           to={path(`/cases/${slug}`)}
           className="group inline-flex items-center gap-1 rounded-sm text-sm font-medium text-muted-foreground transition-colors hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
@@ -52,6 +70,7 @@ export function ToolRow({ name, kind, description, action, slug }: Tool) {
           {t.howBuilt}
           <ArrowRight className="size-4 transition-transform group-hover:translate-x-0.5" />
         </Link>
+        )}
       </div>
     </li>
   )

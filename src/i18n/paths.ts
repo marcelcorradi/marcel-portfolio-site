@@ -1,4 +1,4 @@
-import { CASE_SLUG_PT, PAGE_PT, SERVICE_SLUG_PT } from "./slugs"
+import { CASE_SLUG_PT, PAGE_PT, SERVICE_SLUG_PT, WCAG_SLUG_PT } from "./slugs"
 import { localeOfPath, PT_PREFIX, useLocale, type Locale } from "./locale"
 
 /**
@@ -16,6 +16,7 @@ function invert(table: Record<string, string>): Record<string, string> {
 const PAGE_EN = invert(PAGE_PT)
 const SERVICE_SLUG_EN = invert(SERVICE_SLUG_PT)
 const CASE_SLUG_EN = invert(CASE_SLUG_PT)
+const WCAG_SLUG_EN = invert(WCAG_SLUG_PT)
 
 /** "/#work" → ["/", "#work"]; "/tools?x=1" → ["/tools", "?x=1"]. */
 function splitSuffix(path: string): [string, string] {
@@ -32,6 +33,9 @@ function ptPathname(pathname: string): string | null {
 
   const study = /^\/cases\/([^/]+)$/.exec(pathname)
   if (study) return `${PT_PREFIX}/cases/${CASE_SLUG_PT[study[1]] ?? study[1]}`
+
+  const criterion = /^\/tools\/wcag\/([^/]+)$/.exec(pathname)
+  if (criterion) return `${PT_PREFIX}/ferramentas/wcag/${WCAG_SLUG_PT[criterion[1]] ?? criterion[1]}`
 
   return null
 }
@@ -62,6 +66,9 @@ export function toEnPath(pathname: string): string {
   const study = /^\/pt\/cases\/([^/]+)$/.exec(pathname)
   if (study) return `/cases/${CASE_SLUG_EN[study[1]] ?? study[1]}`
 
+  const criterion = /^\/pt\/ferramentas\/wcag\/([^/]+)$/.exec(pathname)
+  if (criterion) return `/tools/wcag/${WCAG_SLUG_EN[criterion[1]] ?? criterion[1]}`
+
   return pathname.slice(PT_PREFIX.length) || "/"
 }
 
@@ -87,6 +94,11 @@ export function serviceKeyFromParam(param: string, locale: Locale) {
 
 export function caseKeyFromParam(param: string, locale: Locale) {
   return keyFromParam(param, locale, CASE_SLUG_PT, CASE_SLUG_EN)
+}
+
+/** "1-4-3-contraste-minimo" on a Portuguese page → "1-4-3-contrast-minimum". */
+export function wcagKeyFromParam(param: string, locale: Locale) {
+  return keyFromParam(param, locale, WCAG_SLUG_PT, WCAG_SLUG_EN)
 }
 
 /** The Home's path in the current language: "/" or "/pt". */

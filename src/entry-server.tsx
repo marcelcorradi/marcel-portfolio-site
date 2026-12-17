@@ -16,6 +16,14 @@ import { tools } from "./content/tools"
 import { getServices, services } from "./content/services"
 import { localeOfPath, type Locale } from "./i18n/locale"
 import { hasPtVersion, localizePath } from "./i18n/paths"
+import {
+  WCAG_HUB_PATH,
+  WCAG_UPDATED,
+  criterionPaths,
+  getCriteria,
+  seoTitleOf,
+} from "./content/wcag"
+import { messages } from "./i18n/messages"
 
 /**
  * Build-time server render. `vite build --ssr` bundles this file, and
@@ -60,6 +68,15 @@ function listEnglishRoutes(): PrerenderRoute[] {
   return [
     { path: "/", sitemap: true, priority: "1.0", lastmod: newest },
     { path: "/tools", sitemap: true, priority: "0.9", lastmod: newest },
+    // WCAG 2.2 reference: the hub, and a page per criterion once its copy
+    // exists in both languages (src/content/wcag).
+    { path: WCAG_HUB_PATH, sitemap: true, priority: "0.8", lastmod: WCAG_UPDATED },
+    ...criterionPaths().map((path) => ({
+      path,
+      sitemap: true,
+      priority: "0.6",
+      lastmod: WCAG_UPDATED,
+    })),
     // Services: the hub and one page per service, from src/content/services.ts.
     { path: "/services", sitemap: true, priority: "0.9", lastmod: SERVICES_UPDATED },
     ...services.map((s) => ({
@@ -159,6 +176,15 @@ export function llmsTxt(): string {
     "",
     ...tools.map((t) => `- [${t.name}](${t.action.href}): ${t.kind}. ${t.description}`),
     "",
+    "## WCAG 2.2 reference",
+    "",
+    "Every WCAG 2.2 success criterion in plain words, written by Marcel from W3C's text: who it helps, how to meet it by role, how to test it, common failures and code examples.",
+    "",
+    line(messages.en.wcag.seoTitle, WCAG_HUB_PATH, messages.en.wcag.toolDescription),
+    ...getCriteria("en")
+      .filter((c) => c.path && c.copy)
+      .map((c) => line(seoTitleOf(c.id, c.copy!, "en"), c.path!, c.copy!.summary)),
+    "",
     "## Contact",
     "",
     `- [Home and contact](${SITE_URL}/#contact)`,
@@ -175,6 +201,11 @@ export function llmsTxt(): string {
       line(s.seoTitle, localizePath(`/services/${s.slug}`, "pt"), s.summary),
     ),
     line("Ferramentas", localizePath("/tools", "pt"), "as ferramentas gratuitas"),
+    line(
+      messages.pt.wcag.seoTitle,
+      localizePath(WCAG_HUB_PATH, "pt"),
+      "todos os critérios da WCAG 2.2 em português, com como testar e exemplos de código",
+    ),
     "",
   ].join("\n")
 }

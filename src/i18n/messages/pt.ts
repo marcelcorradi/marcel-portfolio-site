@@ -179,6 +179,179 @@ export const pt: Messages = {
     backHome: "Voltar ao início",
   },
 
+  wcag: {
+    seoTitle: "Checklist WCAG 2.2 em português",
+    seoDescription:
+      "Todos os critérios da WCAG 2.2 em linguagem simples, com quem cada um ajuda e como testar. Filtre por nível e papel e exporte os passos de teste como checklist.",
+    eyebrow: "Ferramenta gratuita · WCAG 2.2",
+    title: "Checklist WCAG 2.2",
+    intro:
+      "Os 86 critérios de sucesso da WCAG 2.2, mais o que ela removeu, em linguagem simples. Filtre por nível, papel ou por quem cada critério ajuda, abra um critério para ver como atender e como testar, e exporte os passos de teste como checklist para um ticket.",
+    credit:
+      "Texto original baseado na WCAG 2.2 do W3C, com os nomes dos critérios da tradução autorizada em português. Não é um documento oficial do W3C: para conformidade, a referência é o texto do W3C.",
+    readSpec: "Ler a WCAG 2.2 no W3C",
+
+    toolName: "Checklist WCAG 2.2",
+    toolKind: "Referência",
+    toolDescription:
+      "Todos os critérios da WCAG 2.2 em linguagem simples, com quem cada um ajuda, como testar, exemplos que passam e que falham, ferramentas ao vivo de contraste e tamanho de alvo, e passos de teste que dá para exportar como checklist.",
+    toolAction: "Abrir o checklist",
+
+    filters: "Filtrar os critérios",
+    search: "Buscar",
+    searchPlaceholder: "Contraste, teclado, 2.4.7",
+    level: "Nível",
+    principle: "Princípio",
+    role: "Papel",
+    affects: "Ajuda",
+    any: "Todos",
+    newIn22: "Novo na 2.2",
+    automatable: "Em parte automatizável",
+    clearFilters: "Limpar filtros",
+    results: (shown: number, total: number) =>
+      shown === total ? `${total} critérios` : `${shown} de ${total} critérios`,
+    noResults: "Nenhum critério bate com esses filtros.",
+
+    exportHeading: "Checklist de teste",
+    exportText: (count: number) =>
+      `Transforma os ${count} critérios na tela nos passos de teste deles, num checklist em Markdown para um ticket ou um documento de revisão. Filtre antes para focar.`,
+    copyMarkdown: "Copiar em Markdown",
+    downloadMarkdown: "Baixar .md",
+    copied: "Copiado. Cole no seu ticket ou documento.",
+    copyFailed: "Este navegador bloqueou a cópia. Use o download.",
+    exportTitle: "Checklist de teste WCAG 2.2",
+    exportAll: "Todos os critérios",
+    exportNote: (scope: string, url: string, date: string) => `${scope}. Gerado em ${url} em ${date}.`,
+    exportFile: "checklist-teste-wcag-2-2",
+
+    roles: { design: "Design", dev: "Desenvolvimento", content: "Conteúdo" },
+    disabilities: {
+      blind: "Pessoas cegas",
+      "low-vision": "Baixa visão",
+      "color-vision": "Daltonismo",
+      deaf: "Surdez e deficiência auditiva",
+      motor: "Deficiência motora",
+      cognitive: "Deficiência cognitiva",
+      "seizures-motion": "Convulsões e movimento",
+    },
+    principles: {
+      perceivable: "Perceptível",
+      operable: "Operável",
+      understandable: "Compreensível",
+      robust: "Robusto",
+    },
+    guidelines: {
+      "1.1": "Alternativas em Texto",
+      "1.2": "Mídias com base em tempo",
+      "1.3": "Adaptável",
+      "1.4": "Discernível",
+      "2.1": "Acessível por Teclado",
+      "2.2": "Tempo Suficiente",
+      "2.3": "Convulsões e Reações Físicas",
+      "2.4": "Navegável",
+      "2.5": "Modalidades de Entrada",
+      "3.1": "Legível",
+      "3.2": "Previsível",
+      "3.3": "Assistência de Entrada",
+      "4.1": "Compatível",
+    },
+    levelName: (level: string) => `Nível ${level}`,
+    removed: "Removido na 2.2",
+    since: (version: string) => `Desde a WCAG ${version}`,
+    newBadge: (version: string) => `Novo na ${version}`,
+    readAtW3c: "Ler no W3C",
+
+    breadcrumb: "Trilha de navegação",
+    tools: "Ferramentas",
+    hubCrumb: "WCAG 2.2",
+    plain: "Em linguagem simples",
+    helps: "Quem ele ajuda",
+    meet: "Como atender",
+    tryIt: "Teste aqui",
+    test: "Como testar",
+    fails: "Falhas comuns",
+    example: "Exemplo",
+    failsCode: "Falha",
+    passesCode: "Passa",
+    related: "Critérios relacionados",
+    source: "Fonte oficial",
+    sourceText: (id: string) =>
+      `O texto normativo do ${id}, a intenção, os exemplos e as técnicas estão no documento Understanding do W3C, em inglês.`,
+    sourceLink: (id: string) => `Understanding ${id} no W3C`,
+    previous: "Anterior",
+    next: "Próximo",
+    allCriteria: "Todos os critérios",
+    pageNav: "Critério anterior e próximo",
+    notFound: "Critério não encontrado",
+
+    designAuditHeading: "Cheque com o Design Audit",
+    designAuditText:
+      "O Design Audit, minha extensão gratuita para o Chrome, roda o axe-core nas páginas que você navega. Estas regras do axe checam parte deste critério automaticamente:",
+    designAuditNote:
+      "Checagem automática nunca cobre um critério inteiro. Teste o resto à mão, com os passos acima.",
+    designAuditCta: "Usar o Design Audit no Chrome",
+    hubAuditHeading: "Audite qualquer página com o Design Audit",
+    hubAuditText: (count: number) =>
+      `O Design Audit, minha extensão gratuita para o Chrome, audita a página aberta contra a WCAG com o axe-core e lê os tokens de design, as cores, a tipografia e o espaçamento dela. Ele checa parte de ${count} critérios desta lista automaticamente.`,
+    hubAuditNote:
+      "Checagem automática nunca cobre um critério inteiro: os passos de teste da página de cada critério cobrem o resto.",
+    hubAuditFilter: (count: number) => `Ver os ${count} critérios que ele checa`,
+
+    contrast: {
+      heading: "Verificador de contraste",
+      foreground: "Cor do texto ou do primeiro plano",
+      background: "Cor do fundo",
+      ratio: "Razão de contraste",
+      sample: "Texto de exemplo nas cores escolhidas",
+      invalid: "Digite uma cor hex como #1a2b3c.",
+      swap: "Inverter as cores",
+      checks: [
+        { label: "Texto normal, AA", min: 4.5 },
+        { label: "Texto grande, AA", min: 3 },
+        { label: "Partes da interface e gráficos, AA", min: 3 },
+        { label: "Texto normal, AAA", min: 7 },
+        { label: "Texto grande, AAA", min: 4.5 },
+      ],
+      passes: "Passa",
+      failsLabel: "Falha",
+    },
+    target: {
+      heading: "Prévia de tamanho de alvo",
+      size: "Tamanho do alvo",
+      gap: "Espaço entre os alvos",
+      minimum: "2.5.8 Tamanho do Alvo (Mínimo), AA",
+      enhanced: "2.5.5 Tamanho do Alvo (Melhorado), AAA",
+      passes: "Passa",
+      failsLabel: "Falha",
+      explain:
+        "Os círculos tracejados têm 24 px e ficam centrados em cada alvo. No nível AA, um alvo menor que 24 px ainda passa se o círculo dele não encosta num vizinho nem no círculo do vizinho.",
+      figure: (size: number, gap: number) =>
+        `Três alvos de ${size} px com ${gap} px entre eles`,
+    },
+    spacing: {
+      heading: "Teste de espaçamento de texto",
+      apply: "Aplicar o espaçamento do 1.4.12",
+      values:
+        "Altura de linha 1,5, espaço entre parágrafos 2 vezes a fonte, espaço entre letras 0,12 e entre palavras 0,16 vezes a fonte.",
+      cardTitle: "Resumo do pedido",
+      cardText:
+        "Dois itens, enviados juntos. Entrega em três a cinco dias úteis, com rastreio enviado por email.",
+      button: "Pagar agora",
+      fixedLabel: "Altura fixa, corta o texto",
+      flexibleLabel: "Cresce com o texto",
+    },
+    reflow: {
+      heading: "Prévia de realinhamento",
+      caption:
+        "Os dois quadros têm 320 px de largura, a largura de uma página de desktop com zoom de 400%. Role dentro de cada um.",
+      fixed: "Largura fixa: rola para o lado",
+      responsive: "Responsivo: uma coluna",
+      itemTitle: "Mouse sem fio",
+      itemPrice: "R$ 249",
+      itemText: "Clique silencioso, dois anos de bateria.",
+    },
+  },
+
   schema: {
     jobTitle: "Product Designer, Design Systems",
     personDescription:

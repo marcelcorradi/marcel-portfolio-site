@@ -210,6 +210,45 @@ anymore** (Claude Code + its own repo, deployed on Cloudflare). Facts and Marcel
   proof. Schema: `Service` + visible `FAQPage` per page, `ItemList` on the hub. Copy Marcel
   still has to confirm: see `content-drafts/services.md` → "Review before deploy".
 
+- **WCAG 2.2 reference in /tools (decided and shipped 2026-12-17).** A hub (`/tools/wcag`,
+  `/pt/ferramentas/wcag`) with all 87 criteria as filterable cards, plus one page per
+  criterion (`/tools/wcag/1-4-3-contrast-minimum`, `/pt/ferramentas/wcag/1-4-3-contraste-minimo`).
+  Marcel's choices: general WCAG in **original text** (nothing copied from guia-wcag.com, which
+  inspired it and appears to be CC BY-NC-SA), all 86 criteria + 4.1.1, and four differentiators:
+  rich criterion pages (who it helps, how to test, failures, pass/fail example), a checklist
+  with role filter and Markdown/CSV export, interactive mini-tools (contrast, target size, text
+  spacing, reflow) and a Design Audit tie-in on criteria axe-core checks. Slugs and title
+  patterns approved 2026-12-17 (`content-drafts/wcag-seo.md`, frozen once live). PT titles and
+  slugs use the names of W3C's authorized pt-BR translation; Portuguese is the main SEO bet.
+  **A criterion page goes live only with full EN + PT copy**, in waves; cards without one
+  link to W3C. Plan: SEO → facts (`criteria.ts`) → pilot copy (1.1.1, 1.4.3, 2.5.8) → design
+  → wiring → waves by principle.
+  **Shipped 2026-12-17, after Marcel reviewed it locally.** Marcel asked for every
+  step at once ("faz todos os passos, verifico tudo no final"), so there was no section by
+  section pacing and no waves: all 87 criteria have EN + PT copy, and the build writes 176
+  WCAG pages (207 in total). Where things live: facts `src/content/wcag/criteria.ts`, copy
+  `src/content/wcag/copy/{en,pt}/<principle>.ts` (in `check-i18n`), code examples
+  `examples.ts`, pages `WcagHub.tsx` / `WcagCriterion.tsx`, components `src/components/wcag/`,
+  interface strings `messages.*.wcag`, PT slugs `WCAG_SLUG_PT`. Changes from the plan, on purpose:
+  the filter panel is **not sticky** (under the fixed nav it would cover focused cards, failing
+  2.4.11 on the page that explains it); the mini-tools are plain imports, not lazy (they are
+  small and the criterion page is already its own chunk); the WCAG row on `/tools` is kept out
+  of `tools.ts` so the tools' SoftwareApplication schema does not claim it. **Design Audit
+  runs only the wcag2a/2aa/21a/21aa tags of axe-core 4.10.3**, so the tie-in never appears on
+  2.2 criteria (2.5.8 target-size is off by default and not run); recheck `axe` in
+  `criteria.ts` if the extension's axe version or tags change.
+  **No pass/fail marking (Marcel, 2026-12-17).** The first build let visitors mark each
+  criterion pass / fail / N/A (localStorage) and export the marks as Markdown or CSV. Marcel
+  cut it: a criterion covers many elements across an interface, so one mark per criterion
+  says nothing useful. In its place, his choice among options: **export a test checklist**.
+  The hub copies or downloads the "how to test" steps of the filtered criteria as Markdown
+  (`- [ ]` items, a scope line naming the filters) to paste into a ticket or review doc
+  (`src/lib/wcag-export.ts`). Nothing is stored on the site. Don't bring the marking back.
+  **Design Audit block at the top of the hub (Marcel, 2026-12-17)**, to promote the
+  extension: same component as the per-criterion box (`design-audit-callout.tsx`), with the
+  count of criteria it checks (from `designAuditChecks`, 19 today) and a link that turns on
+  the "Partly automatable" filter, which uses the same rule.
+
 **Settled, do not reopen without a reason:**
 - **`/cases` stays an unstyled stub (2026-07-27).** Marcel decided a dedicated cases page
   is not needed: all six cases are surfaced on the Home. Nothing links to it, and the
